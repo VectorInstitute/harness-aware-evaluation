@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Harness-Aware Evaluation of LLM Agents</title>
     <meta name="description" content="A benchmark score characterizes a complete evaluation configuration, not the model alone. A survey of LLM agent systems, benchmarks, and protocols.">
-    <meta name="theme-color" content="#071b24">
+    <meta name="theme-color" content="#ffffff">
     <link rel="canonical" href="https://vectorinstitute.github.io/harness-aware-evaluation/">
     <meta property="og:title" content="Harness-Aware Evaluation of LLM Agents">
     <meta property="og:description" content="A benchmark score characterizes a complete evaluation configuration, not the model alone.">
@@ -46,9 +46,11 @@
     }
     </script>
     <script>document.documentElement.classList.add("js");</script>
-    <link rel="preload" href="assets/fonts/Karbon-Light.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="assets/fonts/Karbon-Regular.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="assets/fonts/Karbon-Semibold.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/Karbon-Medium.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/styles.css">
     <script src="js/main.js" defer></script>
   </head>
@@ -59,7 +61,7 @@
       <nav class="nav shell" aria-label="Primary navigation">
         <a class="brand" href="#top" aria-label="Harness-Aware Evaluation home">
           <span class="brand-mark" aria-hidden="true">
-            <img src="assets/logos/vector-mark-white.webp" alt="">
+            <img src="assets/logos/vector-black.webp" alt="">
           </span>
           <span>Harness-Aware Evaluation</span>
         </a>
@@ -87,13 +89,27 @@
 
     <main id="main">
       <section class="hero" id="top">
-        <div class="hero-grid shell">
-          <div class="hero-copy" data-reveal>
-            <p class="eyebrow"><span></span> Survey · 2026</p>
-            <h1><span>Harness-Aware</span><span>Evaluation of</span><span><em>LLM Agents</em></span></h1>
-            <p class="subtitle">Systems, Benchmarks, and Protocols</p>
+        <div class="hero-card shell">
+          <div class="hero-panel">
+            <div class="hero-copy" data-reveal>
+              <p class="eyebrow"><span class="eyebrow-dot"></span> Survey · 2026</p>
+              <h1><span>Harness-Aware</span><span>Evaluation of</span><span><em>LLM Agents</em></span></h1>
+              <p class="subtitle">Systems, Benchmarks, and Protocols</p>
+            </div>
+            <div class="hero-visual" aria-label="Evaluation configuration" data-reveal>
+              <div class="orbit orbit-model"><span>M</span><small>Model</small></div>
+              <div class="orbit orbit-harness"><span>H</span><small>Harness</small></div>
+              <div class="orbit orbit-environment"><span>E</span><small>Environment</small></div>
+              <div class="orbit orbit-evaluator"><span>V</span><small>Evaluator</small></div>
+              <div class="score-card">
+                <span>Reported score</span>
+                <strong>S<sub>B</sub></strong>
+                <small>f<sub>B</sub>(M, H, E, V)</small>
+              </div>
+            </div>
+          </div>
+          <div class="hero-body" data-reveal>
             <p class="lede">A benchmark score characterizes a complete evaluation configuration, not the model alone.</p>
-
             <div class="authors" aria-label="Authors">
               <a href="https://orcid.org/0009-0003-6559-863X">Ahmed Y. Radwan</a>
               <a href="https://orcid.org/0000-0003-1902-9877">Athanasios V. Vasilakos</a>
@@ -103,35 +119,16 @@
               <span>Vector Institute</span>
               <span>University of Agder</span>
             </p>
-
             <div class="hero-actions">
               <a class="button button-primary" href="https://www.preprints.org/manuscript/202609.2140">
                 Preprint
               </a>
               <a class="button button-secondary" href="https://github.com/VectorInstitute/harness-aware-evaluation">
-                <img src="assets/logos/github.webp" alt="" aria-hidden="true"> Repository
+                Repository
               </a>
             </div>
           </div>
-
-          <div class="hero-visual" aria-label="Evaluation configuration" data-reveal>
-            <div class="orbit orbit-model"><span>M</span><small>Model</small></div>
-            <div class="orbit orbit-harness"><span>H</span><small>Harness</small></div>
-            <div class="orbit orbit-environment"><span>E</span><small>Environment</small></div>
-            <div class="orbit orbit-evaluator"><span>V</span><small>Evaluator</small></div>
-            <div class="score-card">
-              <span>Reported score</span>
-              <strong>S<sub>B</sub></strong>
-              <small>f<sub>B</sub>(M, H, E, V)</small>
-            </div>
-            <div class="protocol-ring">Evaluation protocol</div>
-          </div>
         </div>
-        <a class="scroll-cue" href="#abstract" aria-label="Continue to abstract">
-          <span>Scroll to explore</span>
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 10 6 6 6-6"/></svg>
-        </a>
-        <div class="hero-rule" aria-hidden="true"></div>
       </section>
 
       <section class="section intro-section" id="abstract">
