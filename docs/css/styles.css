@@ -143,7 +143,7 @@
   --radius: 1.25rem;
   --shadow: 0 18px 60px rgb(0 0 0 / 10%);
   --shell: min(1160px, calc(100% - 3rem));
-  --header-offset: 5.25rem;
+  --header-offset: 6.5rem;
 }
 
 /* 3. Base */
@@ -244,7 +244,7 @@ a {
 
 .nav {
   display: flex;
-  min-height: 4rem;
+  min-height: 5.75rem;
   padding: 0;
   align-items: center;
   justify-content: space-between;
@@ -254,9 +254,9 @@ a {
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 0.8rem;
+  gap: 0.9rem;
   font-family: var(--font-display);
-  font-size: var(--text-md);
+  font-size: 1.35rem;
   font-weight: 500;
   letter-spacing: 0.02em;
   text-decoration: none;
@@ -264,15 +264,15 @@ a {
 
 .brand-mark {
   display: grid;
-  width: 2.3rem;
-  height: 2.5rem;
+  width: 4.6rem;
+  height: 5rem;
   place-items: center;
   overflow: hidden;
 }
 
 .brand-mark img {
-  width: 2.25rem;
-  height: 2.6rem;
+  width: 4.5rem;
+  height: 5.2rem;
   object-fit: contain;
 }
 
@@ -284,7 +284,7 @@ a {
 
 .nav-links a {
   color: #4a4738;
-  font-size: 0.875rem;
+  font-size: 1.0625rem;
   font-weight: 600;
   text-decoration: none;
   transition: color 160ms ease;
@@ -422,25 +422,12 @@ a {
 }
 
 .eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.55rem;
-  margin: 0 0 1.25rem;
-  padding: 0.4rem 0.85rem;
+  margin: 0 0 1.1rem;
   color: #4a4738;
-  background: rgb(255 255 255 / 70%);
-  border: 1px solid rgb(21 20 15 / 14%);
-  border-radius: 999px;
-  font-size: 0.7rem;
-  letter-spacing: 0.12em;
-}
-
-.eyebrow-dot {
-  width: 0.4rem;
-  height: 0.4rem;
-  background: var(--magenta);
-  border-radius: 50%;
-  box-shadow: 0 0 0 3px rgb(224 0 135 / 18%);
+  font-size: var(--text-md);
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .hero h1 {
@@ -1101,16 +1088,12 @@ a {
 
 .stats-grid article {
   display: grid;
-  min-height: 9rem;
-  padding: 1.2rem;
-  align-content: space-between;
-  border-top: 3px solid var(--coral);
-  background: var(--surface);
+  min-height: 0;
+  padding: 0;
+  align-content: start;
+  gap: 0.45rem;
+  background: transparent;
 }
-
-.stats-grid article:nth-child(2) { border-color: var(--cobalt); }
-.stats-grid article:nth-child(3) { border-color: var(--violet); }
-.stats-grid article:nth-child(4) { border-color: var(--turquoise-web); }
 
 .stats-grid strong {
   font-family: var(--font-display);
@@ -1118,14 +1101,19 @@ a {
   font-weight: 500;
   letter-spacing: -0.04em;
   line-height: 1;
+  color: var(--magenta);
 }
+
+.stats-grid article:nth-child(2) strong { color: var(--cobalt); }
+.stats-grid article:nth-child(3) strong { color: var(--violet); }
+.stats-grid article:nth-child(4) strong { color: var(--turquoise-web); }
 
 .stats-grid span {
   color: var(--ink-soft);
-  font-size: var(--text-sm);
-  font-weight: 700;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
+  font-size: var(--text-md);
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .chart-grid {
@@ -1298,6 +1286,8 @@ a {
 .ack-band p:not(.section-kicker) {
   color: var(--ink-soft);
   font-size: var(--text-md);
+  text-align: justify;
+  hyphens: auto;
 }
 
 .partner-logos {
@@ -1464,7 +1454,7 @@ a {
 
   .nav-links {
     position: fixed;
-    inset: 4.6rem 0 0;
+    inset: 5.75rem 0 0;
     display: grid;
     padding: 2rem;
     align-content: start;
