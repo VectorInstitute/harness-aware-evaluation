@@ -2,7 +2,7 @@
 
 **Systems, Benchmarks, and Protocols**
 
-[Project website](https://vectorinstitute.github.io/harness-aware-evaluation/) · [Preprint](https://www.preprints.org/manuscript/202609.2140)
+[Project website](https://vectorinstitute.github.io/harness-aware-evaluation/) · [Preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7761479)
 
 Contact: [Shaina Raza](mailto:shaina.raza@vectorinstitute.ai)
 
@@ -133,16 +133,13 @@ The list includes every work actively cited in the manuscript. It excludes bibli
 
 ```bibtex
 @article{radwan2026harness,
-  title   = {Harness-Aware Evaluation of LLM Agents:
-             Systems, Benchmarks, and Protocols},
-  author  = {Radwan, Ahmed Y. and Vasilakos, Athanasios V.
-             and Raza, Shaina},
-  journal   = {Preprints},
-  year      = {2026},
-  month     = {September},
-  publisher = {Preprints},
-  doi       = {10.20944/preprints202609.2140.v1},
-  url       = {https://doi.org/10.20944/preprints202609.2140.v1}
+  author  = {Radwan, Ahmed Y. and Vasilakos, Athanasios and Raza, Shaina},
+  title   = {Harness-Aware Evaluation of {LLM} Agents: Systems, Benchmarks, and Protocols},
+  journal = {SSRN},
+  year    = {2026},
+  month   = sep,
+  doi     = {10.2139/ssrn.7761479},
+  url     = {https://ssrn.com/abstract=7761479}
 }
 ```
 
