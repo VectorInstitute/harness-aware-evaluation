@@ -1,0 +1,9 @@
+part,studies,comparisons,cost,c1,c3,delta,d1,d3
+Context & memory,34,310,0.937,0.828,1.082,2.825,0.188,5.2
+Tool interfaces,10,47,1.525,0.866,3.614,7.775,5.625,20.481
+Planning & execution,20,55,1.301,0.961,2.314,2.237,-2.162,3.8
+Coordination,14,76,0.881,0.666,1.539,-1.032,-3.088,2.113
+Verification & recovery,20,181,1.129,0.806,1.791,1.81,-1.223,7.787
+Guardrails & permissions,1,1,0.759,0.759,0.759,-4.5,-4.5,-4.5
+Prompts & instructions,17,27,0.962,0.75,1.295,2.0,-2.2,7.5
+Whole harness,36,196,1.0,0.541,1.522,2.265,-0.15,8.5

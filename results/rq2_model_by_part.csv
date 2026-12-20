@@ -1,0 +1,115 @@
+rid,part,comparisons,winner_changes,weak_minus_strong
+R03738e6747,Context & memory,4,True,14.0
+R03738e6747,Coordination,2,True,14.0
+R03738e6747,Planning & execution,6,True,19.0
+R03738e6747,Verification & recovery,3,True,14.0
+R03738e6747,Whole harness,3,True,23.0
+R073bb2ef66,Prompts & instructions,2,False,-2.2
+R0fb4a56da2,Whole harness,3,True,1.01
+R163aa88b98,Coordination,5,True,19.9
+R163aa88b98,Prompts & instructions,5,False,-2.0
+R163aa88b98,Whole harness,20,True,6.9
+R19deada642,Whole harness,4,False,-6.7
+R1a11fca369,Whole harness,5,True,7.5
+R2173d09e5d,Verification & recovery,3,False,2.15
+R2173d09e5d,Whole harness,5,True,-1.4
+R2300f8c604,Whole harness,8,True,-18.3
+R2a9dfe71c2,Whole harness,1,False,-0.02
+R2cb8aa2f3a,Context & memory,2,False,2.65
+R2e5103559d,Coordination,2,True,-2.6
+R2e5103559d,Planning & execution,1,False,-5.93
+R2e5103559d,Prompts & instructions,1,False,10.77
+R2e5103559d,Verification & recovery,1,True,6.89
+R2e5103559d,Whole harness,1,True,15.09
+R33c7bbcb7d,Planning & execution,7,True,-15.92
+R33c7bbcb7d,Whole harness,3,True,4.25
+R38e532fa8d,Whole harness,3,False,6.4
+R3bee76458e,Whole harness,2,False,6.0
+R3c374c6710,Planning & execution,1,False,7.3
+R3c53a0681d,Coordination,1,False,18.53
+R3c53a0681d,Verification & recovery,1,True,5.72
+R3c53a0681d,Whole harness,7,True,14.89
+R4016ae0c66,Context & memory,21,False,-1.5
+R4016ae0c66,Prompts & instructions,7,False,4.3
+R408f617722,Whole harness,5,False,0.1
+R413409992f,Context & memory,1,True,18.3
+R413409992f,Coordination,1,False,2.9
+R413409992f,Whole harness,1,False,4.3
+R46918514c0,Whole harness,1,False,38.0
+R48fbcd0312,Context & memory,5,True,13.03
+R4ceab9ac46,Guardrails & permissions,1,True,20.0
+R4ceab9ac46,Prompts & instructions,1,False,9.0
+R4ceab9ac46,Verification & recovery,3,False,8.0
+R4ceab9ac46,Whole harness,3,True,-0.5
+R4db9df9311,Context & memory,36,False,3.35
+R4e22b1dfc9,Context & memory,22,True,-0.3
+R4e22b1dfc9,Prompts & instructions,16,True,-1.28
+R57a5d699ba,Verification & recovery,3,False,0.7
+R57a5d699ba,Whole harness,4,True,-0.95
+R5b9964ec4c,Context & memory,1,False,5.81
+R5c072e59df,Context & memory,12,False,-0.23
+R6600adf295,Context & memory,1,False,8.0
+R723792fb53,Context & memory,8,False,2.14
+R73b5366609,Context & memory,6,True,0.65
+R76c7e06965,Prompts & instructions,2,False,-6.5
+R787a1fca2e,Whole harness,2,True,-1.4
+R8334f7dda7,Coordination,36,False,0.85
+R8334f7dda7,Planning & execution,6,False,-2.85
+R8334f7dda7,Verification & recovery,9,False,2.5
+R8334f7dda7,Whole harness,3,False,7.3
+R8db4912cd2,Context & memory,3,False,0.0
+R95e18bef70,Tool interfaces,4,True,31.15
+R989ae53712,Context & memory,8,True,0.1
+R989ae53712,Planning & execution,8,False,0.3
+R989ae53712,Whole harness,8,True,-0.65
+R9a984ece91,Context & memory,13,True,0.0
+R9a984ece91,Coordination,20,True,-0.5
+R9ab95c6944,Whole harness,3,False,10.76
+R9b58ecbdf0,Whole harness,2,False,13.2
+R9c9a3225e6,Prompts & instructions,2,False,-1.0
+R9eb67c90f6,Context & memory,2,False,0.8
+R9eb67c90f6,Whole harness,1,True,4.49
+Ra43d4f3b20,Coordination,4,True,12.05
+Ra43d4f3b20,Planning & execution,2,True,15.9
+Ra43d4f3b20,Verification & recovery,2,True,16.4
+Ra503e41b54,Context & memory,2,False,6.2
+Ra503e41b54,Planning & execution,4,False,5.25
+Ra503e41b54,Prompts & instructions,2,False,-0.9
+Ra503e41b54,Verification & recovery,4,False,11.6
+Ra7b768700d,Context & memory,16,False,5.65
+Ra7b768700d,Coordination,12,False,1.6
+Ra7b768700d,Whole harness,4,False,2.05
+Ra98b46de49,Whole harness,3,False,10.37
+Raa26356b27,Whole harness,8,True,3.3
+Rad262155f5,Planning & execution,2,False,9.7
+Raf91860c51,Context & memory,26,True,0.1
+Raf91860c51,Verification & recovery,18,False,0.0
+Rafb087be69,Context & memory,12,True,-0.82
+Rafb087be69,Verification & recovery,2,True,5.62
+Rafb087be69,Whole harness,1,False,-4.82
+Rb1bf682dc4,Context & memory,2,True,2.25
+Rb1bf682dc4,Planning & execution,1,True,3.35
+Rbb663e4ee4,Context & memory,2,False,-2.4
+Rbbfe72a967,Context & memory,1,False,-0.7
+Rbbfe72a967,Coordination,1,False,0.2
+Rc14b53b2bf,Verification & recovery,2,False,8.0
+Rc1d6ac25ce,Context & memory,3,True,0.9
+Rc269364293,Whole harness,2,True,-7.25
+Rcb8c7651ba,Whole harness,3,True,25.0
+Rcdc574da7b,Context & memory,29,True,-0.81
+Rcedced42e5,Context & memory,3,False,0.9
+Rdb2a140893,Context & memory,6,True,22.8
+Rddafd3477b,Prompts & instructions,2,False,1.46
+Re37b7920f9,Whole harness,11,False,-0.7
+Re90b9839e9,Whole harness,2,True,7.35
+Re9b377d86d,Context & memory,21,True,2.2
+Re9b377d86d,Tool interfaces,7,True,-7.8
+Rf692036ff6,Context & memory,20,False,-0.45
+Rf692036ff6,Whole harness,1,False,-9.5
+Rf6d6a4614c,Whole harness,3,True,29.8
+Rf84a397acf,Context & memory,16,False,-0.55
+Rfd172a9acb,Context & memory,2,False,-0.12
+Rfd172a9acb,Coordination,8,True,0.29
+Rfd172a9acb,Verification & recovery,7,True,1.04
+Rfd172a9acb,Whole harness,2,True,1.1
+Rfd624b62a0,Coordination,4,False,-1.6

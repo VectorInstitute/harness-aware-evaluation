@@ -1,0 +1,13 @@
+code,mechanism,definition,linked_audit_item
+LOOP,Agent loop / control flow,"Loop type (ReAct, plan-execute, tree search), single vs multi-agent topology, roles, routing",C6
+STOP,Stopping rule,"Termination conditions: submit action, done-when criteria, max steps",C7
+TOOL,Tool / action interface,"Tool set, schemas, agent-computer interface design, browser/GUI/code access, MCP",C8
+ERR,Error contract and retry,"Error formats, retry, rollback, escalation, API-failure handling",C9
+CTX,Context and memory policy,"Context cap, ordering, compaction/summarization, retrieval, persistent memory",C10
+PROMPT,Prompts and control artifacts,"System prompt, few-shot examples, AGENTS.md, repo maps, instructions",C11
+CHECK,Checking and recovery (in-harness verification),"Self-checks, test execution, reflection, critics, repair loops, human interventions during the run",C12
+ENV,Execution environment / sandbox,"Runtime image, OS, packages, sandboxing",C13
+GOV,Access and governance boundaries,"Network/filesystem permissions, allow/deny lists, approval points, isolation from ground truth",C14
+BUDGET,Budgets and limits,"Step, tool-call, token, time and cost caps",P4
+SAMPLE,Sampling and selection at inference,"Repeated sampling, best-of-n, voting, reranking, test-time search over trajectories",P6/P7
+OTHER,Other harness mechanism,"Anything not above; describe in mechanisms_notes",

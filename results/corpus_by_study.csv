@@ -1,0 +1,232 @@
+rid,year,month,quarter,study_type,status,venue,tested,half
+R016efdf313,2026,2026-08,2026 Q3,Harness method,Preprint only,arXiv preprint arXiv:2608.02276,Context & memory;Planning & execution;Verification & recovery;Guardrails & permissions;Prompts & instructions;Whole harness,later
+R0222c308eb,2026,2026-01,2026 Q1,Empirical comparison,Conference,Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing,Coordination;Guardrails & permissions,earlier
+R02deacca8b,2026,2026-02,2026 Q1,Empirical comparison,Conference,Forty-third International Conference on Machine Learning,Coordination;Prompts & instructions,earlier
+R03738e6747,2026,2026-01,2026 Q1,Harness method,Conference,Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers),Context & memory;Planning & execution;Coordination;Verification & recovery;Whole harness,earlier
+R050ae5503c,2026,2026-11,2026 Q4,Harness method,Conference,2026 18th Biomedical Engineering International Conference (BMEiCON),Context & memory;Coordination;Verification & recovery;Prompts & instructions,later
+R06ddb40137,2026,2026-10,2026 Q4,Benchmark,Workshop,Proceedings of the 5th ACM SIGSPATIAL International Workshop on Spatial Big Data and AI for Industrial Applications,Tool interfaces;Prompts & instructions,later
+R073bb2ef66,2026,2026-08,2026 Q3,Benchmark,Preprint only,arXiv preprint arXiv:2608.11469,Prompts & instructions,later
+R07e5f5d292,2026,2026-01,2026 Q1,Benchmark,Preprint only,arXiv preprint arXiv:2603.04403,Tool interfaces;Planning & execution;Whole harness,earlier
+R09bfd8cadd,2026,2026-07,2026 Q3,Harness method,Journal,Expert Systems with Applications,Planning & execution;Verification & recovery;Prompts & instructions;Whole harness,later
+R0aad5bcf1d,2026,2026-02,2026 Q1,Benchmark,Preprint only,arXiv preprint arXiv:2602.15112,Tool interfaces;Planning & execution;Prompts & instructions;Whole harness,earlier
+R0c3427e242,2026,2026-09,2026 Q3,Harness method,Conference,Findings of the Association for Computational Linguistics: EMNLP 2026,Tool interfaces;Coordination;Prompts & instructions;Whole harness,later
+R0e9b9cc7b6,2026,2026-07,2026 Q3,Empirical comparison,Conference,Third Conference on Language Modeling,Tool interfaces;Planning & execution;Coordination;Prompts & instructions,later
+R0f6cb6c012,2026,2026-01,2026 Q1,Benchmark,Conference,International Conference on Learning Representations,Planning & execution;Coordination,earlier
+R0fb4a56da2,2026,2026-05,2026 Q2,Harness method,Journal,ACM Trans. Softw. Eng. Methodol.,Context & memory;Coordination;Verification & recovery;Prompts & instructions;Whole harness,earlier
+R12c63405ec,2026,2026-09,2026 Q3,Harness method,Preprint only,arXiv preprint arXiv:2609.20822,Context & memory;Tool interfaces;Planning & execution;Verification & recovery,later
+R142b848b19,2026,2026-09,2026 Q3,Harness method,Preprint only,arXiv preprint arXiv:2609.18849,Context & memory;Tool interfaces;Prompts & instructions,later
+R157dfde4a0,2026,2026-06,2026 Q2,Benchmark,Preprint only,arXiv preprint arXiv:2606.09764,Tool interfaces,earlier
+R163aa88b98,2026,2026-01,2026 Q1,Harness method,Conference,Findings of the Association for Computational Linguistics: EACL 2026,Planning & execution;Coordination;Verification & recovery;Prompts & instructions;Whole harness,earlier
+R17314d2181,2025,2024-05,2024 Q2,Harness method,Conference,Proceedings of the ACM on Web Conference 2025,Tool interfaces;Planning & execution;Coordination;Verification & recovery;Whole harness,earlier
+R1935a2f63f,2025,2024-06,2024 Q2,Benchmark,Conference,International Conference on Learning Representations,Tool interfaces;Planning & execution;Prompts & instructions,earlier
+R19deada642,2026,2026-09,2026 Q3,Harness method,Preprint only,arXiv preprint arXiv:2609.34276,Context & memory;Verification & recovery;Whole harness,later
+R1a11fca369,2026,2026-06,2026 Q2,Harness method,Conference,Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (ACL),Tool interfaces;Planning & execution;Prompts & instructions;Whole harness,earlier
+R1a983aaf14,2026,2026-09,2026 Q3,Benchmark,Workshop,"Third Workshop on Agents in the Wild: Safety, Security, and Beyond",Context & memory;Verification & recovery;Guardrails & permissions;Prompts & instructions,later
+R1cb55f4d48,2026,2026-09,2026 Q3,Benchmark,Conference,The Fortieth Annual Conference on Neural Information Processing Systems,Context & memory;Tool interfaces;Coordination;Prompts & instructions;Whole harness,later
+R1e00c43883,2024,2024-02,2024 Q1,Benchmark,Conference,Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers),Context & memory;Tool interfaces;Verification & recovery;Prompts & instructions;Whole harness,earlier
+R1e0843925b,2026,2026-07,2026 Q3,Harness method,Workshop,Proceedings of the Second Workshop for REsearch on Agent Language Models (REALM 2026),Context & memory;Prompts & instructions;Whole harness,later
+R1eedf512a5,2026,2026-08,2026 Q3,Benchmark,Preprint only,arXiv preprint arXiv:2608.10669,Guardrails & permissions;Prompts & instructions;Whole harness,later
+R1f02074366,2026,2026-06,2026 Q2,Benchmark,Preprint only,arXiv preprint arXiv:2606.05080,Prompts & instructions;Whole harness,earlier
+R1f09c047ee,2026,2026-11,2026 Q4,Harness method,Conference,The Fortieth Annual Conference on Neural Information Processing Systems,Context & memory;Verification & recovery;Whole harness,later
+R207713d5be,2026,2026-10,2026 Q4,Harness method,Preprint only,arXiv preprint arXiv:2610.40186,Planning & execution;Coordination;Verification & recovery;Whole harness,later
+R2173d09e5d,2026,2026-07,2026 Q3,Empirical comparison,Workshop,"COLM 2026 The 2nd Workshop on Lifelong Agents: Learning, Aligning, and Evolving",Context & memory;Coordination;Verification & recovery;Whole harness,later
+R22d0aa1fbd,2026,2026-02,2026 Q1,Benchmark,Conference,Forty-third International Conference on Machine Learning,Tool interfaces;Planning & execution;Whole harness,earlier
+R2300f8c604,2026,2026-07,2026 Q3,Empirical comparison,Preprint only,arXiv preprint arXiv:2607.08938,Tool interfaces;Verification & recovery;Prompts & instructions;Whole harness,later
+R23878b3db1,2026,2026-06,2026 Q2,Harness method,Conference,Findings of the Association for Computational Linguistics: EMNLP 2026,Context & memory;Planning & execution;Verification & recovery,earlier
+R2595620734,2026,2026-05,2026 Q2,Benchmark,Conference,CAIS '26,Whole harness,earlier
+R27fd5fef26,2026,2026-06,2026 Q2,Harness method,Preprint only,arXiv preprint arXiv:2606.26294,Context & memory;Coordination;Verification & recovery;Prompts & instructions;Whole harness,earlier
+R28c723e2ae,2026,2026-01,2026 Q1,Harness method,Conference,International Conference on Learning Representations,Planning & execution;Whole harness,earlier
+R298fbf670b,2026,2026-09,2026 Q3,Benchmark,Conference,"Advances in Neural Information Processing Systems (NeurIPS), Evaluations and Datasets Track",Context & memory;Prompts & instructions;Whole harness,later
+R2a81926568,2026,2026-05,2026 Q2,Benchmark,Preprint only,arXiv preprint arXiv:2605.18583,Prompts & instructions;Whole harness,earlier
+R2a9dfe71c2,2026,2026-11,2026 Q4,Harness method,Preprint only,arXiv preprint arXiv:2611.01560,Context & memory;Planning & execution;Whole harness,later
+R2cb8aa2f3a,2026,2026-04,2026 Q2,Harness method,Preprint only,arXiv preprint arXiv:2604.23069,Context & memory;Planning & execution,earlier
+R2ce7a34df2,2025,2025-09,2025 Q3,Harness method,Conference,Advances in Neural Information Processing Systems,Planning & execution;Coordination;Verification & recovery;Prompts & instructions;Whole harness,earlier
+R2e5103559d,2026,2026-06,2026 Q2,Harness method,Journal,Expert Systems with Applications,Context & memory;Planning & execution;Coordination;Verification & recovery;Prompts & instructions;Whole harness,earlier
+R2ef9534a0e,2026,2026-07,2026 Q3,Harness method,Preprint only,arXiv preprint arXiv:2607.15557,Context & memory;Prompts & instructions;Whole harness,later
+R2f83b328bd,2026,2026-10,2026 Q4,Harness method,Workshop,Proceedings of the 2nd International Workshop on Multi-Agent Systems Using Generative Artificial INtelligence for Automated Software Engineering,Context & memory;Verification & recovery,later
+R2ff602b0ef,2026,2026-08,2026 Q3,Harness method,Journal,Journal of King Saud University Computer and Information Sciences,Context & memory;Tool interfaces;Planning & execution;Coordination;Verification & recovery;Prompts & instructions;Whole harness,later
+R3046a6c22d,2026,2026-06,2026 Q2,Harness method,Journal,Journal of the American Medical Informatics Association,Coordination;Verification & recovery;Prompts & instructions,earlier
+R31fe3245b9,2026,2026-01,2026 Q1,Benchmark,Conference,Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing,Tool interfaces,earlier
+R337ab2d037,2026,2026-05,2026 Q2,Benchmark,Preprint only,arXiv preprint arXiv:2605.13950,Tool interfaces;Guardrails & permissions;Whole harness,earlier
+R33c7bbcb7d,2026,2026-10,2026 Q4,Harness method,Preprint only,arXiv preprint arXiv:2610.39319,Context & memory;Planning & execution;Verification & recovery;Whole harness,later
+R34a405fcd0,2026,2026-04,2026 Q2,Harness method,Conference,Proceedings of the 43rd International Conference on Machine Learning,Coordination;Prompts & instructions,earlier
+R3754629bca,2026,2026-09,2026 Q3,Benchmark,Conference,Advances in Neural Information Processing Systems (Evaluations and Datasets Track),Guardrails & permissions;Prompts & instructions,later
+R38aecb96ea,2026,2026-10,2026 Q4,Benchmark,Journal,Journal of Systems Architecture,Planning & execution;Verification & recovery,later
+R38e532fa8d,2026,2026-03,2026 Q1,Harness method,Conference,Third Conference on Language Modeling,Context & memory;Verification & recovery;Prompts & instructions;Whole harness,earlier
+R3bee76458e,2026,2026-06,2026 Q2,Empirical comparison,Workshop,Deep Learning for Code: Towards Human-Centered Coding Agents,Context & memory;Planning & execution;Coordination;Verification & recovery;Whole harness,earlier
+R3c374c6710,2026,2026-04,2026 Q2,Harness method,Journal,Transactions on Machine Learning Research,Context & memory;Tool interfaces;Planning & execution;Coordination,earlier
+R3c53a0681d,2026,2025-04,2025 Q2,Harness method,Journal,IEEE Transactions on Software Engineering,Planning & execution;Coordination;Verification & recovery;Whole harness,earlier
+R3c9e0ce6a9,2026,2026-01,2026 Q1,Empirical comparison,Preprint only,arXiv preprint arXiv:2601.06007,Context & memory,earlier
+R3cb5d5ac9b,2026,2026-01,2026 Q1,Harness method,Conference,Proceedings of the 43rd International Conference on Machine Learning,Context & memory;Whole harness,earlier
+R3da2482735,2026,2026-05,2026 Q2,Benchmark,Preprint only,arXiv preprint arXiv:2605.25200,,earlier
+R3e1d6b55d8,2026,2026-09,2026 Q3,Benchmark,Conference,The Fortieth Annual Conference on Neural Information Processing Systems Evaluations and Datasets Track,Whole harness,later
+R3e81f42b8a,2026,2025-07,2025 Q3,Harness method,Conference,Proceedings of the 15th International Joint Conference on Natural Language Processing and the 5th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (Volume 1: Long Papers),Coordination;Verification & recovery;Prompts & instructions;Whole harness,earlier
+R3f6ff6bcf4,2026,2026-05,2026 Q2,Benchmark,Conference,Proceedings of the 43rd International Conference on Machine Learning,Planning & execution;Verification & recovery;Prompts & instructions,earlier
+R4016ae0c66,2026,2026-07,2026 Q3,Benchmark,Conference,Findings of the Association for Computational Linguistics: EMNLP 2026,Context & memory;Prompts & instructions;Whole harness,later
+R4087644092,2026,2026-01,2026 Q1,Harness method,Preprint only,arXiv preprint arXiv:2601.12307,Context & memory;Planning & execution;Coordination;Prompts & instructions;Whole harness,earlier
+R408f617722,2026,2026-06,2026 Q2,Benchmark,Conference,Findings of the Association for Computational Linguistics: EMNLP 2026,Verification & recovery;Whole harness,earlier
+R413409992f,2026,2026-06,2026 Q2,Harness method,Preprint only,arXiv preprint arXiv:2606.10662,Context & memory;Coordination;Whole harness,earlier
+R41da994fb6,2026,2026-08,2026 Q3,Harness method,Conference,Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing,Prompts & instructions,later
+R44070a8077,2026,2026-06,2026 Q2,Empirical comparison,Preprint only,arXiv preprint arXiv:2606.10209,Context & memory,earlier
+R448899d17c,2025,2025-02,2025 Q1,Benchmark,Conference,Second Conference on Language Modeling,,earlier
+R46918514c0,2025,2025-12,2025 Q4,Benchmark,Conference,The Fortieth Annual Conference on Neural Information Processing Systems Evaluations and Datasets Track,Tool interfaces;Coordination;Guardrails & permissions;Whole harness,earlier
+R4747f8cac7,2026,2026-08,2026 Q3,Empirical comparison,Preprint only,arXiv preprint arXiv:2608.14036,Context & memory;Planning & execution;Prompts & instructions,later
+R48fbcd0312,2026,2026-05,2026 Q2,Harness method,Preprint only,arXiv preprint arXiv:2605.30785,Context & memory,earlier
+R4942003613,2026,2026-04,2026 Q2,Harness method,Preprint only,arXiv preprint arXiv:2604.25850,Context & memory;Tool interfaces;Verification & recovery;Prompts & instructions;Whole harness,earlier
+R4ad3f4df3a,2026,2026-08,2026 Q3,Harness method,Conference,Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing,Context & memory;Planning & execution;Coordination;Prompts & instructions;Whole harness,later
+R4ca3fc61f4,2026,2025-09,2025 Q3,Harness method,Journal,Proc. ACM Softw. Eng.,Guardrails & permissions;Whole harness,earlier
+R4ceab9ac46,2026,2026-09,2026 Q3,Benchmark,Preprint only,arXiv preprint arXiv:2609.29095,Tool interfaces;Verification & recovery;Guardrails & permissions;Prompts & instructions;Whole harness,later
+R4d3cffbc07,2026,2026-08,2026 Q3,Empirical comparison,Preprint only,arXiv preprint arXiv:2608.26218,Context & memory;Verification & recovery;Guardrails & permissions,later
+R4d695efd70,2026,2026-07,2026 Q3,Harness method,Preprint only,arXiv preprint arXiv:2607.20064,Context & memory;Tool interfaces;Whole harness,later
+R4db9df9311,2025,2025-09,2025 Q3,Harness method,Preprint only,arXiv preprint arXiv:2509.13313,Context & memory,earlier
+R4e22b1dfc9,2026,2026-08,2026 Q3,Harness method,Preprint only,arXiv preprint arXiv:2608.10538,Context & memory;Tool interfaces;Verification & recovery;Prompts & instructions,later
+R4ef446bfd5,2026,2026-01,2026 Q1,Empirical comparison,Conference,Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 6: Industry Track),Context & memory;Tool interfaces;Planning & execution;Coordination;Prompts & instructions,earlier
+R53508142d2,2026,2026-05,2026 Q2,Harness method,Preprint only,arXiv preprint arXiv:2605.29790,Context & memory;Coordination;Whole harness,earlier
+R53c9f57861,2026,2026-07,2026 Q3,Benchmark,Conference,Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: System Demonstrations,Tool interfaces;Verification & recovery;Guardrails & permissions;Whole harness,later
+R546a78704b,2026,2026-09,2026 Q3,Harness method,Preprint only,arXiv preprint arXiv:2609.29389,Context & memory;Tool interfaces;Verification & recovery,later
+R5528c0b1bf,2026,2026-10,2026 Q4,Harness method,Preprint only,arXiv preprint arXiv:2610.14224,Context & memory;Planning & execution;Prompts & instructions;Whole harness,later
+R55d0b720c9,2026,2026-02,2026 Q1,Harness method,Conference,Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing,Context & memory;Planning & execution;Verification & recovery;Guardrails & permissions;Whole harness,earlier
+R57a5d699ba,2025,2024-10,2024 Q4,Benchmark,Conference,International Conference on Learning Representations,Tool interfaces;Verification & recovery;Prompts & instructions;Whole harness,earlier
+R589c68242b,2026,2026-07,2026 Q3,Benchmark,Preprint only,arXiv preprint arXiv:2608.09988,Planning & execution,later
+R5a925e8f3f,2026,2026-10,2026 Q4,Harness method,Preprint only,arXiv preprint arXiv:2610.02351,Context & memory;Planning & execution;Verification & recovery;Guardrails & permissions;Prompts & instructions,later
+R5b9964ec4c,2026,2026-08,2026 Q3,Harness method,Preprint only,arXiv preprint arXiv:2608.24876,Context & memory;Planning & execution;Verification & recovery;Guardrails & permissions;Prompts & instructions;Whole harness,later
+R5c072e59df,2025,2025-12,2025 Q4,Harness method,Conference,Findings of the Association for Computational Linguistics: ACL 2026,Context & memory;Verification & recovery;Whole harness,earlier
+R5d0d9a7d5f,2025,2025-01,2025 Q1,Benchmark,Conference,International Conference on Learning Representations,Context & memory;Tool interfaces;Planning & execution;Prompts & instructions,earlier
+R5ef4ffb423,2026,2026-08,2026 Q3,Harness method,Preprint only,arXiv,Whole harness,later
+R614bd55597,2026,2026-08,2026 Q3,Benchmark,Preprint only,arXiv preprint arXiv:2608.14718,,later
+R64f153363a,2026,2026-11,2026 Q4,Harness method,Conference,Findings of the Association for Computational Linguistics: ACL 2026,Context & memory;Coordination;Whole harness,later
+R64f9d2530f,2026,2026-09,2026 Q3,Empirical comparison,Journal,IEEE Access,Context & memory,later
+R6600adf295,2026,2026-09,2026 Q3,Harness method,Preprint only,arXiv preprint arXiv:2609.26779,Context & memory;Planning & execution;Verification & recovery,later
+R6608b21ef3,2026,2026-07,2026 Q3,Harness method,Preprint only,arXiv preprint arXiv:2607.27309,Planning & execution;Prompts & instructions;Whole harness,later
+R679322db55,2026,2026-01,2026 Q1,Harness method,Conference,Findings of the Association for Computational Linguistics: ACL 2026,Context & memory;Whole harness,earlier
+R67a55c5434,2026,2026-05,2026 Q2,Benchmark,Conference,Findings of the Association for Computational Linguistics: ACL 2026,Planning & execution;Coordination,earlier
+R690c05daa8,2026,2026-07,2026 Q3,Benchmark,Preprint only,arXiv preprint arXiv:2607.07946,Whole harness,later
+R69a0edf18e,2026,2026-06,2026 Q2,Harness method,Preprint only,arXiv preprint arXiv:2606.22417,Context & memory;Tool interfaces;Whole harness,earlier
+R6a0d42574e,2026,2026-10,2026 Q4,Empirical comparison,Workshop,NeurIPS 2026 Workshop on Towards Test-Time Continual Learning Agents,Context & memory;Verification & recovery;Prompts & instructions;Whole harness,later
+R6adeb329f1,2026,2026-09,2026 Q3,Benchmark,Conference,The Fortieth Annual Conference on Neural Information Processing Systems Evaluations and Datasets Track,Context & memory;Planning & execution;Verification & recovery;Whole harness,later
+R6af9ff8aef,2026,2026-08,2026 Q3,Benchmark,Preprint only,arXiv preprint arXiv:2608.13331,Coordination;Prompts & instructions,later
+R6d03b416c1,2026,2026-04,2026 Q2,Benchmark,Conference,International Conference on Learning Representations,,earlier
+R6e77e2e6da,2026,2026-07,2026 Q3,Empirical comparison,Workshop,Proceedings of the Second Workshop for REsearch on Agent Language Models (REALM 2026),Context & memory;Prompts & instructions,later
+R723792fb53,2026,2026-08,2026 Q3,Harness method,Conference,Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing,Context & memory;Tool interfaces;Planning & execution;Whole harness,later
+R72cd6b46ba,2025,2025-06,2025 Q2,Harness method,Conference,Proceedings of The 29th International Conference on Artificial Intelligence and Statistics,Context & memory;Planning & execution;Verification & recovery,earlier
+R736dd6eeb1,2026,2026-10,2026 Q4,Harness method,Preprint only,arXiv preprint arXiv:2610.02163,Context & memory;Planning & execution,later
+R73b5366609,2026,2026-09,2026 Q3,Benchmark,Preprint only,arXiv preprint arXiv:2609.23570,Context & memory,later
+R76858154e1,2026,2026-10,2026 Q4,Harness method,Conference,Findings of the Association for Computational Linguistics: EMNLP 2026,Coordination;Verification & recovery;Guardrails & permissions;Prompts & instructions,later
+R76c7e06965,2025,2025-06,2025 Q2,Benchmark,Conference,Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2,Planning & execution;Coordination;Prompts & instructions,earlier
+R77ad56828c,2026,2025-05,2025 Q2,Harness method,Conference,Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers),Context & memory;Planning & execution;Verification & recovery;Prompts & instructions,earlier
+R787a1fca2e,2026,2026-10,2026 Q4,Benchmark,Preprint only,arXiv preprint arXiv:2610.24206,Tool interfaces;Guardrails & permissions;Whole harness,later
+R789cfa8f64,2026,2026-09,2026 Q3,Harness method,Preprint only,arXiv preprint arXiv:2609.35833,Tool interfaces;Planning & execution;Coordination;Verification & recovery;Whole harness,later
+R791d4f1957,2026,2026-04,2026 Q2,Harness method,Conference,Proceedings of the 43rd International Conference on Machine Learning,Context & memory;Planning & execution;Coordination;Whole harness,earlier
+R79da4d9e34,2026,2026-04,2026 Q2,Benchmark,Conference,International Conference on Learning Representations,Whole harness,earlier
+R7b2185b467,2026,2026-08,2026 Q3,Benchmark,Preprint only,arXiv preprint arXiv:2608.02287,Verification & recovery;Prompts & instructions;Whole harness,later
+R7b441d8d42,2026,2026-07,2026 Q3,Empirical comparison,Preprint only,arXiv preprint arXiv:2607.03691,Context & memory;Tool interfaces;Whole harness,later
+R7c906db007,2026,2026-01,2026 Q1,Harness method,Workshop,Proceedings of the Second Workshop for REsearch on Agent Language Models (REALM 2026),Planning & execution;Coordination,earlier
+R7f6a549584,2026,2026-07,2026 Q3,Benchmark,Conference,Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers),,later
+R8172288f23,2026,2026-10,2026 Q4,Harness method,Preprint only,arXiv preprint arXiv:2610.11655,Context & memory;Tool interfaces;Verification & recovery;Guardrails & permissions;Prompts & instructions;Whole harness,later
+R81b5796c1f,2026,2026-04,2026 Q2,Benchmark,Conference,The Fortieth Annual Conference on Neural Information Processing Systems Evaluations and Datasets Track,Prompts & instructions;Whole harness,earlier
+R82444229a9,2026,2026-07,2026 Q3,Benchmark,Preprint only,arXiv preprint arXiv:2607.14896,Prompts & instructions;Whole harness,later
+R8334f7dda7,2026,2026-01,2026 Q1,Harness method,Conference,International Conference on Learning Representations,Tool interfaces;Planning & execution;Coordination;Verification & recovery;Whole harness,earlier
+R83fbceff5e,2026,2026-10,2026 Q4,Harness method,Workshop,First Workshop on Meta Agents: Managing Agents that Manage Agents,Planning & execution;Coordination;Whole harness,later
+R862d698f7e,2026,2026-09,2026 Q3,Benchmark,Preprint only,arXiv preprint arXiv:2609.33356,Context & memory;Planning & execution;Prompts & instructions;Whole harness,later
+R86dcd34334,2026,2026-10,2026 Q4,Empirical comparison,Workshop,The Proceedings of the Workshop on Open Reasoning Across Cultures Languages (ORACLE),Guardrails & permissions,later
+R8779cd0d8f,2026,2026-01,2026 Q1,Harness method,Conference,Findings of the Association for Computational Linguistics: ACL 2026,Context & memory;Tool interfaces;Planning & execution;Coordination;Prompts & instructions;Whole harness,earlier
+R883402d379,2026,2026-05,2026 Q2,Benchmark,Preprint only,arXiv preprint arXiv:2605.14153,Prompts & instructions;Whole harness,earlier
+R8901a14780,2026,2026-07,2026 Q3,Benchmark,Preprint only,arXiv preprint arXiv:2607.20911,Context & memory;Whole harness,later
+R893fd61a88,2026,2026-08,2026 Q3,Harness method,Conference,Findings of the Association for Computational Linguistics: EMNLP 2026,Context & memory;Tool interfaces;Planning & execution;Verification & recovery;Whole harness,later
+R89b86a45bd,2026,2026-04,2026 Q2,Benchmark,Conference,International Conference on Learning Representations,Whole harness,earlier
+R8a42458a0e,2025,2025-04,2025 Q2,Benchmark,Conference,Proceedings of the 42nd International Conference on Machine Learning,Planning & execution;Prompts & instructions,earlier
+R8c7a92cf21,2026,2026-09,2026 Q3,Benchmark,Conference,The Fortieth Annual Conference on Neural Information Processing Systems,Prompts & instructions;Whole harness,later
+R8db4912cd2,2026,2026-06,2026 Q2,Harness method,Preprint only,arXiv preprint arXiv:2606.04536,Context & memory,earlier
+R908cc756a9,2026,2026-07,2026 Q3,Harness method,Conference,The Fortieth Annual Conference on Neural Information Processing Systems,Guardrails & permissions;Prompts & instructions,later
+R90a00c1157,2026,2026-09,2026 Q3,Empirical comparison,Conference,The Fortieth Annual Conference on Neural Information Processing Systems Evaluations and Datasets Track,,later
+R9274f387e1,2026,2026-06,2026 Q2,Harness method,Conference,Proceedings of the 43rd International Conference on Machine Learning,Context & memory,earlier
+R9545ba60ed,2026,2026-06,2026 Q2,Harness method,Preprint only,arXiv preprint arXiv:2606.22082,Context & memory;Planning & execution;Coordination;Verification & recovery;Guardrails & permissions;Whole harness,earlier
+R95b46eef00,2026,2026-04,2026 Q2,Benchmark,Conference,Intelligent Systems,Coordination,earlier
+R95e18bef70,2026,2026-05,2026 Q2,Benchmark,Workshop,NeurIPS 2026 Workshop Who Verifies the Agents? Toward Reliable Agent Development,Tool interfaces,earlier
+R977f42d7f2,2026,2026-11,2026 Q4,Benchmark,Conference,The Fortieth Annual Conference on Neural Information Processing Systems Evaluations and Datasets Track,Tool interfaces;Planning & execution;Whole harness,later
+R97cdf600b6,2025,2025-05,2025 Q2,Harness method,Conference,Advances in Neural Information Processing Systems,Context & memory;Coordination;Verification & recovery;Prompts & instructions;Whole harness,earlier
+R989ae53712,2026,2026-01,2026 Q1,Harness method,Workshop,"Proceedings of the First Workshop on Structured Understanding, Retrieval, and Generation in the LLM Era (SURGeLLM 2026)",Context & memory;Planning & execution;Whole harness,earlier
+R98c4864465,2026,2026-01,2026 Q1,Harness method,Conference,Findings of the Association for Computational Linguistics: EMNLP 2026,Context & memory,earlier
+R9a1377bc7f,2025,2024-06,2024 Q2,Harness method,Conference,International Conference on Learning Representations,Coordination;Verification & recovery,earlier
+R9a984ece91,2026,2026-04,2026 Q2,Harness method,Conference,International Conference on Learning Representations,Context & memory;Coordination;Verification & recovery,earlier
+R9ab95c6944,2026,2026-09,2026 Q3,Harness method,Preprint only,arXiv preprint arXiv:2609.01481,Context & memory;Planning & execution;Whole harness,later
+R9b58ecbdf0,2026,2026-09,2026 Q3,Harness method,Conference,The Fortieth Annual Conference on Neural Information Processing Systems,Planning & execution;Coordination;Verification & recovery;Prompts & instructions;Whole harness,later
+R9c9a3225e6,2026,2026-03,2026 Q1,Benchmark,Conference,Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing,Prompts & instructions;Whole harness,earlier
+R9d40d4918e,2026,2026-08,2026 Q3,Empirical comparison,Preprint only,arXiv preprint arXiv:2608.20169,Planning & execution;Whole harness,later
+R9d83925954,2026,2026-05,2026 Q2,Harness method,Preprint only,arXiv preprint arXiv:2605.08374,Context & memory,earlier
+R9eb67c90f6,2024,2024-05,2024 Q2,Harness method,Conference,Advances in Neural Information Processing Systems,Context & memory;Tool interfaces;Verification & recovery;Prompts & instructions;Whole harness,earlier
+R9f43d12aaf,2026,2026-05,2026 Q2,Benchmark,Conference,The Fortieth Annual Conference on Neural Information Processing Systems Evaluations and Datasets Track,Context & memory;Tool interfaces;Prompts & instructions,earlier
+Ra43d4f3b20,2026,2026-10,2026 Q4,Harness method,Workshop,Proceedings of the 1st International Workshop on Agentic AI for Next-Generation Software Development,Context & memory;Planning & execution;Coordination;Verification & recovery,later
+Ra47cdb08a0,2026,2026-07,2026 Q3,Harness method,Conference,Third Conference on Language Modeling,Context & memory;Tool interfaces;Whole harness,later
+Ra503e41b54,2026,2026-04,2026 Q2,Empirical comparison,Preprint only,arXiv preprint arXiv:2604.17849,Context & memory;Planning & execution;Verification & recovery;Prompts & instructions,earlier
+Ra5da0d0946,2026,2026-05,2026 Q2,Benchmark,Conference,The Fortieth Annual Conference on Neural Information Processing Systems Evaluations and Datasets Track,Planning & execution;Verification & recovery;Whole harness,earlier
+Ra623c5a380,2026,2026-09,2026 Q3,Benchmark,Conference,The Fortieth Annual Conference on Neural Information Processing Systems Evaluations and Datasets Track,Prompts & instructions;Whole harness,later
+Ra6bcd3c7a7,2026,2026-08,2026 Q3,Harness method,Preprint only,arXiv preprint arXiv:2608.05013,Planning & execution;Verification & recovery;Whole harness,later
+Ra7b768700d,2026,2026-09,2026 Q3,Harness method,Conference,Findings of the Association for Computational Linguistics: IJCNLP-AACL 2026,Context & memory;Coordination;Whole harness,later
+Ra84a0ad5fe,2026,2026-08,2026 Q3,Empirical comparison,Preprint only,arXiv preprint arXiv:2608.05990,Planning & execution;Verification & recovery;Prompts & instructions,later
+Ra98b46de49,2025,2024-09,2024 Q3,Benchmark,Journal,Transactions on Machine Learning Research,Planning & execution;Verification & recovery;Prompts & instructions;Whole harness,earlier
+Raa26356b27,2026,2026-06,2026 Q2,Benchmark,Conference,Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing,Tool interfaces;Prompts & instructions;Whole harness,earlier
+Rab6115e961,2026,2026-10,2026 Q4,Harness method,Conference,The Fortieth Annual Conference on Neural Information Processing Systems,Context & memory;Tool interfaces;Planning & execution;Verification & recovery;Prompts & instructions,later
+Rad262155f5,2026,2026-04,2026 Q2,Benchmark,Conference,The Fortieth Annual Conference on Neural Information Processing Systems Evaluations and Datasets Track,Planning & execution,earlier
+Rad61be262c,2026,2026-06,2026 Q2,Empirical comparison,Preprint only,arXiv preprint arXiv:2606.08529,Planning & execution;Coordination,earlier
+Raf84087bed,2026,2026-08,2026 Q3,Benchmark,Workshop,NeurIPS 2026 Workshop Who Verifies the Agents? Toward Reliable Agent Development,,later
+Raf91860c51,2026,2026-01,2026 Q1,Harness method,Conference,Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing,Context & memory;Verification & recovery,earlier
+Rafb087be69,2026,2026-11,2026 Q4,Harness method,Preprint only,arXiv preprint arXiv:2611.14980,Context & memory;Verification & recovery;Whole harness,later
+Rb1bf682dc4,2024,2024-06,2024 Q2,Benchmark,Preprint only,arXiv preprint arXiv:2406.12373,Context & memory;Planning & execution;Verification & recovery,earlier
+Rb23e3d0e6e,2026,2026-06,2026 Q2,Empirical comparison,Conference,Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing,Context & memory;Planning & execution,earlier
+Rb38f0f2813,2026,2026-05,2026 Q2,Harness method,Preprint only,arXiv preprint arXiv:2605.24539,Context & memory;Whole harness,earlier
+Rb912810711,2026,2026-05,2026 Q2,Empirical comparison,Conference,Proceedings of the ACM Conference on AI and Agentic Systems,Context & memory;Coordination;Verification & recovery;Prompts & instructions,earlier
+Rbb663e4ee4,2025,2025-08,2025 Q3,Empirical comparison,Preprint only,arXiv preprint arXiv:2508.21433,Context & memory;Whole harness,earlier
+Rbbbb903d31,2026,2026-04,2026 Q2,Harness method,Conference,International Conference on Learning Representations,Context & memory;Planning & execution;Prompts & instructions,earlier
+Rbbfe72a967,2026,2026-01,2026 Q1,Harness method,Conference,Findings of the Association for Computational Linguistics: EMNLP 2026,Context & memory;Planning & execution;Coordination;Verification & recovery,earlier
+Rbc2a832cb1,2025,2024-10,2024 Q4,Benchmark,Conference,International Conference on Learning Representations,Planning & execution;Verification & recovery;Guardrails & permissions;Whole harness,earlier
+Rbcbdcfd82e,2026,2026-01,2026 Q1,Benchmark,Conference,The Fourteenth International Conference on Learning Representations,Context & memory;Tool interfaces;Planning & execution,earlier
+Rbfd9e443a6,2026,2026-06,2026 Q2,Benchmark,Conference,The Fortieth Annual Conference on Neural Information Processing Systems Evaluations and Datasets Track,Tool interfaces;Guardrails & permissions,earlier
+Rc0f8802199,2026,2026-09,2026 Q3,Benchmark,Conference,Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing,Whole harness,later
+Rc0fcaabc52,2026,2026-08,2026 Q3,Harness method,Workshop,Proceedings of the Second Workshop for REsearch on Agent Language Models (REALM 2026),Context & memory,later
+Rc14b53b2bf,2026,2026-08,2026 Q3,Harness method,Workshop,NeurIPS 2026 Workshop Who Verifies the Agents? Toward Reliable Agent Development,Context & memory;Planning & execution;Verification & recovery;Guardrails & permissions;Prompts & instructions;Whole harness,later
+Rc1d6ac25ce,2026,2026-09,2026 Q3,Harness method,Conference,Findings of the Association for Computational Linguistics: EMNLP 2026,Context & memory;Coordination;Verification & recovery;Prompts & instructions;Whole harness,later
+Rc23696173c,2026,2026-06,2026 Q2,Harness method,Preprint only,arXiv preprint arXiv:2606.06324,Verification & recovery;Prompts & instructions;Whole harness,earlier
+Rc269364293,2026,2026-04,2026 Q2,Benchmark,Conference,Computer Vision -- ECCV 2026,Tool interfaces;Planning & execution;Whole harness,earlier
+Rc342326f5c,2026,2026-05,2026 Q2,Benchmark,Preprint only,arXiv preprint arXiv:2605.15040,Verification & recovery;Whole harness,earlier
+Rc446a7045e,2026,2026-03,2026 Q1,Benchmark,Conference,Proceedings of the 43rd International Conference on Machine Learning,Planning & execution;Prompts & instructions,earlier
+Rcacceaa924,2025,2025-06,2025 Q2,Benchmark,Conference,Advances in Neural Information Processing Systems,Context & memory;Planning & execution;Verification & recovery;Prompts & instructions;Whole harness,earlier
+Rcb8c7651ba,2026,2026-06,2026 Q2,Benchmark,Conference,The Fortieth Annual Conference on Neural Information Processing Systems Evaluations and Datasets Track,Planning & execution;Verification & recovery;Whole harness,earlier
+Rcc21c8f37d,2026,2026-05,2026 Q2,Harness method,Preprint only,arXiv preprint arXiv:2605.09278,Context & memory;Coordination;Verification & recovery;Guardrails & permissions,earlier
+Rcc4fda0791,2026,2026-10,2026 Q4,Harness method,Conference,The Fortieth Annual Conference on Neural Information Processing Systems,Whole harness,later
+Rcdc574da7b,2026,2026-08,2026 Q3,Harness method,Conference,Findings of the Association for Computational Linguistics: EMNLP 2026,Context & memory,later
+Rcedced42e5,2026,2026-09,2026 Q3,Harness method,Conference,The Fortieth Annual Conference on Neural Information Processing Systems,Context & memory;Prompts & instructions;Whole harness,later
+Rd3499c8470,2026,2026-04,2026 Q2,Benchmark,Conference,Proceedings of the 43rd International Conference on Machine Learning,Tool interfaces;Planning & execution;Prompts & instructions,earlier
+Rd62f85c5ac,2026,2026-09,2026 Q3,Harness method,Conference,Findings of the Association for Computational Linguistics: EMNLP 2026,Context & memory;Coordination,later
+Rd6fc8076e3,2026,2026-04,2026 Q2,Benchmark,Conference,International Conference on Learning Representations,Context & memory;Tool interfaces;Planning & execution;Whole harness,earlier
+Rd7e02e29e6,2026,2026-05,2026 Q2,Empirical comparison,Conference,Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing,Context & memory;Tool interfaces,earlier
+Rdb0683c612,2026,2026-01,2026 Q1,Harness method,Conference,Findings of the Association for Computational Linguistics: ACL 2026,Context & memory,earlier
+Rdb2a140893,2026,2026-03,2026 Q1,Benchmark,Conference,Proceedings of the 43rd International Conference on Machine Learning,Context & memory;Planning & execution;Coordination;Whole harness,earlier
+Rdbe1421383,2026,2026-07,2026 Q3,Harness method,Conference,Third Conference on Language Modeling,Context & memory;Planning & execution;Coordination;Whole harness,later
+Rdd3032a60b,2026,2026-01,2026 Q1,Harness method,Conference,Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers),Planning & execution;Coordination;Verification & recovery;Prompts & instructions;Whole harness,earlier
+Rddafd3477b,2026,2026-03,2026 Q1,Harness method,Conference,Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: System Demonstrations,Tool interfaces;Planning & execution;Prompts & instructions,earlier
+Rde3d61910a,2026,2026-07,2026 Q3,Harness method,Conference,Third Conference on Language Modeling,Context & memory;Tool interfaces;Prompts & instructions;Whole harness,later
+Rdf91fb198c,2026,2026-07,2026 Q3,Harness method,Preprint only,arXiv preprint arXiv:2607.18235,Context & memory;Planning & execution;Verification & recovery;Whole harness,later
+Rdfd2c824fb,2026,2026-11,2026 Q4,Benchmark,Workshop,Proceedings of the 19th ACM Workshop on Artificial Intelligence and Security,Guardrails & permissions;Prompts & instructions,later
+Re13bf28d29,2026,2026-10,2026 Q4,Empirical comparison,Preprint only,arXiv preprint arXiv:2610.00917,Whole harness,later
+Re191e4b7f6,2026,2026-07,2026 Q3,Harness method,Conference,Third Conference on Language Modeling,Context & memory;Tool interfaces;Verification & recovery;Prompts & instructions,later
+Re1aad10030,2026,2026-04,2026 Q2,Harness method,Journal,IEEE Access,Planning & execution;Coordination;Whole harness,earlier
+Re302567ab0,2026,2025-06,2025 Q2,Harness method,Journal,Transactions on Machine Learning Research,Context & memory;Planning & execution;Coordination;Prompts & instructions,earlier
+Re37b7920f9,2026,2026-10,2026 Q4,Harness method,Preprint only,arXiv preprint arXiv:2610.26770,Context & memory;Planning & execution;Coordination;Verification & recovery;Prompts & instructions;Whole harness,later
+Re8e56c532b,2026,2026-09,2026 Q3,Harness method,Conference,The Fortieth Annual Conference on Neural Information Processing Systems,Tool interfaces;Verification & recovery;Guardrails & permissions,later
+Re90b9839e9,2026,2026-07,2026 Q3,Harness method,Preprint only,arXiv preprint arXiv:2608.07545,Whole harness,later
+Re9b377d86d,2026,2026-09,2026 Q3,Harness method,Conference,Proceedings of the 34th ACM International Conference on Multimedia,Context & memory;Tool interfaces;Planning & execution;Whole harness,later
+Red637cb2f8,2026,2026-05,2026 Q2,Benchmark,Preprint only,arXiv preprint arXiv:2605.15128,Context & memory,earlier
+Ref2bece0af,2026,2026-10,2026 Q4,Benchmark,Conference,Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering,Tool interfaces;Planning & execution;Verification & recovery;Prompts & instructions;Whole harness,later
+Ref96124559,2026,2026-04,2026 Q2,Benchmark,Conference,Third Conference on Language Modeling,Prompts & instructions;Whole harness,earlier
+Rf13450fda5,2026,2026-06,2026 Q2,Harness method,Preprint only,arXiv preprint arXiv:2606.31551,Context & memory;Planning & execution;Verification & recovery;Whole harness,earlier
+Rf440b3c318,2026,2026-06,2026 Q2,Harness method,Workshop,CEUR Workshop Proceedings,Context & memory;Planning & execution,earlier
+Rf692036ff6,2026,2026-09,2026 Q3,Harness method,Conference,The Fortieth Annual Conference on Neural Information Processing Systems,Context & memory;Whole harness,later
+Rf6aa254518,2025,2025-09,2025 Q3,Benchmark,Conference,Proceedings of the 15th International Joint Conference on Natural Language Processing and the 5th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (Volume 1: Long Papers),Context & memory;Tool interfaces;Planning & execution;Coordination,earlier
+Rf6d6a4614c,2026,2026-08,2026 Q3,Harness method,Preprint only,arXiv preprint arXiv:2608.01964,Context & memory;Tool interfaces;Coordination;Verification & recovery;Whole harness,later
+Rf84a397acf,2026,2026-06,2026 Q2,Harness method,Conference,The Fortieth Annual Conference on Neural Information Processing Systems,Context & memory,earlier
+Rfa64d8b450,2026,2026-05,2026 Q2,Benchmark,Preprint only,arXiv preprint arXiv:2605.14355,Whole harness,earlier
+Rfad034b023,2026,2026-04,2026 Q2,Harness method,Conference,The Fortieth Annual Conference on Neural Information Processing Systems,Context & memory;Prompts & instructions;Whole harness,earlier
+Rfca61da474,2026,2026-03,2026 Q1,Harness method,Conference,Proceedings of the 43rd International Conference on Machine Learning,Context & memory;Planning & execution;Coordination;Verification & recovery,earlier
+Rfd172a9acb,2026,2026-05,2026 Q2,Harness method,Conference,Findings of the Association for Computational Linguistics: EMNLP 2026,Context & memory;Coordination;Verification & recovery;Guardrails & permissions;Whole harness,earlier
+Rfd624b62a0,2026,2026-10,2026 Q4,Harness method,Preprint only,arXiv preprint arXiv:2610.15459,Coordination;Verification & recovery,later

@@ -1,0 +1,8 @@
+rid,key,title
+R3da2482735,cheng2026grouptravelbench,GroupTravelBench: Benchmarking LLM Agents on Multi-Person Travel Planning
+R448899d17c,nathani2025mlgym,MLGym: A New Framework and Benchmark for Advancing AI Research Agents
+R614bd55597,zhang2026videogaia,VideoGAIA: A Benchmark for General AI Assistants on Agentic Video Understanding
+R6d03b416c1,lee2026conversation,From Conversation to Query Execution: Benchmarking User and Tool Interactions for EHR Database Agents
+R7f6a549584,xi2026agentgym,AgentGym2: Benchmarking Large Language Model Agents in De-Idealized Real-World Environments
+R90a00c1157,roush2026long,Long-Context Generation Is a Sampling Problem (When You Turn Up the Heat)
+Raf84087bed,tan2026touch,SWE-Touch: Benchmarking Coding Agents When Users Touch the Code

@@ -1,0 +1,9 @@
+part,own,n_own,other,n_other
+Context & memory,5.6,59,0.0,69
+Tool interfaces,10.05,14,0.8,22
+Planning & execution,2.5,25,0.44,44
+Coordination,2.55,27,0.83,30
+Verification & recovery,4.45,29,0.29,38
+Guardrails & permissions,0.55,7,2.2,3
+Prompts & instructions,6.33,18,1.3,43
+Whole harness,8.8,54,0.57,64

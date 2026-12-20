@@ -1,0 +1,12 @@
+part,studies,median,q1,q3,gain_k,winner_k,winner_n,weak_k,weak_n,cost_change,cost_n,cost_q1,cost_q3,lower_k
+Context & memory,84,1.74,-1.35,4.65,52,14,31,19,31,-6,34,-17,8,20
+Tool interfaces,29,5.5,-3.8,11.55,21,2,2,1,2,52,10,-13,261,3
+Planning & execution,57,1.4,-2.05,5.0,36,4,10,7,10,30,20,-4,131,6
+Coordination,42,0.87,-1.05,6.65,26,6,12,9,12,-12,14,-33,54,8
+Verification & recovery,54,2.1,-2.12,6.48,32,6,13,12,13,13,20,-19,79,8
+Guardrails & permissions,8,1.23,-0.45,2.9,5,1,1,1,1,,1,,,1
+Prompts & instructions,55,2.0,-0.1,6.58,40,1,10,4,10,-4,17,-25,30,9
+Whole harness,85,3.51,-0.23,10.39,59,20,35,23,35,0,36,-46,52,18
+Stronger model,60,12.15,5.3,21.09,60,,,,,,,,,
+Environment change,18,-2.37,-4.93,0.1,5,,,,,,,,,
+Evaluator change,13,-3.12,-4.3,-0.2,2,,,,,,,,,

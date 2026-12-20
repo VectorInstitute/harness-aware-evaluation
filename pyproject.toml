@@ -1,0 +1,36 @@
+[project]
+name = "harness-aware-evaluation"
+version = "1.0.0"
+description = "Systematic review pipeline behind 'Harness-Aware Evaluation of LLM Agents': search, AI-assisted screening and extraction with human checks, and synthesis."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.11"
+dependencies = [
+    "pyyaml>=6",
+    "requests>=2.31",
+    "numpy>=1.26",       # results (stage 9)
+    "matplotlib>=3.8",   # results (stage 9)
+]
+
+[project.optional-dependencies]
+api = ["anthropic>=0.40"]                                      # AI steps: screening, extraction, categories
+fulltext = ["pymupdf>=1.24", "pypdf>=4", "pdfplumber>=0.11"]   # stage 6: PDF -> text
+openreview = ["openreview-py>=1.40"]                           # stage 1: OpenReview search
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.6", "pre-commit>=3.7"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+extend-exclude = ["data", "results", "decisions", "docs"]
+
+[tool.ruff.lint]
+# Real problems only (pyflakes + syntax errors); no style rules, so the compact layout is kept.
+select = ["F", "E9"]

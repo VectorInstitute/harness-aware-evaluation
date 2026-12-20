@@ -1,0 +1,112 @@
+# What this review is about. Everything topic-specific lives here or in prompts/; the code only reads it.
+# For a review on another topic, rewrite this file together with protocol.yaml (search) and prompts/ (criteria, extraction).
+
+# Research questions: add or remove freely. Each lists the analyses that answer it (one file each in
+# slr/stage4_synthesis/analyses/); `python -m slr results` runs exactly these and writes results/summary.md.
+research_questions:
+  RQ1:
+    question: Which harness mechanisms do LLM-agent evaluations include or vary?
+    analyses: [studies_by_domain, components_by_domain, category_table]
+  RQ2:
+    question: How much does the harness change agent outcomes, compared with the model, environment, and evaluator?
+    analyses: [effects_by_component, harness_vs_model, effect_table, sensitivity]
+  RQ3:
+    question: How do harness mechanisms shift the Pareto frontier of accuracy versus cost for LLM agents?
+    analyses: [cost_vs_accuracy, reporting]
+
+# Analyses that describe the review itself, run whatever the RQs are. Each name is a file in slr/stage4_synthesis/analyses/.
+always: [corpus_figures, pipeline_figure, prisma_flow, combined_figure]
+
+# RQ2/RQ3: the groups every comparison is pooled into (rows of Fig. C, Table B, Fig. D), in display order, with colours.
+components:
+  - {name: "Context & memory", colour: "#0072B2"}
+  - {name: "Tool interfaces", colour: "#E69F00"}
+  - {name: "Planning & execution", colour: "#009E73"}
+  - {name: "Coordination", colour: "#CC79A7"}
+  - {name: "Verification & recovery", colour: "#D55E00"}
+  - {name: "Guardrails & permissions", colour: "#56B4E9"}
+  - {name: "Prompts & instructions", colour: "#B8A000"}
+  - {name: "Whole harness", colour: "#6A3D9A"}
+
+# Reference rows: comparisons that change another factor of the configuration instead of the harness.
+reference_rows:
+  model: "Stronger model"
+  environment: "Environment change"
+  evaluator: "Evaluator change"
+# Rows whose sign depends only on the order a paper lists the two sides: oriented from lower to higher score.
+oriented_rows: ["Stronger model"]
+
+# Which reported metrics count as task success (regex on metric + column name, case-insensitive).
+success_metric:
+  is: "succ|pass|solv|resolv|accura|\\bacc\\b|complet|\\bsr\\b|win rate"
+  is_not: "attack|harm|violat|unsafe|jailbreak|leak|asr\\b|refus|error rate|fail"     # e.g. 'attack success rate'
+
+# RQ1: the codebook categories (full definitions in mechanism_categories.csv): one-line gloss for Table A, short label for Fig. E.
+categories:
+  CM1: {gloss: "Rewrite old context into a summary", short: "Compaction"}
+  CM2: {gloss: "Cut or window the context without rewriting", short: "Context window"}
+  CM3: {gloss: "Fetch relevant documents on demand (RAG)", short: "Retrieval"}
+  CM4: {gloss: "Carry lessons or memories across tasks", short: "Long-term memory"}
+  CM5: {gloss: "Keep explicit notes or state within a task", short: "Task state"}
+  CM6: {gloss: "Choose and order what goes into the context", short: "Context assembly"}
+  TI1: {gloss: "Which tools or actions the agent has", short: "Tool set"}
+  TI2: {gloss: "How tools are described, called and parsed", short: "Tool design"}
+  TI3: {gloss: "Web or document search tools", short: "Web search"}
+  TI4: {gloss: "How tools are connected (MCP, APIs, wrappers)", short: "Tool protocols"}
+  PE1: {gloss: "Overall loop (ReAct, plan-then-act, pipelines)", short: "Control loop"}
+  PE2: {gloss: "Explore alternatives before acting (tree search)", short: "Tree search"}
+  PE3: {gloss: "Step, time, token or cost limits; stopping rules", short: "Budgets & stopping"}
+  PE4: {gloss: "Split the task into subtasks; replan", short: "Decomposition"}
+  CO1: {gloss: "One agent vs several; how many", short: "Multi-agent"}
+  CO2: {gloss: "Agent roles and who talks to whom", short: "Roles & topology"}
+  CO3: {gloss: "Combine several answers (debate, voting)", short: "Debate & voting"}
+  CO4: {gloss: "Route each step to a model or agent", short: "Routing"}
+  VR1: {gloss: "The agent checks its own output", short: "Self-reflection"}
+  VR2: {gloss: "Check by running tests, code or the environment", short: "Test feedback"}
+  VR3: {gloss: "A separate model or reviewer checks", short: "Judges"}
+  VR4: {gloss: "Generate several candidates, pick one", short: "Best-of-n"}
+  VR5: {gloss: "Retry, roll back or recover without a new check", short: "Error recovery"}
+  GP1: {gloss: "Run the agent in a sandbox or container", short: "Sandboxing"}
+  GP2: {gloss: "Limit what the agent may do; approvals", short: "Access control"}
+  GP3: {gloss: "Monitor or filter actions while the agent runs", short: "Runtime monitors"}
+  GP4: {gloss: "Keep the evaluation valid (hidden tests, no leaks)", short: "Eval integrity"}
+  PI1: {gloss: "Wording of system prompts and task instructions", short: "Instructions"}
+  PI2: {gloss: "Few-shot examples or reasoning prompts", short: "Few-shot & CoT"}
+  PI3: {gloss: "Reusable instruction files (SKILL.md, AGENTS.md, docs)", short: "Skill files"}
+  PI4: {gloss: "Prompts rewritten by an automatic procedure", short: "Auto-optimised prompts"}
+  WH1: {gloss: "Existing harnesses compared with each other", short: "Existing harnesses"}
+  WH2: {gloss: "A new harness compared with existing ones", short: "Proposed harness"}
+  WH3: {gloss: "Harnesses found by automatic search or evolution", short: "Evolving harnesses"}
+  WH4: {gloss: "One named harness used as the fixed setup", short: "Fixed harness"}
+
+# Components as coded at full-text screening (screening codes in mechanisms.csv); Coordination = LOOP in multi-agent studies.
+screening_groups:
+  - {name: "Context & memory", codes: ["CTX"]}
+  - {name: "Tool interfaces", codes: ["TOOL"]}
+  - {name: "Planning & execution", codes: ["BUDGET", "LOOP", "SAMPLE", "STOP"]}
+  - {name: "Coordination", codes: []}
+  - {name: "Verification & recovery", codes: ["CHECK", "ERR"]}
+  - {name: "Guardrails & permissions", codes: ["ENV", "GOV"]}
+  - {name: "Prompts & instructions", codes: ["PROMPT"]}
+  - {name: "Whole harness", codes: ["WHOLE"]}
+
+# Application domains (Figs A-B). The AI labels each study with one of `list` (prompt: prompts/domains.md);
+# `fallback` is a keyword rule on the title + abstract, first match wins, used only when no label is available.
+domains:
+  list:
+    - "Software engineering"
+    - "Web, GUI & mobile"
+    - "Tools, APIs & MCP"
+    - "Security & safety"
+    - "Science, health & finance"
+    - "Embodied, games & 3D"
+    - "Dialogue & assistants"
+    - "General & multi-domain"
+  other: "General & multi-domain"
+  fallback:
+    - {name: "Software engineering", regex: "\\b(code|coding|software|swe-?bench|repositor|program repair|bug|terminal|developer|commit|pull request)"}
+    - {name: "Web, GUI & OS", regex: "\\b(web|browser|gui|computer[- ]use|mobile|android|ios\\b|desktop|screen|operating system|\\bos\\b)"}
+    - {name: "Security & safety", regex: "\\b(attack|inject|jailbreak|safety|secur|malicious|privacy|red[- ]team|adversar|harm)"}
+    - {name: "Science, health & finance", regex: "\\b(medic|clinic|health|chemi|biolog|scien|financ|legal|material|physics|math)"}
+    - {name: "Tools, APIs & MCP", regex: "\\b(tool|api|mcp|function call)"}
+    - {name: "Dialogue & assistants", regex: "\\b(conversation|dialog|customer|user simulat|assistant|chat)"}

@@ -1,0 +1,645 @@
+rid,title,reviewer1,reviewer2,basis,final
+R7d84d7e505,Agent Card Poisoning: Measuring Discovery-Layer Injection Attacks and Defenses in A2A Systems,exclude,exclude,agreement,exclude
+R4ef446bfd5,Agentic Context Strategies for Multi-Format Document Understanding: When Should Language Models Use Tools?,include,include,agreement,include
+R69a0edf18e,Code Isn't Memory: A Structural Codebase Index Inside a Coding Agent,include,exclude,discussion,include
+R9545ba60ed,CodeTeam: An LLM-Powered Multi-Agent Framework for Repository-Level Code Generation,include,include,agreement,include
+Rb912810711,"Context, Reasoning, and Hierarchy: A Cost-Performance Study of Compound LLM Agent Design in an Adversarial POMDP",include,include,agreement,include
+R2cb8aa2f3a,ContextWeaver: Selective and Dependency-Structured Memory Construction for LLM Agents,include,include,agreement,include
+Rde2683a5c4,Continual Harness: Online Adaptation for Self-Improving Foundation Agents,exclude,include,discussion,exclude
+R4d57ee8989,Cost-Constrained Automatic Workflow Search for Small LLM Agents,exclude,exclude,agreement,exclude
+R83fbceff5e,Credit Where Credit Is Due: Contrastive Attribution Topology Search for Multi-Agent Systems,exclude,include,discussion,include
+R1a6a892f0a,Exp-SWE-Agent: A Memory-Enhanced Coding Agent for Sequential Issue Resolution,exclude,include,discussion,exclude
+R1370e936c8,GuidelineGuard: An Agentic Retrieval-Augmented Generation Framework with Sentence-Level Citation Auditing for Guideline-Grounded Question Answering,exclude,exclude,agreement,exclude
+R1e0843925b,Is Progressive Disclosure All You Need for Long-Context Agents?,include,include,agreement,include
+R9daba87768,Making SRL Scaffolding Explicit: A Cybernetic Multi-Role Agentic Workflow for Tutor Response Generation,exclude,exclude,agreement,exclude
+R7948a7733f,MAM-PT: A Memory-Augmented Middleware for Enhancing Automated Penetration Testing,exclude,include,discussion,exclude
+Rf60b7b3de4,PatchBoard: Schema-Grounded State Mutation for Reliable and Auditable LLM Multi-Agent Collaboration,exclude,exclude,agreement,exclude
+R4d695efd70,PRO-LONG: Programmatic Memory Enables Long-Horizon Reasoning,include,include,agreement,include
+Rcd03d9d598,RCR-Router: Efficient Role-Aware Context Routing for Multi-Agent LLM Systems with Structured Memory,exclude,include,discussion,exclude
+R4087644092,Rethinking the Value of Multi-Agent Workflow: A Strong Single Agent Baseline,include,include,agreement,include
+Rad61be262c,Scaffold Effects on GAIA: A Controlled Comparison,exclude,include,discussion,include
+R8db4912cd2,Scaling Self-Evolving Agents via Parametric Memory,include,include,agreement,include
+Rf2204cae0e,ScopeAct: Scoping Decision Models for Reliable Multi-Step Execution in Mobile GUI Agents,exclude,include,discussion,exclude
+R9eb67c90f6,SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering,include,include,agreement,include
+Rbb663e4ee4,The Complexity Trap: Simple Observation Masking Is as Efficient as LLM Summarization for Agent Context Management,exclude,include,discussion,include
+Rd715b07322,The Devil Is in the Interface: Evaluating How Tool Architecture Shapes Coding Agent Behavior,exclude,include,discussion,exclude
+Ra43d4f3b20,Who Should Own the Loop? Harness Decomposition for Small-Model Repository Repair,include,include,agreement,include
+R75f59d8df2,ZEBRA: Zero-shot Budgeted Resource Allocation for LLM Orchestration,exclude,exclude,agreement,exclude
+Ra98b46de49,CORE-Bench: Fostering the Credibility of Published Research Through a Computational Reproducibility Agent Benchmark,include,include,agreement,include
+R9f43d12aaf,MemArena: An Ego-Centric Benchmark for On-Device Agentic Personal Memory Assistants at Scale,include,include,agreement,include
+R4ceab9ac46,"Where Does Exactly-Once Live? Model, Harness, and Tool-Contract Effects on Duplicate Side Effects in LLM Agents",include,include,agreement,include
+R9d40d4918e,Task-CoEvolve: Efficient Harness Optimization via Adaptive Validation Task Selection,include,include,agreement,include
+R6adeb329f1,A Process-Level Evaluation of LLM Discovery Agents,include,include,agreement,include
+Rcedced42e5,A Self-Evolving Framework for Efficient Terminal Agents via Observational Context Compression,include,include,agreement,include
+Rc4c50b1384,Adaptive Auto-Harness: Sustained Self-Improvement for Agentic System Deployment on Open-Ended Task Streams,exclude,exclude,agreement,exclude
+Rbfd552bca0,Agents that Matter: How Subtle Choices Shape Agent Attribution in Multi-Agent Systems,exclude,include,discussion,exclude
+Rdddf6f5fa3,"CacheMAS: Cache Communication for Single-Pass, Jointly-Optimized Multi-Agent Systems",exclude,include,discussion,exclude
+Rc1d6ac25ce,"Compile, Don't Memorize: A Context Compilation Architecture (CCA) for In-Context Learning",include,include,agreement,include
+R3c374c6710,"Complete Cyclic Subtask Graphs for Tool-Using LLM Agents: Flexibility, Cost, and Bottlenecks in Long-Horizon Workflows",include,include,agreement,include
+R5eee4bc6ac,Does a Language Server Save Tokens for Coding Agents? A Measurement Methodology and Preliminary Study,exclude,include,discussion,exclude
+R7b441d8d42,Don't Blame the Large Language Model: How Agent Harness Evolution Shapes Coding Agent Quality,include,exclude,discussion,include
+R88c45b37cb,Dynamic Risk Assessments for Offensive Cybersecurity Agents,include,exclude,discussion,exclude
+Re262dc3cdb,EMPIRICAL COMPARISON OF AGENT COMMUNICATION PROTOCOLS FOR TASK ORCHESTRATION,exclude,exclude,agreement,exclude
+R98a71d4997,Evidence-grounded benchmarking of retrieval-augmented generationarchitectures for scientific claim verification,exclude,exclude,agreement,exclude
+R0e73d626ab,"ExecuGraph: A Multi-Agent, Execution-Grounded Framework for Reliable Backend Code Synthesis with Large Language Models",exclude,include,discussion,exclude
+Rdbe1421383,FlowEvo: Self-Evolving Agents through the Co-Evolution of Workflows and Executable Skills,include,include,agreement,include
+R3e1d6b55d8,Harbor Adapters and Harbor-Index: Infrastructure and a Curated Meta-Dataset for Large-Scale Agentic Evaluation,include,include,agreement,include
+R5528c0b1bf,Harness^2: Recursive Agent Harnessing for an Open World,include,include,agreement,include
+Re37b7920f9,HarnessPro: Recursive Harness Self-Improvement with Pareto Optimization for Performance-Cost Trade-offs,include,include,agreement,include
+Rfa89753a51,LAMaS: A Modular Platform for Learning Low-Latency Multi-Agent Orchestration,exclude,exclude,agreement,exclude
+R4274ce2913,Learning Query-Aware Budget-Tier Routing for Runtime Agent Memory,exclude,include,discussion,exclude
+Rf440b3c318,Loc2Repair: A Framework for Evaluating the Impact of File-Level Issue Localization in Repo-Level LLM Repair,include,include,agreement,include
+R0f78eb86b8,MASTA: A Feedback-Scheduled Multi-Agent System for End-to-End Tamarin Modeling and Analysis,exclude,include,discussion,exclude
+R9a984ece91,Multi-Agent Debate with Memory Masking,include,include,agreement,include
+R789cfa8f64,Neurosymbolic Routing for Reliable Reasoning on Resource-Constrained Edge Devices,exclude,include,discussion,include
+Rf013b1552b,NINJA: A Navigator-Inspector Joint Architecture for Context-Efficient Issue Localization,exclude,include,discussion,exclude
+R98c4864465,Prism: Persistent Faceted File Memory for Cost-Efficient Coding Agents,exclude,include,discussion,include
+R5b9964ec4c,Recursive Experiential-Working Memory Evolution for Long-Horizon Agent Harnesses,include,include,agreement,include
+R4d3cffbc07,"Same Model, Different Harness: Different Coding-Agent Results",include,include,agreement,include
+R3bee76458e,The Scaffold Effect in Coding Agents: Harness Choice as a Hidden Variable in Coding-Agent Evaluation,exclude,include,discussion,include
+Raef04e81e8,What Context Does a Coding Agent Actually Need to Act?,exclude,include,discussion,exclude
+R00d653d962,"When Does Mixing Models Pay? Open Fusion, a Bounded Mixture-of-Agents Runtime, and Registered Evidence from Local Coding Benchmarks",exclude,include,discussion,exclude
+R8bf6a0561c,"A red teaming framework for evaluating robustness of AI-enabled security orchestration, automation, and response systems",exclude,exclude,agreement,exclude
+R6287feb1ef,A T-API-Compliant ReAct Agentic Loop for Optical Networks: Generic vs. Domain-Specific Tool Abstractions,exclude,exclude,agreement,exclude
+R175d21b67c,Agent-Diff: Benchmarking LLM Agents on Enterprise API Tasks via Code Execution with State-Diff-Based Evaluation,exclude,exclude,agreement,exclude
+R142b848b19,"Ask the Tool, Don't Guess: Agent Tool Calls Hold Their Progress, and the Serving System Should Read It",include,include,agreement,include
+R163aa88b98,BayesFlow: A Probability Inference Framework for Meta-Agent Assisted Workflow Generation,include,include,agreement,include
+R093a67c2c9,DDBench: A Benchmark for Agentic Debugging on Distributed Systems,exclude,exclude,agreement,exclude
+R69ec4f82d6,FAAB: A Benchmark for Fault Detection and Responsibility Attribution in Financial Multi-Agent Workflows,exclude,exclude,agreement,exclude
+R0a687d40e7,FaulT-Bench: Towards Benchmarking Network Troubleshooting LLM Agents under Unreliable User Tickets,exclude,exclude,agreement,exclude
+R9b58ecbdf0,FlowMAS: Learning Multi-Agent Workflow Topology via Information-guided Generative Flow Network,include,include,agreement,include
+Rbf65cc5bbc,Grounding AI Agents in Contracts: An Empirical Evaluation of Spec-Driven Test Generation,exclude,exclude,agreement,exclude
+R1f09c047ee,HeMeR: Heterogeneous Memory Reconciliation for Embodied Agents via Structured KV Reuse,exclude,include,discussion,include
+R5881b79279,Joint Evaluation : A Human + LLM + Multi-Agents Collaborative Framework for Comprehensive AI Safety (Jo.E),exclude,include,discussion,exclude
+R44070a8077,"Less Context, Better Agents: Efficient Context Engineering for Long-Horizon Tool-Using LLM Agents",exclude,include,discussion,include
+R676c0a733d,Less Is More: Measuring How LLM Involvement Affects Chatbot Accuracy in Static Analysis,exclude,exclude,agreement,exclude
+Re216b29a7d,LLMTM: Benchmarking and Optimizing LLMs for Temporal Motif Analysis in Dynamic Graphs,exclude,exclude,agreement,exclude
+R207713d5be,Locating and Closing Information Gaps in Multi-Agent Systems,include,include,agreement,include
+R4c93f5a29a,MANTA: Multi-Agent Network Topology Adaptation for Self-Evolving Multi-Agent Systems,exclude,exclude,agreement,exclude
+R33c7bbcb7d,ProLoop: Progress-Aware Closed-Loop Framework via Structured State Relations for Long-Horizon Robotic Task Planning,include,include,agreement,include
+Rbbfe72a967,RCR-Router:Role-Conditioned Context Routing for Resource-Efficient Multi-Agent LLM Systems,include,include,agreement,include
+Ref2bece0af,RegoMender: A Multi-agent Framework for Automated Rego Policy Repair,include,include,agreement,include
+R3ec17b8c60,Repository-Level Code Generation with Retrieval-Augmented Large Language Model Agents,exclude,include,discussion,exclude
+Rb88f4556a3,RICO-Mem: Conflict-Aware Memory Management for Long-Term LLM Agents,exclude,exclude,agreement,exclude
+R3a000be356,RIVA: Leveraging LLM Agents for Reliable Configuration Drift Detection,exclude,exclude,agreement,exclude
+R2bb44587eb,Routed Graph Handoff: Adaptive Format Selection for Multi-Agent LLM Delegation,exclude,include,discussion,exclude
+R27fd5fef26,"The Red Queen G\""odel Machine: Co-Evolving Agents and Their Evaluators",include,include,agreement,include
+R460fb8f88d,Two Thirds of the Best-of-K Oracle Band in Tool Agents Is Unreachable by Reward-Free Selection,exclude,exclude,agreement,exclude
+R73b5366609,VibeMemBench: Evaluating Memory Systems for Coding Agents on Real Repository Coding Tasks,include,include,agreement,include
+R4dd1dc9fcd,Vision Wormhole: Latent-Space Communication in Heterogeneous Multi-Agent Systems,exclude,exclude,agreement,exclude
+Rda9b230514,VOCA: A VLM-Optimized Call Approach for Zero-Shot Navigation Using Target-Context Cues,exclude,exclude,agreement,exclude
+R7d794721e8,Auditing Reward Hackability in Code RL Training Environments,exclude,exclude,agreement,exclude
+Rfd7c004161,Automated Penetration Testing with LLM Agents and Classical Planning,exclude,exclude,agreement,exclude
+Rb06e6210df,EnvPilot: Systematic Design and Evaluation of an Experience-Augmented Agent for Software Environment Setup,exclude,exclude,agreement,exclude
+Raa26356b27,MacAgentBench: Benchmarking AI Agents on Real-World macOS Desktop,include,include,agreement,include
+R298fbf670b,MEME: Multi-Entity & Evolving Memory Evaluation,include,include,agreement,include
+R76c7e06965,AssetOpsBench: Benchmarking AI Agents for Task Automation in Industrial Asset Operations and Maintenance,include,include,agreement,include
+R31c0db4fe7,Benchmarking Large Language Models for Geolocating Colonial Virginia Land Grants,exclude,exclude,agreement,exclude
+Rb0d4a6e39d,BiomniBench: Process-level Evaluation of LLM Agents for Real-world Biomedical Research,exclude,exclude,agreement,exclude
+R8ba25cca7a,BioXArena: Benchmarking LLM Agents on Multi-Modal Biomedical Machine Learning Tasks,exclude,exclude,agreement,exclude
+R9c9a3225e6,Can AI Agents Answer Your Data Questions? A Benchmark for Data Agents,include,include,agreement,include
+R5d1a9cd232,Can Coding Agents Migrate to Post-Quantum Cryptography?,exclude,exclude,agreement,exclude
+R4016ae0c66,EvoAgentBench: Benchmarking Agent Self-Evolution via Ability Transfer,include,include,agreement,include
+R883402d379,ExploitBench: A Capability Ladder Benchmark for LLM Cybersecurity Agents,include,include,agreement,include
+Rd4013660db,Hunt Instead of Wait: Evaluating Deep Data Research on Large Language Models,exclude,exclude,agreement,exclude
+R8227e9371c,Plan-Then-Verify: Verifier-First Planning for Early Feasibility Validation in LLM Agent Systems,exclude,exclude,agreement,exclude
+R3f6ff6bcf4,Rule2DRC: Benchmarking LLM Agents for DRC Script Synthesis with Execution-Guided Test Generation,include,include,agreement,include
+R93a61bbd81,TRUST-BENCH: A Synthetic Japanese Financial-Group Benchmark for Enterprise Document Access in Coding Agents,exclude,exclude,agreement,exclude
+R46918514c0,VeruSAGE-Bench: A Benchmark Suite for Rust System Verification,include,include,agreement,include
+Rc0f8802199,VEX-Bench: Benchmarking LLM Agents for Assessing Exploitability of Software Supply Chain Vulnerabilities,include,include,agreement,include
+R3c53a0681d,AdaCoder: An Adaptive Planning and Multi-Agent Framework for Function-Level Code Generation,include,include,agreement,include
+R9274f387e1,AdaMEM: Test-Time Adaptive Memory for Language Agents,include,include,agreement,include
+R56ecf01b96,AgentRadio: Passive Awareness for Long-Horizon Multi-Agent Collaboration,exclude,include,discussion,exclude
+Rb660dfc55a,AgentTailor: A Semantic-Aware LLM-Based Multi-Agent System with Actor-Critic Structure,exclude,exclude,agreement,exclude
+Rb23e3d0e6e,Are Online Skill and Memory Modules Always Worth Their Tokens? A Budget-Constrained Study of Web Agents,include,include,agreement,include
+R4cb39ed9e4,Benchmarking LLM Tool Orchestration in Resource-Constrained Agentic Workflows: Native MCP Function Calling vs Code Mode,exclude,exclude,agreement,exclude
+R2300f8c604,"Better Harnesses, Smaller Models: Building 90% Cheaper Agents via Automated Harness Adaptation",include,include,agreement,include
+R12d3b6490c,Beyond Fact Retrieval: Episodic Memory for RAG with Generative Semantic Workspaces,exclude,exclude,agreement,exclude
+Re1aad10030,Beyond Single-Framework Architectures: A Systematic Evaluation and Hybrid Design for Scalable Multi-Agent Coordination,include,include,agreement,include
+R02a087ec3f,Causal Episodic Memory for Feedback-Driven Agent Repair,exclude,exclude,agreement,exclude
+R6600adf295,CliffCompaction: Cost-Efficient Compaction for Long-Horizon Coding Agents,include,include,agreement,include
+Rc0fcaabc52,CodeGrep: An RL-Trained Retrieval Agent for LLM Coding Agents,include,exclude,discussion,include
+Rafb087be69,CoLFA: Collaboration-Guided Lightweight Failure Attribution for LLM-Based Multi-Agent Systems,exclude,include,discussion,include
+R33d08f4626,Constrained-Action AI Remediation for SIEM/XDR via a NeMo-Guardrails Proxy,exclude,exclude,agreement,exclude
+R31fc0d21c3,Context Language Models,exclude,exclude,agreement,exclude
+Rd62f85c5ac,CreaMem: A Scene-Aware Memory Architecture for Personalized Agents,include,include,agreement,include
+R2fd54fcfeb,CtxFuzz: Context-Aware Directed Fuzzing via Runtime Fuzzer-Agent Cooperation,exclude,exclude,agreement,exclude
+R889e4533ca,CVE-Pilot: Failure-Aware Tool Orchestration for Code LLM Agents on CVE-Bench,exclude,include,discussion,exclude
+Re218da7c94,DAGP: Difficulty-Aware Graph Pruning for LLM-Based Multi-Agent System,exclude,exclude,agreement,exclude
+R413409992f,Decentralized Multi-Agent Systems with Shared Context,include,include,agreement,include
+Rad8ba9f875,Deterministic vs. LLM-Controlled Orchestration for COBOL-to-Python Modernization,exclude,exclude,agreement,exclude
+R679322db55,EMA: An Episodic Memory Agent for Efficient and Selective Memory,include,include,agreement,include
+Re13bf28d29,Finding the Right Fit: Model-Harness Interactions across Agent Tasks,include,include,agreement,include
+R760ff0b913,FocusAgent: Simple Yet Effective Ways of Trimming the Large Context of Web Agents,include,exclude,discussion,exclude
+R70099d4134,GLIDE: Generalized Layer-wise Intrinsic Distributional Evaluation for Heterogeneous LLM Agents,exclude,exclude,agreement,exclude
+Rdd3032a60b,LLM-as-Scheduler: Agentic Workflow Dynamic Scheduling,exclude,include,discussion,include
+Rf6d6a4614c,LongHorizon-Harness: Advancing Long-Horizon Agents for Real-World Tasks,include,include,agreement,include
+Rd7e02e29e6,Masking Stale Observations Helps Search Agents -- Until It Doesn't: A Regime Map and Its Mechanism,include,include,agreement,include
+R8303dfdd77,"Measuring the Wrong Number: Cost-Aware, Correctness-Gated Evaluation of Efficiency Claims in Multi-turn Agentic Coding",exclude,exclude,agreement,exclude
+Raf91860c51,MemGuard: Persisting Verifier Signals for LLM-Agent Memory Governance,include,include,agreement,include
+R5d0da0a13a,MemGUI-Agent: An End-to-End Long-Horizon Mobile GUI Agent with Proactive Context Management,exclude,exclude,agreement,exclude
+Rab6115e961,MemPlan: Memory-Conditioned PDDL Planning for Partially Observable Text Environments,include,include,agreement,include
+R38e532fa8d,Meta-Harness: End-to-End Optimization of Model Harnesses,include,include,agreement,include
+R9a1377bc7f,MIXTURE-OF-AGENTS ENHANCES LARGE LANGUAGE MODEL CAPABILITIES,include,include,agreement,include
+Re9b377d86d,MM-ContextFold: Context Folding for Multimodal Agentic Retrieval,include,include,agreement,include
+R7d12c0e408,MRIF: Verifiable meta-reasoning for risk-controlled tool use in LLM agents,exclude,exclude,agreement,exclude
+R36d235fa38,NVIDIA-labs OO Agents: Native Python Object-Oriented Agents,exclude,include,discussion,exclude
+Ra6bcd3c7a7,OneDayAgent: Towards a Long-Horizon Harness for Autonomous Agents,include,include,agreement,include
+Ra3799e36b3,SciVisAgentSkills: Design and Evaluation of Agent Skills for Scientific Data Analysis and Visualization,exclude,exclude,agreement,exclude
+Rf84a397acf,Self-Compacting Language Model Agents,exclude,include,discussion,include
+Re4226a84d3,Separable Pathways for Causal Reasoning: How Architectural Scaffolding Enables Hypothesis-Space Restructuring in LLM Agents,exclude,exclude,agreement,exclude
+R6a9192f684,SkillJuror: Measuring How Agent Skill Organization Changes Runtime Behavior,exclude,exclude,agreement,exclude
+R1a936ddf84,Think Twice Before You Act: Protecting LLM Agents Against Tool Description Poisoning via Isolated Planning,exclude,exclude,agreement,exclude
+Re23599bed3,Towards autonomous urban drainage modelling: evaluating AI agent architectures for automated SWMM calibration,exclude,exclude,agreement,exclude
+Rb6b935a216,Towards Reliable Context Compression for Long-Horizon Agents: An Empirical Study of Execution Instability,exclude,exclude,agreement,exclude
+Rd16395c39f,Understanding Gaps in LLM Pipelines Towards Scalable Fuzzing Harness Generation: An Empirical Study and Enhancement,exclude,include,discussion,exclude
+Re53c6cc3f3,VeriCUA: Learning Proactive Verification for Reliable GUI Agent Rewards,exclude,include,discussion,exclude
+Rd0cde142cf,Verifiable Memory: Learning Unified Memory Management with Local and Global Verifiers for Large Language Model Agents,exclude,include,discussion,exclude
+R748f057689,WHALE: A Simple Recipe for Joint Harness-Weight Optimization,exclude,exclude,agreement,exclude
+R3f33319421,Where should control sit? Reliability-cost trade-offs in delegating water distribution network optimisation to LLM agents,exclude,exclude,agreement,exclude
+R03871d3497,SPIRAL: Symbolic LLM Planning via Grounded and Reflective Search,exclude,exclude,agreement,exclude
+Rc082e1e3cf,DataFactory: Collaborative multi-agent framework for advanced table question answering,exclude,exclude,agreement,exclude
+R690c05daa8,"DeepSWE: Measuring Frontier Coding Agents on Original, Long-Horizon Engineering Tasks",include,include,agreement,include
+R06ddb40137,GeoNatureAgent (GNA): A Framework and Benchmark for Pre-Production Evaluation of Tool-Using Agents on Geospatial and Environmental Tasks,include,include,agreement,include
+Raf84087bed,SWE-Touch: Benchmarking Coding Agents When Users Touch the Code,include,include,agreement,include
+R7d50513708,"A Unified Issue Resolution Benchmark for Requirement Clarification, Planning, and Code Generation for Coding Agents",exclude,include,discussion,exclude
+Rbc4386e026,BigFinanceBench: A Workflow-Grounded Benchmark for Financial-Research Agents,exclude,exclude,agreement,exclude
+R7fd6d33237,ClinMAS: A Knowledge-Grounded Multi-Agent Simulation Framework for Evaluating Clinical Reasoning in LLMs,exclude,exclude,agreement,exclude
+R31fe3245b9,"COIN: A Live, Large-scale Benchmark for Semantics-to-Input Code Reasoning",include,include,agreement,include
+R1b140d148a,PhysicianBench: Evaluating LLM Agents in Real-World EHR Environments,exclude,exclude,agreement,exclude
+Rc446a7045e,Quantifying Frontier LLM Capabilities for Container Sandbox Escape,include,include,agreement,include
+R1f02074366,AutoLab: Can Frontier Models Solve Long-Horizon Auto Research and Engineering Tasks?,include,include,agreement,include
+R337ab2d037,Collider-Bench: Benchmarking AI Agents with Particle Physics Analysis Reproduction,include,include,agreement,include
+Rd8e5b75a4e,IDA-Bench: Evaluating LLMs on Interactive Guided Data Analysis,exclude,exclude,agreement,exclude
+R448899d17c,MLGym: A New Framework and Benchmark for Advancing AI Research Agents,include,include,agreement,include
+R89b86a45bd,"Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces",include,include,agreement,include
+R04a372f896,The Illusion of Agentic Complexity in README.md Generation: Evaluating Single-Agent vs. Multi-Agent RAG Systems,exclude,exclude,agreement,exclude
+Rcdc574da7b,Agent Memory Distillation: Empowering Small LLM Agents with Hierarchical Teacher Memory,include,include,agreement,include
+R268aba190c,Audit-First Recombination for Test-Time LLM Optimization Under Deterministic Verifiers,exclude,exclude,agreement,exclude
+Rdf91fb198c,Automated Discovery Has No Universally Superior Harness,include,include,agreement,include
+R064c423bf4,Beyond Division of Labor: How Roles Shape Feedback and Recovery in Multi-Agent Systems,exclude,exclude,agreement,exclude
+R02082a62fe,Coding Agents for Generalized Task and Motion Planning Problems,exclude,include,discussion,exclude
+R12c63405ec,Coding Agents with Harness for Safe Robot Control,include,include,agreement,include
+R2e355387e9,CrystalMem: Elastic Memory for Self-Evolving LLM Agents via Knowledge Crystallization,exclude,include,discussion,exclude
+Re14b461884,Darwinian Memory: A Training-Free Self-Regulating Memory System for GUI Agent Evolution,exclude,exclude,agreement,exclude
+R2a9dfe71c2,Democratizing Robot-Use Agents: A Unified Harness with Open Models,include,include,agreement,include
+R5a925e8f3f,DeReAct: Decomposed Reasoning and Acting for Reliable AI Agents,include,include,agreement,include
+Rc35105c502,Diagnosis Before Recovery: Turning Agent Failures into Selective Self-Correction,exclude,include,discussion,exclude
+R6e77e2e6da,Do Context Files Help Coding Agents? A Two-Agent Ablation Study on Real Repositories,exclude,include,discussion,include
+R87f47a29b2,Evidence-Gated Memory Writing for Personalized Large Language Model Agents,exclude,exclude,agreement,exclude
+R84eb496728,Exploratory Retrieval-Augmented Planning For Continual Embodied Instruction Following,exclude,exclude,agreement,exclude
+Ra7b1827d3c,FORGE: Self-Evolving Agent Memory with No Weight Updates via Population Broadcast,exclude,exclude,agreement,exclude
+R8172288f23,Harness Evolution Hits a Ceiling: When Weight Training Should Begin,include,include,agreement,include
+Rfca61da474,HiMAP-Travel: Hierarchical Multi-Agent Planning for Long-Horizon Constrained Travel,include,include,agreement,include
+R055c92e4d3,Kozuchi Agent: A Language-Agnostic Open-Weight Agent for Software Repair,exclude,exclude,agreement,exclude
+R791d4f1957,MARS: Modular Agent with Reflective Search for Automated AI Research,include,include,agreement,include
+R08012c3930,MemDelta: Controlled Baselines and Hidden Confounds in Agent Memory Evaluation,exclude,exclude,agreement,exclude
+R1d598d9f64,Persistent Long-Term Memory in Conversational AI Agents: Retrieval Thresholds as a Dominant Determinant of Memory Quality,exclude,exclude,agreement,exclude
+R3eb145f448,Runtime Policy Enforcement for MCP-Based LLM Agents,exclude,exclude,agreement,exclude
+R01c6c04d8f,Scaffolding Foundation Models into Physical-World Agents Pushes the Frontier of Long-Horizon Navigation,exclude,exclude,agreement,exclude
+Re1643f4353,Self-Evolving AI Agents With Dual Memory for Automated Software Testing and Bug Localization,exclude,include,discussion,exclude
+R6608b21ef3,SIGIL: Skill Compilation for Reliable and Efficient Agent Execution,include,include,agreement,include
+R4bb87b1e02,Structurally Aligned Subtask-Level Memory for Software Engineering Agents,exclude,exclude,agreement,exclude
+R928583662f,Support Selection Survives under Official-Context RAG: A Same-Backbone Boundary Study,exclude,exclude,agreement,exclude
+R2ff602b0ef,TRACE-QA: Task-routed constraint elimination for auditable multi-agent question answering,include,include,agreement,include
+Rfb56f2c6f6,TraceWeaver: Language-Conditioned Action Selection for Web Agents via Coupled Rollouts and Episodic Memory,exclude,exclude,agreement,exclude
+Rf91732f7c0,"VAIL: Retrieval Authorizes Inspection, Not Use - Governed Memory for Long-Horizon Multi-Agent LLM Systems",exclude,exclude,agreement,exclude
+R83330c603e,WhenLoss: Diagnosing Write and Retrieval Bottlenecks in Long-Context Memory Systems,exclude,exclude,agreement,exclude
+Rd581ac2b99,``I Strongly Suspect This Website Is a Scam'': Benchmarking PII Leakage and Detection without Defense in Autonomous Web Agents,exclude,exclude,agreement,exclude
+Raf1d6c39f4,ErosionBench: Probing Alignment Decay in Enterprise Multi-Agent Systems,exclude,include,discussion,exclude
+R6996725b7d,GRACE-DS: a Guarded Reward-guided Agent Correction Environment in Data Science,exclude,exclude,agreement,exclude
+R8446cf28d9,M4Bench: Evaluating Procedural Specification for Clinical EHR Derivation Agents,exclude,exclude,agreement,exclude
+R15666ca2dc,Outrunning LLM Cutoffs: A Live Kernel Crash Resolution Benchmark for All,exclude,exclude,agreement,exclude
+Rcacceaa924,ALE-Bench: A Benchmark for Long-Horizon Objective-Driven Algorithm Engineering,include,include,agreement,include
+R73f4366d2b,Agent Foundry: A Boundary-Preserving Architecture for Governed Agentic Platforms,exclude,exclude,agreement,exclude
+Rc3918f9d60,AgentRewind: Recoverable Execution for Long-Horizon LLM Agents,exclude,exclude,agreement,exclude
+R050ae5503c,"Agents Optional, Calibration Essential: Efficient Medical Question Answering with Open Language Models",include,include,agreement,include
+Rc76a1875f5,An end-to-end approach for fixing concurrency bugs via SHB-based context extractor,exclude,exclude,agreement,exclude
+R038a664934,Ask or Assume? Uncertainty-Aware Clarification-Seeking in Coding Agents,exclude,exclude,agreement,exclude
+R230594f6d7,"AVIATOR: Toward agentic AI vulnerability injection workflow for high-fidelity, large-scale code security dataset",exclude,exclude,agreement,exclude
+R819ada03ea,Benchmark Evaluation of a Tool-Augmented Large Language Model Agent Using Traditional Asian Medicine Metadata,exclude,exclude,agreement,exclude
+R64f153363a,BMAM: Brain-inspired Multi-Agent Memory Framework,include,include,agreement,include
+Rf6009f00d0,Closed-Loop LLM-Driven Self-Healing for Enterprise Data Pipelines,exclude,exclude,agreement,exclude
+R4b5011b409,Constructing coherent spatial memory in LLM agents through graph rectification,exclude,exclude,agreement,exclude
+R70a8f740f5,Context Inheritance: A Git-Native Architecture and Pre-registered Study of Repository Context for AI Coding Agents,exclude,exclude,agreement,exclude
+R723792fb53,ContextPilot: Teaching Agents for Proactive Context Management via Fine-grained RL,include,include,agreement,include
+Re90b9839e9,DarwinX: Evolving Agent Harnesses Through Natural Selection,include,include,agreement,include
+R19888ab677,Don't Make Models Guess Security and Safety: Symbolic Guardrails for Domain-Specific AI Agents,exclude,exclude,agreement,exclude
+R73b74a8f59,"Evaluating Indirect Prompt Injection Defenses in Tool-Using LLM Agents: Security, Utility, and Replication",exclude,exclude,agreement,exclude
+R3608c5850b,Evaluating Retrieval-Augmented LLM Tutoring with Synthetic Learners: A Factorial Simulation of Newtonian Misconception Revision,exclude,exclude,agreement,exclude
+R172927866a,GTA: Graph Theory Agent and Benchmark for Algorithmic Graph Reasoning with LLMs,exclude,exclude,agreement,exclude
+R9ab95c6944,Harness-of-Harness: Multi-Day Autonomous Software Development with Continual Improvement,include,include,agreement,include
+R28fb628b15,HarnessBank: Semantic Gene-Bank Search with Gated Verification for Agent-Harness Self-Evolution,exclude,include,discussion,exclude
+R3e81f42b8a,Knowing When to Critique: Task-Adaptive Metacognitive Regulation for Reliable LLM Reasoning,include,include,agreement,include
+Rf692036ff6,Learning to Continually Learn via Meta-learning Agentic Memory Designs,include,include,agreement,include
+R4ad3f4df3a,Learning What to Retain: Gated-Memory Routing for Efficient Collaboration in Multi-Agent LLM Systems,include,include,agreement,include
+R400242c130,"MAS$^2$: Self-Generative, Self-Configuring, Self-Rectifying Multi-Agent Systems",exclude,exclude,agreement,exclude
+R55d0b720c9,MAS-on-the-Fly: In-Context Structural Adaptation of LLM-Based Multi-Agent Systems,include,include,agreement,include
+R34a405fcd0,MASPOB: Bandit-Based Prompt Optimization for Multi-Agent Systems with Graph Neural Networks,include,include,agreement,include
+R4880df28a3,MemHRL: Aligning Hierarchical Memory and Policy Learning for Long-Horizon LLM Agents,exclude,exclude,agreement,exclude
+R587d06610e,MEMO: Memory-Augmented Model Context Optimization for Robust Multi-Turn Multi-Agent LLM Games,exclude,exclude,agreement,exclude
+R8d6216aa80,Memory Reward Inflation in Self-Improving LLM Agents,exclude,include,discussion,exclude
+R167b971405,MemPro: Agentic Memory Systems as Evolvable Programs,exclude,exclude,agreement,exclude
+R76ea1826cf,"MEMTIER: Tiered Retrieval, Session-Level Injection, and Typed Consolidation for Long-Running LLM Agents",exclude,exclude,agreement,exclude
+R03738e6747,Model-Based Imaginative Planning for Embodied Agents,include,include,agreement,include
+R88374e1ae0,Multi-Head Recurrent Memory Agents,exclude,exclude,agreement,exclude
+R19deada642,NavHarness: Towards Lifelong Embodied Navigation,include,include,agreement,include
+R1a11fca369,OctoTools: A Multi-Agent Framework with Extensible Tools for Complex Reasoning,include,include,agreement,include
+R51437ba095,Omission Constraints Decay While Commission Constraints Persist in Long-Context LLM Agents,exclude,exclude,agreement,exclude
+R6588c12ac6,Optimizing FaaS Platforms for Orchestrating MCP-Enabled Agentic Workflows,exclude,exclude,agreement,exclude
+Re4034a01fe,ParaCodex: A Profiling-Guided Autonomous Coding Agent for Reliable Parallel Code Generation and Translation,exclude,exclude,agreement,exclude
+Ra19f39b755,QueryLink: Leveraging Query-Memory Alignment for Long-Term Reasoning in LLM Agents,include,exclude,discussion,exclude
+R698145e577,Ratchet: How Reliable Must an LLM Judge Be to Retire a Skill?,exclude,exclude,agreement,exclude
+Rbbbb903d31,REMem: Reasoning with Episodic Memory in Language Agent,include,include,agreement,include
+R5c072e59df,"Remember Me, Refine Me: A Dynamic Procedural Memory Framework for Experience-Driven Agent Evolution",include,include,agreement,include
+R9bd9b4706b,RePAIR: Counterfactual local rollback for mixed-edit LLM agent harness optimization,exclude,exclude,agreement,exclude
+R2173d09e5d,Rethinking the Evaluation of Harness Evolution for Agents,include,include,agreement,include
+Ra47cdb08a0,RetroAgent: Harnessing LLMs to Search Over Structured Memory for Agentic Retrosynthesis Planning,include,include,agreement,include
+R571ad9122e,SAPIENT: A Multi-Agent Framework for Corporate Reputation Intelligence Through Sentinel Monitoring and LLM-Based Synthetic Population Simulation,exclude,exclude,agreement,exclude
+Ra7d23877a7,ScoreFlow: Mastering LLM Agent Workflows via Score-based Preference Optimization,exclude,exclude,agreement,exclude
+Rdde347a88c,SEDIMA: Cross-Run Hierarchical Insight Memory for Evolutionary Search Agents,exclude,exclude,agreement,exclude
+R23878b3db1,Self-Evolving World Models for LLM Agent Planning,include,include,agreement,include
+R01f5705b18,SYNAPSE: Empowering LLM Agents with Episodic-Semantic Memory via Spreading Activation,include,exclude,discussion,exclude
+Rcc4fda0791,Tool-Calling LLM Agents Under Realistic MCP Faults: Scale Does Not Purchase Fault Tolerance,include,include,agreement,include
+Rde3d61910a,Tool-Creating LLM Agents Gain Little from Keeping Their Tools,include,include,agreement,include
+R2eadcf32ad,When Search Becomes Memory: Accelerating Robot Design Discovery with Self-Evolving Skills,exclude,exclude,agreement,exclude
+R9843df7625,"A Cost-Efficient CWE-Grounded Multi-Agent LLM Pipeline for Web and API Vulnerability Analysis: Design, Statistical Evaluation, and Implications for 5G/6G Edge Deployment",exclude,exclude,agreement,exclude
+R849bbaffa0,A DSL-Based Agent Framework for Reliable LLM Arithmetic using Model Context Protocol,exclude,exclude,agreement,exclude
+R4ecae9e136,A Novel AI-Native GPU Kernel Programming Language for Autonomous Kernel Tuning,exclude,exclude,agreement,exclude
+R1a983aaf14,Agent Memory Is a Surface for Endogenous Authorization Laundering,include,include,agreement,include
+R4942003613,Agentic Harness Engineering: Observability-Driven Automatic Evolution of Coding-Agent Harnesses,include,include,agreement,include
+R38e79a7b96,"AgentLTL: A Trace-Verification Framework for Measuring, Enforcing, and Training Procedural Compliance in Tool-Using LLM Agents",exclude,exclude,agreement,exclude
+R95e18bef70,Anchor: Preventing Artifact Drift for Reliable Agent Verification,include,include,agreement,include
+R0c3427e242,Asclepius: An Adaptive Harness for Long-Horizon Clinical Agents,include,include,agreement,include
+R736dd6eeb1,AutoCompact: Learning When to Compact Context in Long-Horizon Coding Agents,include,include,agreement,include
+R81b5796c1f,BankerToolBench: Evaluating AI Agents in End-to-End Investment Banking Workflows,include,include,agreement,include
+Re5d2950bdd,Bearing Fault Diagnosis with Tool-Augmented LLM Agents: A Rule-Verified Multi-Agent System for Collaborative Manufacturing,exclude,exclude,agreement,exclude
+R2e5103559d,CDAFlow: Enhancing LLM clinical decision-making through agentic workflow,include,include,agreement,include
+Rbc6fedbd97,Classifier Context Rot: Monitor Performance Degrades with Context Length,include,exclude,discussion,exclude
+Rd7b32e70f1,ComponentBench: Diagnosing Component-Level Failures in Computer-Use Agents,exclude,exclude,agreement,exclude
+Rdb1ee1f363,Conflict-Aware Self-Evolving Memory for Long-Horizon Agents,exclude,exclude,agreement,exclude
+R6a26b498bf,ConsistencyGate: Preventing Memory Contamination in LLM Agents via Self-Consistency Admission Control,exclude,exclude,agreement,exclude
+Rb38f0f2813,DemoEvolve: Demonstration-Guided Harness Evolution under Sparse Feedback,include,include,agreement,include
+R3c9e0ce6a9,Don't Break the Cache: An Evaluation of Prompt Caching for Long-Horizon Agentic Tasks,exclude,include,discussion,include
+R2595620734,DraftNEPABench: A Benchmark for Drafting NEPA Document Sections with Coding Agents,include,include,agreement,include
+Rd5fa469720,End-to-end PDDL Planning with Hardcoded and Dynamic Agents,exclude,exclude,agreement,exclude
+Rcc21c8f37d,EquiMem: Calibrating Shared Memory in Multi-Agent Debate via Game-Theoretic Equilibrium,include,include,agreement,include
+R51612ab1dd,EvalMem: An Operation-Level Diagnostic Framework for Long-Term Memory Systems,exclude,exclude,agreement,exclude
+R5d2c993c94,EvoC2F: Compiling Tool Orchestration for Efficient and Evolvable LLM Agents,exclude,exclude,agreement,exclude
+R8b6f1a8e9c,Fact or Fake? Assessing the Role of Deepfake Detectors in Multimodal Misinformation Detection,exclude,exclude,agreement,exclude
+R07e5f5d292,FinRetrieval: A Benchmark for Financial Data Retrieval by AI Agents,exclude,include,discussion,include
+R0f0f6338ed,From Prompts to Contracts: Harness Engineering for Auditable Enterprise LLM Agents,exclude,exclude,agreement,exclude
+R1a1a021b54,GEAR: Training-Free Rule Distillation for Advanced and Efficient Tool-Augmented Reasoning,include,exclude,discussion,exclude
+Rc269364293,GeoBrowse: A Geolocation Benchmark for Agentic Tool Use with Expert-Annotated Reasoning Traces,include,include,agreement,include
+R62a54df552,Goal-Oriented Reasoning for RAG-based Memory in Conversational Agentic LLM Systems,exclude,exclude,agreement,exclude
+R8954933692,Grounding Agent Memory in Contextual Intent,exclude,exclude,agreement,exclude
+R8ccd4e752b,GSO: Challenging Software Optimization Tasks for Evaluating SWE-Agents,exclude,exclude,agreement,exclude
+R0a4423f5e2,H-Mem: A Novel Memory Mechanism for Evolving and Retrieving Agent Memory via a Hybrid Structure,include,exclude,discussion,exclude
+Rc1ac786847,H-Mem: Hawkes-driven Adaptive Forgetting for Long-Horizon Agent Memory,exclude,exclude,agreement,exclude
+Rfa64d8b450,Herculean: An Agentic Benchmark for Financial Intelligence,include,include,agreement,include
+Rf9dc8b2c27,InstructRAG: Leveraging Retrieval-Augmented Generation on Instruction Graphs for LLM-Based Task Planning,exclude,exclude,agreement,exclude
+R48fbcd0312,Learning Agent-Compatible Context Management for Long-Horizon Tasks,include,include,agreement,include
+Ref399c522a,"Ledger: A Path-Validated, Database-Grounded Benchmark for Enterprise Web Agents",exclude,exclude,agreement,exclude
+Rb650942c69,LEGOMem: Modular Procedural Memory for Multi-agent LLM Systems for Workflow Automation,exclude,exclude,agreement,exclude
+R22d0aa1fbd,LiveNewsBench: Evaluating Web Search Agents with Freshly Curated News,include,include,agreement,include
+R36efa10aa7,LLM-Modulo Planning Agents with External Plan Verification and Iterative Self-Repair,exclude,exclude,agreement,exclude
+R6350f7b975,LongMem-RAT: Long-Term Memory for Cross-Session Red Teaming,exclude,exclude,agreement,exclude
+R95b46eef00,MARCA: A Checklist-Based Benchmark for Multilingual Web Search,include,include,agreement,include
+R142f975b3d,MCP-Secure: A Runtime Access Control Layer for Privilege-Aware LLM Agent Tooling,exclude,exclude,agreement,exclude
+Rc81645cb01,MCPShield: A Security Cognition Layer for Adaptive Trust Calibration in Model Context Protocol Agents,exclude,exclude,agreement,exclude
+R597311d4a2,MemCode: A Hybrid Memory-Augmented Framework for Persistent and Adaptive Automated Code Review,exclude,exclude,agreement,exclude
+R5b41914171,MemWeave: An Adaptive Framework for Long-Term Agent Knowledge Management via Unified Graph and Vector Memory,exclude,exclude,agreement,exclude
+R95ac1b4d22,Misinformation Propagation in Benign Multi-Agent Systems,exclude,exclude,agreement,exclude
+R5066070706,More Is Not Always Better: Cross-Component Interference in LLM Agent Scaffolding,exclude,exclude,agreement,exclude
+R2f28cebef4,Multi-Agent Collaborative Intelligence: Dual-Dial Control for Reliable LLM Reasoning,exclude,exclude,agreement,exclude
+R435daa8859,"No Training, No Architecture Change: Per-Cell Warm-Up Calibration for LLM Agent Memory",exclude,exclude,agreement,exclude
+R589c68242b,OpenPM: Auditable Point-in-Time Evaluation for LLM Portfolio-Management Agents,include,include,agreement,include
+R0fc5ab8fdb,Optimus-1: Hybrid Multimodal Memory Empowered Agents Excel in Long-Horizon Tasks,exclude,exclude,agreement,exclude
+Rbcbdcfd82e,OSWorld-MCP: Benchmarking MCP Tool Invocation In Computer-Use Agents,include,include,agreement,include
+R09bfd8cadd,Planning as graphs: Adaptive agentic planning for LLM agents,include,include,agreement,include
+Rc14b53b2bf,PolicyGuide: From Guarding One Action to Guiding the Whole Workflow for Policy-Compliant LLM Agents,include,include,agreement,include
+R173cd28767,"RACaP: Agentic Reasoning, Acting, and Coding as Policies for Evolvable Robot Learning",exclude,exclude,agreement,exclude
+R75133e09bd,RPMS: Enhancing LLM-Based Embodied Planning through Rule-Augmented Memory Synergy,exclude,exclude,agreement,exclude
+Ra7c53eb661,S-VEAM: A Shared Spectral Memory for Cross-Session Retrieval in Long-Horizon LLM Agents,exclude,exclude,agreement,exclude
+R043a4e57f3,Scaling Behavior of Single LLM-Driven Multi-Agent Systems,exclude,include,discussion,exclude
+Rdfd2c824fb,ScopeBench: Do Agents Preserve Engagement Boundaries Under Goal Pressure?,include,include,agreement,include
+Rbd60c7b30c,Single-Agent LLMs Outperform Multi-Agent Systems on Multi-Hop Reasoning Under Equal Thinking Token Budgets,exclude,exclude,agreement,exclude
+Rcb8c7651ba,StaminaBench: Stress-Testing Coding Agents over 100 Interaction Turns,include,include,agreement,include
+R2a02b8d676,StreamVLN: Streaming Vision-and-Language Navigation via SlowFast Context Modeling,exclude,exclude,agreement,exclude
+R787a1fca2e,"SWE-Bench Pro V2: A Cleaner, Harder-to-Game Coding Benchmark",include,include,agreement,include
+R8334f7dda7,TUMIX: Multi-Agent Test-Time Scaling with Tool-Use Mixture,include,include,agreement,include
+Rdb0683c612,U-Fold: Dynamic Intent-Aware Context Folding for User-Centric Agents,include,include,agreement,include
+Rd8d2b29089,Unsafer in Many Turns: Benchmarking and Defending Multi-Turn Safety Risks in Tool-Using Agents,exclude,exclude,agreement,exclude
+Re00d4da50b,When Your Agent Opens the Chat App: Agent-Controlled Search over Raw Chat Logs Rivals Structured Memory,exclude,include,discussion,exclude
+R1935a2f63f,τ-BENCH: A BENCHMARK FOR TOOL-AGENT-USER INTERACTION IN REAL-WORLD DOMAINS,include,include,agreement,include
+R189d763dcb,Can agents reliably design therapeutic antibodies?,exclude,include,discussion,exclude
+R9d8ed8a9eb,"Measuring What Tool-Using LLM Agents Actually Do: Structured Validation, Causal Error Propagation, and Fabricated Tool Use",exclude,exclude,agreement,exclude
+R8f199a92a7,Memory Mechanisms for Agentic Systems in Adaptive Automation: A Comparative Evaluation of Recent Advances (2021–2026),exclude,exclude,agreement,exclude
+R4328dfd55a,Stop Means Stop: Measuring and Repairing the Enforcement Gap in Agent-Framework Control Primitives,exclude,exclude,agreement,exclude
+Re231f9e7a3,The Compliance Trap: Diagnosing How AI Agents Consume Conflicting Memory,exclude,include,discussion,exclude
+R073bb2ef66,"The Next Challenge for Agentic Cybersecurity: A Realistic, Contamination-Free Reverse Engineering Benchmark",include,include,agreement,include
+R2d8a474c36,The Replay Gap: Static Evaluation of Model Switching in LLM Agents Scores the Wrong World,exclude,exclude,agreement,exclude
+R08fa6688da,Beyond Compilation: Evaluating Faithful Natural-Language-to-Lean Statement Formalization,exclude,exclude,agreement,exclude
+Ra5da0d0946,3DCodeBench: Benchmarking Agentic Procedural 3D Modeling Via Code,include,include,agreement,include
+R7f6a549584,AgentGym2: Benchmarking Large Language Model Agents in De-Idealized Real-World Environments,include,include,agreement,include
+R6763603556,CyberGym: Evaluating AI Agents' Real-World Cybersecurity Capabilities at Scale,exclude,exclude,agreement,exclude
+R03179ed526,Evidence-Linked Measurement of Indirect Prompt Injection in Web Security Agents: Paired Trials and Application-Specific Evidence Audits,exclude,exclude,agreement,exclude
+R623eedb8d8,GAUGE: When Not to Trust LLM-as-a-Judge in User-Simulated Evaluation of Task-Oriented Agents,exclude,exclude,agreement,exclude
+Rc8f3fdb780,LLM CHESS: Benchmarking Reasoning and Instruction-Following in LLMs through Chess,exclude,exclude,agreement,exclude
+R09d8403e4d,{$\tau$}-bench: A Benchmark for \underline{T}ool-\underline{A}gent-\underline{U}ser Interaction in Real-World Domains,include,exclude,discussion,exclude
+R0097fb8aec,"Adaptive Adversaries: A Multi-Turn, Multi-LLM Benchmark for LLM Agent Security",exclude,exclude,agreement,exclude
+Rc503b99a23,Agentic search for BIM information extraction: Systematic evaluation,exclude,exclude,agreement,exclude
+Re2ece1f47a,Are LLM-Generated GPU Kernels Production-Ready? A Trace-Driven Benchmark and Optimization Agent,exclude,exclude,agreement,exclude
+R1e00c43883,Benchmarking Data Science Agents,include,include,agreement,include
+R25de8d80d5,CalBench: Evaluating Coordination-Privacy Trade-offs in Multi-Agent LLMs,exclude,exclude,agreement,exclude
+Rbfd9e443a6,Can AI Agents Synthesize Scientific Conclusions in Health?,include,include,agreement,include
+R38aecb96ea,Closed-loop evaluation of LLM agents for embedded software development,exclude,include,discussion,include
+R0826de8c1c,Collaborative Gym: A Framework for Enabling and Evaluating Human-Agent Collaboration,exclude,exclude,agreement,exclude
+R611603dfad,COMMA: A Communicative Multimodal Multi-Agent Benchmark,exclude,exclude,agreement,exclude
+R62b4828a9e,Contamination Percolation in Multi-Agent LLM Systems: A Measurement Framework and Benchmark,exclude,exclude,agreement,exclude
+R5d0d9a7d5f,Cybench: A Framework for Evaluating Cybersecurity Capabilities and Risks of Language Models,include,include,agreement,include
+R1a0f763b31,Evaluating Test-Time Scaling of General LLM Agents,exclude,exclude,agreement,exclude
+Rcb902267c9,FHIR-AgentEval: a modular sandbox for benchmarking clinical LLM agents with memory-augmented configurations,exclude,exclude,agreement,exclude
+R0f6cb6c012,Gaia2: Benchmarking LLM Agents on Dynamic and Asynchronous Environments,include,include,agreement,include
+R157dfde4a0,iOSWorld: A Benchmark for Personally Intelligent Phone Agents,include,include,agreement,include
+R862d698f7e,Long-Horizon Analog Design Bench: Benchmarking Agents on Hours-Long Analog and Mixed-Signal Circuit Design Tasks,include,include,agreement,include
+Rbc2a832cb1,MLE-BENCH: EVALUATING MACHINE LEARNING AGENTS ON MACHINE LEARNING ENGINEERING,include,include,agreement,include
+R684f7aa2e1,NewtonBench: Benchmarking Generalizable Scientific Law Discovery in LLM Agents,exclude,exclude,agreement,exclude
+Rc342326f5c,Orchard: An Open-Source Agentic Modeling Framework,include,include,agreement,include
+R8a42458a0e,PaperBench: Evaluating AI’s Ability to Replicate AI Research,include,include,agreement,include
+R66fa826647,PBT-Bench: Benchmarking AI Agents on Property-Based Testing,exclude,exclude,agreement,exclude
+R0af427d018,PhysCodeBench: Benchmarking Physics-Aware Symbolic Simulation of 3D Scenes via Self-Corrective Multi-Agent Refinement,exclude,exclude,agreement,exclude
+R4760db46c9,POIROT: Agents as their own auditors for failure attribution in large language model multi-agent systems,exclude,exclude,agreement,exclude
+R09ca7fb5ca,Reclaim Evaluation: A Lossy Memory Is Worse Than an Empty One,exclude,exclude,agreement,exclude
+R977f42d7f2,SlackBench: Benchmarking Agents on Collaborative Projects Grounded in Real Code Repositories,include,include,agreement,include
+Rdb2a140893,Strategic Navigation or Stochastic Search? How Agents and Humans Reason Over Document Collections,include,include,agreement,include
+R3754629bca,SudoBench: A Contextual Authorization Benchmark for LLM Agents,include,include,agreement,include
+R8901a14780,Tencent WorkBuddy Bench: A Multi-Domain Coding-Agent Benchmark with Contamination-Resistant Task Construction,exclude,include,discussion,include
+R73bf2496a3,"Towards Reliable Benchmarking: A Contamination Free, Controllable Evaluation Framework for Multi-step LLM Function Calling",exclude,exclude,agreement,exclude
+Rc07f2a3751,Validity Is Not Visibility: A Lifecycle FSM for Agent Memory,exclude,exclude,agreement,exclude
+Rb1bf682dc4,WebCanvas: Benchmarking Web Agents in Online Environments,include,include,agreement,include
+R1080aba765,WirelessAgent++: Automated Agentic Workflow Design and Benchmarking for Wireless Networks,exclude,exclude,agreement,exclude
+R3c36585b85,A Human-Inspired Reading Agent with Gist Memory of Very Long Contexts,exclude,exclude,agreement,exclude
+R2c4850f6de,A Skill-Mediated LLM Workflow for Migrating a.NET Monolith to Cloud-Deployed Microservices: a Controlled Case Study,exclude,exclude,agreement,exclude
+Rbe1c601ccd,AgentExecutor: Partial Code Execution via Agentic Context Generation,exclude,exclude,agreement,exclude
+R5b2447e50d,Agentic retrieval-augmented reasoning reshapes collective reliability under model variability in radiology question answering,exclude,exclude,agreement,exclude
+R4c7f92f084,AnalogSAGE: Self-evolving Analog Design Multi-Agents with Stratified Memory and Grounded Experience,exclude,exclude,agreement,exclude
+Rd68e3722ca,APIOT: Autonomous Vulnerability Management Across Bare-Metal Industrial OT Networks,exclude,exclude,agreement,exclude
+R77ad56828c,AutoJudger: An Adaptive Evaluation Framework for Efficient Benchmarking of MLLMs,include,include,agreement,include
+Ra1f9d9187f,AutoSaddler: Automatic Harness Optimization with Durable Updates from Agent Execution Traces,exclude,exclude,agreement,exclude
+Rf13450fda5,AutoTrainess: Teaching Language Models to Improve Language Models Autonomously,include,include,agreement,include
+Rda068b29be,Bounded Agents: Delegation Security for Multi-Agent AI Systems,exclude,exclude,agreement,exclude
+R5a53d2cd90,Cognitive Scaffold: From Fluid Context to Crystallized Memory for Long-Horizon DeepResearch Agents,exclude,exclude,agreement,exclude
+Rd2ae66214c,CondenseFlow: Scalable Latent Space Collaboration via Semantic Compression for Multi-Agent Systems,exclude,exclude,agreement,exclude
+R021fc5d8a5,Dual-Scale World Memory for LLM Agents towards Hard-Exploration Problems,exclude,include,discussion,exclude
+R2ce7a34df2,DyFlow: Dynamic Workflow Framework for Agentic Reasoning,include,include,agreement,include
+Rc916d0d092,Evaluating LLM-Based Communicative Agents for Verilog Design,exclude,exclude,agreement,exclude
+R53508142d2,Evolve as a Team: Collaborative Self-Evolution for LLM-based Multi-Agent Systems,include,include,agreement,include
+R5e001c2e00,EvolveNet: Collaborative Harness Evolution for Agent Self-Improvement,exclude,exclude,agreement,exclude
+R423ace87c7,"ExecCritic: Learn to Test, Test to Improve for Coding Agents",exclude,exclude,agreement,exclude
+R4726c0358a,Forge: Closing the Agentic Reliability Gap between Self-Hosted and Frontier Language Models,exclude,exclude,agreement,exclude
+Rc23696173c,From Failed Trajectories to Reliable LLM Agents: Diagnosing and Repairing Harness Flaws,include,include,agreement,include
+R12a6ff95b9,"From screening to authorisation: A multi-model execution-level evaluation of tool-injection risk, blocking, and utility",exclude,exclude,agreement,exclude
+R0fb4a56da2,FURINA: A Multi-Agent Framework for Automated Patch Correctness Assessment,include,include,agreement,include
+R39c869ec0d,GLOVE: Global Verifier for LLM Memory-Environment Realignment,exclude,exclude,agreement,exclude
+R8ed4355b87,Grammar Search for Multi-Agent Systems,exclude,exclude,agreement,exclude
+Re5bea34f51,GROKE: Vision-Free Navigation Instruction Evaluation via Graph Reasoning on OpenStreetMap,exclude,exclude,agreement,exclude
+R983e8c2ee2,HAGE: Harnessing Agentic Memory via RL-Driven Weighted Graph Evolution,exclude,exclude,agreement,exclude
+R82f91e5ac9,HAM-VLN: Harnessing Hierarchical Agentic Memory for Zero-Shot Vision-and-Language Navigation,exclude,exclude,agreement,exclude
+R00995cec00,HARBOR: A Harness Framework for Agentic Robot Reinforcement Learning,exclude,exclude,agreement,exclude
+R9208e54c6b,HiMem: Hierarchical Long-Term Memory for LLM Long-Horizon Agents,exclude,exclude,agreement,exclude
+R741bf0fbf4,How does project context matter in enhancing the capabilities of code summarization models?,exclude,exclude,agreement,exclude
+R14edc9b1be,HYPOTHETICAL MINDS: SCAFFOLDING THEORY OF MIND FOR MULTI-AGENT TASKS WITH LARGE LANGUAGE MODELS,exclude,exclude,agreement,exclude
+R74731890fe,Improving Planning with Large Language Models: A Modular Agentic Architecture,exclude,exclude,agreement,exclude
+R28c723e2ae,In-the-Flow Agentic System Optimization for Effective Planning and Tool Use,include,include,agreement,include
+R2c43fe1d74,Invalid Is Not Failure: Infrastructure Censoring Bias in Long-Horizon Agent Evaluation,exclude,exclude,agreement,exclude
+R97cdf600b6,Lessons Learned: A Multi-Agent Framework for Code LLMs to Learn and Improve,include,include,agreement,include
+R3046a6c22d,Let large language models judge each other: multi-agent peer-reviewed reasoning for medical question answering,include,include,agreement,include
+Rd99539dc33,LLM-Based Multiagent System for Personalized Lesson Plan Generation in Multidomain Adaptive Learning,exclude,exclude,agreement,exclude
+R2e555eacfe,"LLMs Are Not Good Strategists, Yet Memory-Enhanced Agency Boosts Reasoning",exclude,include,discussion,exclude
+Rc5a35f266b,LLMs in the Imaginarium: Tool Learning through Simulated Trial and Error,exclude,exclude,agreement,exclude
+Rfad034b023,M$^\star$: Every Task Deserves Its Own Memory Harness,include,include,agreement,include
+R92acbf79d2,MASRubric: Auditing Information Flow in Multi-Agent Systems with Failure-Distilled Pitfall Rubrics,exclude,include,discussion,exclude
+R8779cd0d8f,MDTeamGPT: Mitigating Context Collapse and Enabling Self-Evolution in Medical Multi-Agent Reasoning,include,include,agreement,include
+R9d83925954,MemQ: Integrating Q-Learning into Self-Evolving Memory Agents over Provenance DAGs,include,include,agreement,include
+Rf1623e6848,MEMRES: A Memory-Augmented Resolver with Confidence Cascade for Agentic Python Dependency Resolution,exclude,exclude,agreement,exclude
+R96281ce656,ModularRSI: Modular and Generalizable Recursive Harness Self-Improvement,exclude,exclude,agreement,exclude
+R86a0deeb3f,"MoMHa: Multi-Objective Optimization of LLM Harnesses over Accuracy, Safety, and Tokens",exclude,exclude,agreement,exclude
+R806036f8ee,Multi-Agent Clinical Question Answering over FHIR: Evaluating Fuzzy Consensus and Verification within a Smart-Hospital Architecture,exclude,exclude,agreement,exclude
+R908cc756a9,Norm Enforcement for AI Agents: Robustly Shaping Behavior in Multi-Agent Systems,include,include,agreement,include
+R75b8bfe1a1,Omni-SimpleMem: Autoresearch-Guided Discovery of Lifelong Multimodal Agent Memory,exclude,exclude,agreement,exclude
+Ra84a0ad5fe,OPERA: Operator-residual feedback for reliable autonomous optical experiments with language-model agents,exclude,include,discussion,include
+R582d18c830,Permitted but Unauthorized: Affordance-Induced Delegated-Scope Violations in Multi-Agent LLM Systems,exclude,exclude,agreement,exclude
+R5c7ebcd6d0,PersonalAI 2.0: Enhancing knowledge graph traversal/retrieval with planning mechanism for Personalized LLM Agents,exclude,exclude,agreement,exclude
+R389cf1f0cb,Prometheus: Towards Long-Horizon Codebase Navigation for Repository-Level Problem Solving,exclude,include,discussion,exclude
+R9e77078cd5,ProvenanceGuard: Source-Aware Factuality Verification for MCP-Based LLM Agents,exclude,exclude,agreement,exclude
+R9fc8283aaf,Read-First and Role-Gated Context Federation for Multi-Agent LLM Systems: A Controlled Multi-Model Comparison with Point-to-Point Messaging,exclude,exclude,agreement,exclude
+Rb5151be622,RECAP: Recursive Context-Aware Reasoning and Planning for Large Language Model Agents,exclude,include,discussion,exclude
+R54ba81dd89,Relevance Is Not Necessity: Selecting the Necessary API Set for Tool-Using LLMs,exclude,exclude,agreement,exclude
+R4db9df9311,ReSum: Unlocking Long-Horizon Search Intelligence via Context Summarization,include,include,agreement,include
+R1ade59bdc8,SafeFlow: Semantic Information-Flow Control for Blocking Malicious Propagation in Multi-Agent Systems,exclude,exclude,agreement,exclude
+Rfc7a401378,SAMem: State-Aware Memory as a Fine-Grained Memory for LLM Agents in Decision-Making,exclude,exclude,agreement,exclude
+R893fd61a88,SCAFFOLD: Self-Improving Web Agents via Recursive Parametric Skill Abstraction,include,include,agreement,include
+R57a5d699ba,SCIENCEAGENTBENCH: TOWARD RIGOROUS ASSESSMENT OF LANGUAGE AGENTS FOR DATA-DRIVEN SCIENTIFIC DISCOVERY,include,include,agreement,include
+Re8e56c532b,SecureClaw: Clawing Back Control of LLM Agents,include,include,agreement,include
+R4e22b1dfc9,SKILLER: Language-Level Reinforcement Learning for Reusable Skill Extraction in Small Language Models,include,include,agreement,include
+R604d68d984,Social Bias in LLM-Generated Code: Benchmark and Mitigation,exclude,exclude,agreement,exclude
+R4dc96ad6c6,Structured Linked Data as a Memory Layer for Agent-Orchestrated Retrieval,exclude,exclude,agreement,exclude
+Rdaaaa16c61,Synthesizing Multi-Agent Harnesses for Vulnerability Discovery,exclude,exclude,agreement,exclude
+Rc89a7e7fcd,Temporal Order Matters for Agentic Memory: Segment Trees for Long-Horizon Agents,exclude,exclude,agreement,exclude
+R903726e9a4,The Hidden Strength of Disagreement: Unraveling the Consensus-Diversity Tradeoff in Adaptive Multi-Agent Systems,exclude,exclude,agreement,exclude
+Rb6f028934b,TiMem: Temporal-Hierarchical Memory Consolidation for Long-Horizon Conversational Agents,include,exclude,discussion,exclude
+R17314d2181,Tool Learning in the Wild: Empowering Language Models as Automatic Tool Agents,include,include,agreement,include
+R2f83b328bd,Towards Reliable Agentic Infrastructure Provisioning with LLMs,exclude,include,discussion,include
+R73c3fcac7c,Utilizing Dynamic Context and Static Analysis for Agent-Based Automated Program Repair,exclude,exclude,agreement,exclude
+Rdc09209fd4,ACE-RTL: When Agentic Context Evolution Meets RTL-Specialized LLMs,exclude,exclude,agreement,exclude
+R9f87840f05,Can LLM Agents Discover? Evaluating Creativity on ML Engineering Tasks,exclude,exclude,agreement,exclude
+R63e3920d61,Evaluating Demographics Effect in Policy-Governed Tool-Using Agents Across Real-World Service Domains,exclude,exclude,agreement,exclude
+R6d03b416c1,From Conversation to Query Execution: Benchmarking User and Tool Interactions for EHR Database Agents,include,include,agreement,include
+R5d86950213,HealthAdminBench: Evaluating Computer-Use Agents on Healthcare Administration Tasks,exclude,exclude,agreement,exclude
+Ra7f2e42343,KompeteAI: Accelerated Autonomous Multi-Agent System for End-to-End Pipeline Generation for Machine Learning Problems,exclude,exclude,agreement,exclude
+R0cc3972e41,SETA: Scaling Environments for Terminal Agents,include,exclude,discussion,exclude
+R6af9ff8aef,Training AI Scientists to Replicate Research,include,include,agreement,include
+R3da2482735,GroupTravelBench: Benchmarking LLM Agents on Multi-Person Travel Planning,include,include,agreement,include
+R3e732023ae,AgentLSD: Evaluating AI Security Agents Under Adversarial Task Contamination,exclude,exclude,agreement,exclude
+R0584cafe7f,"DynamicMCPBench: A Trace-Grounded, Effect-Scored Benchmark for LLM Agents over Live MCP Servers",exclude,exclude,agreement,exclude
+R26e0ea8268,EVMbench: Evaluating AI Agents on Smart Contract Security,exclude,exclude,agreement,exclude
+R1544b23f40,IDENTIFYING THE RISKS OF LM AGENTS WITH AN LM-EMULATED SANDBOX,exclude,exclude,agreement,exclude
+R3a5dd4390b,MCU: An Evaluation Framework for Open-Ended Game Agents,include,exclude,discussion,exclude
+R8bac44b385,PICon: A Multi-Turn Interrogation Framework for Evaluating Persona Agent Consistency,exclude,exclude,agreement,exclude
+R0aad5bcf1d,ResearchGym: Evaluating Language Model Agents on Real-World AI Research,include,include,agreement,include
+R82444229a9,StructureClaw: Traceable LLM Agents and an Executable Benchmark for Structural Engineering Workflows,include,include,agreement,include
+Rf083077f3e,The Automated LLM Speedrunning Benchmark: Reproducing NanoGPT Improvements,exclude,exclude,agreement,exclude
+R95afc7221f,AdaptOrch: Task-Adaptive Multi-Agent Orchestration in the Era of LLM Performance Convergence,exclude,exclude,agreement,exclude
+R8ec27f164b,Are LLM agents the new RPA? A comparative benchmark study of agentic automation and RPA across standardized workflow tasks,exclude,exclude,agreement,exclude
+R408f617722,Asuka-Bench: Benchmarking Code Agents on Underspecified User Intent and Multi-Round Refinement,include,include,agreement,include
+Rb26b41476a,Beyond Compaction: Structured Context Eviction for Long-Horizon Agents,exclude,exclude,agreement,exclude
+Rca27bdc2ee,"Can LLM-Augmented autonomous agents cooperate?, An evaluation of their cooperative capabilities through Melting Pot",exclude,exclude,agreement,exclude
+R4e43c2679b,EnvHarness: Awakening Static Worlds for Agent Learning,exclude,exclude,agreement,exclude
+R72cd6b46ba,Fact-Augmented Lookahead Planning for LLM Agents,include,include,agreement,include
+Rde554bf039,Learning Adaptive Deliberation Control for Reliable Recognition with Multi-Agent Language Models,exclude,exclude,agreement,exclude
+R5ef4ffb423,LEGO-RL: Harness-Native Reinforcement Learning for Coding Agents,include,include,agreement,include
+R49c90aa5eb,MemoPhishAgent: Memory-Augmented Multi-Modal LLM Agent for Phishing URL Detection,exclude,exclude,agreement,exclude
+R41da994fb6,MetaCaster: Meta-Harness-Optimized Agent for End-to-End Few-Shot Learning of Lightweight Time Series Forecasters,include,include,agreement,include
+R2ec75a8313,OptiMAS: Automatically Optimize Multi-Agent System,exclude,exclude,agreement,exclude
+Rae1a2c0f66,Reliable Post-Retrieval Assembly for Agent Memory: Separating Evidence Extraction from Policy Execution,exclude,exclude,agreement,exclude
+R86dcd34334,Does Safety Reasoning Travel? A Multilingual Measurement of Prompt-Injection Attacks and Runtime Monitors in Tool-Using LLM Agents,include,include,agreement,include
+R989ae53712,DSMentor: Curriculum-Guided Inference with Online Memory for Data-Science LLM Agents,include,include,agreement,include
+Rf90c62f030,Experience-based Knowledge Correction for Robust Planning in Minecraft,exclude,exclude,agreement,exclude
+R0bc36f7ece,In Prospect and Retrospect: Reflective Memory Management for Long-term Personalized Dialogue Agents,exclude,exclude,agreement,exclude
+R64f9d2530f,"Same Request, Different Answer: Quantization Amplifies Cache-Induced Divergence in LLM Serving",include,include,agreement,include
+Rc42dfb4819,Skill Following: Evaluating Actual Skill Use in Retrieval-Enabled LLM Agents,exclude,exclude,agreement,exclude
+Re302567ab0,United Minds or Isolated Agents? Exploring Coordination of LLMs under Cognitive Load Theory,include,include,agreement,include
+Rce688cf765,When Should LLM Agents Forget? Memory Filtering Under Query-Critical Resolver Errors,exclude,exclude,agreement,exclude
+R0e9b9cc7b6,Actions Speak Louder than Words: Measuring Cross-Lingual Policy Retention in Tool-Using Agents,include,include,agreement,include
+R2dbe23e1d1,A Multi-Agent Framework for Structured Contribution Extraction from Scientific Papers,exclude,exclude,agreement,exclude
+R7c906db007,Does The Way You Plan Matter? An Empirical Study of Planning Representations for LLM Web Agents,include,include,agreement,include
+R5be1a2c6e4,Graph of Agents: Principled Long Context Modeling by Emergent Multi-Agent Collaboration,exclude,exclude,agreement,exclude
+Re191e4b7f6,How Well Do Agentic Skills Work in the Wild: Benchmarking LLM Skill Usage in Realistic Settings,include,include,agreement,include
+R60febe2b6d,LAMP-MedQA: A Lightweight Multi-Agent System for Patient-Oriented Medical Question Answering,exclude,exclude,agreement,exclude
+R90a00c1157,Long-Context Generation Is a Sampling Problem (When You Turn Up the Heat),include,include,agreement,include
+R2cfb79a690,MONTE CARLO PLANNING WITH LARGE LANGUAGE MODEL FOR TEXT-BASED GAME AGENTS,exclude,exclude,agreement,exclude
+Rddafd3477b,"Open, Reliable, and Collective: A Community-Driven Framework for Tool-Using AI Agents",include,include,agreement,include
+R29adc91e3b,PhantomWiki: On-Demand Datasets for Reasoning and Retrieval Evaluation,exclude,exclude,agreement,exclude
+R4ca3fc61f4,Red-Teaming Coding Agents from a Tool-Invocation Perspective: An Empirical Security Assessment,include,include,agreement,include
+R2ef9534a0e,SkillCorpus: Consolidating and Evaluating the Open Skill Ecosystem for Real-World LLM Agents,include,include,agreement,include
+R1a392d47b7,What Makes Agent Memory Useful for Reliable Unanswerable Question Handling?,exclude,include,discussion,exclude
+Rfe869bd823,When Does Latent Communication Pay? A Causal Audit of Relayed KV Caches in Multi-Agent LLMs,exclude,exclude,agreement,exclude
+Rec55c9321f,AgentJudgeBench: A Multi-Difficulty Benchmark for Evaluating LLM Judges on Agentic Tool-Calling,include,exclude,discussion,exclude
+R3215d51285,AGM: Achievement-Grounded Memory for Closed-Loop Agents with Frozen VLA Policies,exclude,exclude,agreement,exclude
+R282593f2af,Ambig-DS: A Benchmark for Task-Framing Ambiguity in Data-Science Agents,exclude,exclude,agreement,exclude
+R6a0d42574e,Are Self-Evolving Agents Continual Learners?,include,include,agreement,include
+Re33260d60e,Beyond Semantic Similarity: Reducing Unnecessary API Calls via Behavior-Aligned Retriever,exclude,exclude,agreement,exclude
+R294bbb3622,CausalPlan: Empowering Efficient LLM Multi-Agent Collaboration Through Causality-Driven Planning,exclude,exclude,agreement,exclude
+R5c914815c5,ChemEval2: A Diagnostic Benchmark for Evaluating Tool-Integrated Reasoning in Chemistry,exclude,exclude,agreement,exclude
+R76858154e1,CI-RELAY: Contextual Integrity Mediation for Privacy in LLM-based Multi-Agent Systems,include,include,agreement,include
+Ref96124559,ClawsBench: Evaluating Capability and Safety of LLM Productivity Agents in Simulated Workspaces,include,include,agreement,include
+R4747f8cac7,Demystifying Agent Skills: Why They Work-Until They Don't,include,include,agreement,include
+Rcf44b821a4,Do Latent Channels Actually Communicate? A Causal Audit of Latent Multi-Agent LLM,exclude,exclude,agreement,exclude
+Rf7a1b1422c,Don't Drop the BATON: Long-Horizon Robot Manipulation via Agentic Subtask Exploration and Transition-aware Memory,exclude,exclude,agreement,exclude
+R73bf42eace,Don't Trust Your Upstream: Exploiting LLM Multi-Agent System via Topology-Guided Adversarial Propagation,exclude,exclude,agreement,exclude
+Rd6fc8076e3,DRBench: A Realistic Benchmark for Enterprise Deep Research,include,include,agreement,include
+Ra7b768700d,EMR: Self-Evolving Medical Multi-Agent System via Experience Mining and Reuse,include,include,agreement,include
+R2d689885d0,Estimation of Propagated Risk in LLM-based Multi-Agent Systems,exclude,exclude,agreement,exclude
+Rf5b744ae62,FinToolBench: Evaluating LLM Agents for Real-World Financial Tool Use,exclude,exclude,agreement,exclude
+Rf3e91eb746,Impact of prompt engineering and workflow modifications on the performance of a Delphi-based automated abstract screening system in a psychiatric systematic review,exclude,exclude,agreement,exclude
+Rf31765ebef,LLM Multi-Agent Systems Are Vulnerable to Herding and Runaway Cascades,exclude,exclude,agreement,exclude
+Red0adea583,Market Signal Injection: Adversarial Context Manipulation of LLM Pricing Agents,exclude,exclude,agreement,exclude
+R3fa7a1c911,"Measure Twice, Locate Once: Mitigating Hallucinations in LLM-based Agents for Repository-Scale Fault Localization",exclude,include,discussion,exclude
+R52cd99f591,MT-MOL: Multi Agent System with Tool-based Reasoning for Molecular Optimization,exclude,exclude,agreement,exclude
+R648520c059,Multi-Agent Systems Execute Arbitrary Malicious Code,exclude,include,discussion,exclude
+Rfd172a9acb,No Action Without a NOD: A Heterogeneous Multi-Agent Architecture for Reliable Service Agents,include,include,agreement,include
+Ra6d062e770,Prior-History Sensitivity in Agentic Safety Evaluations,exclude,include,discussion,exclude
+R3b74dc73eb,PrivacyLens: Evaluating Privacy Norm Awareness of Language Models in Action,exclude,exclude,agreement,exclude
+R629e3c7a16,Relational Priors as Convergence Pressure in LLM-Based Multi-Agent Systems,exclude,exclude,agreement,exclude
+R546a78704b,Robo-Harness K1: Harnessing Robot-Use Agents via Perception Augmentation,exclude,include,discussion,include
+R221b003e0b,RoboHarn-Evo: Evolving Hierarchical Physical Knowledge for Self-Improving Robotic Manipulation,exclude,exclude,agreement,exclude
+Rd4ab8a2317,SecureFlow: An LLM-Based Multi-Agent System for Automated Smart Contract Vulnerability Detection and Patching,exclude,exclude,agreement,exclude
+R8a9b95b005,Self-Generated In-Context Examples Improve LLM Agents for Sequential Decision-Making Tasks,exclude,exclude,agreement,exclude
+R4c1c6803b9,SimUSER: Simulating User Behavior with Large Language Models for Recommender System Evaluation,exclude,exclude,agreement,exclude
+Rb224ca99ad,SkillAxe: Sharpening LLM-Authored Agent Skills Through Evaluation-Guided Self-Refinement,exclude,exclude,agreement,exclude
+R42baf6ccb1,The Memory Curse: How Expanded Recall Erodes Cooperative Intent in LLM Agents,exclude,exclude,agreement,exclude
+R0222c308eb,Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety,include,include,agreement,include
+R6aef82d568,What Matters in Orchestrating Robot Policies: A Systematic Study of Hierarchical VLA Agents,exclude,exclude,agreement,exclude
+R37072468bf,When Continual Learning Moves to Memory: A Study of Experience Reuse in LLM Agents,exclude,exclude,agreement,exclude
+R79da4d9e34,DevOps-Gym: Benchmarking AI Agents in Software DevOps Cycle,include,include,agreement,include
+R2a81926568,Overeager Coding Agents: Measuring Out-of-Scope Actions on Benign Tasks,include,include,agreement,include
+R1eedf512a5,REDAgentBench: Executable Red Teaming and Faithful Measurement of LLM Agent Systems,include,include,agreement,include
+R863bb65cfa,A Critical Review and Evaluation of LLMs for RTL Generation,exclude,exclude,agreement,exclude
+Ra503e41b54,On the Reliability of Computer Use Agents,include,include,agreement,include
+Re95f0f76c9,Shortcutting the Fix: Identifying and Categorizing Agentic Exploits in Software Engineering Benchmarks,exclude,exclude,agreement,exclude
+R36e44e1941,SLEIGHT-Bench: A Benchmark of Evasion Attacks Against Agent Monitors,exclude,include,discussion,exclude
+Rf6aa254518,AgentArch: A Comprehensive Benchmark to Evaluate Agent Architectures in Enterprise,include,include,agreement,include
+R53c9f57861,AgentCheck: A Reproduce--Intervene--Mitigate Workbench for LLM Agents over MCP,exclude,include,discussion,include
+R1cb55f4d48,Auditing AI peer reviewers: a benchmark on real scientific papers,include,include,agreement,include
+Rd6f924aa19,Benchmarking Open-Ended Multi-Agent Coordination in Language Agents,exclude,exclude,agreement,exclude
+Rd2cb4986ad,Catastrophic Cyber Capabilities Benchmark (3CB): Robustly Evaluating LLM Agent Cyber Offense Capabilities,exclude,exclude,agreement,exclude
+Rc99267c021,CausalOpsBench: A Reproducible Interventional-Replay Benchmark for Topology-Aware Operational Incident Response,exclude,exclude,agreement,exclude
+R1e257359e0,Clarify-Then-Search: A Clarification Benchmark for Deep Search with End-to-End Nugget Restoration,exclude,exclude,agreement,exclude
+R394bdd1dc2,Do Large Language Models Have a Planning Theory of Mind? Evidence from MindGames: a Multi-Step Persuasion Task,exclude,exclude,agreement,exclude
+R3be2238f67,ENPMR-Bench: Benchmarking Proactive Memory Retrieval for Emotional Support Agents,exclude,exclude,agreement,exclude
+R64a1313206,Evaluating LLM Agents Beyond Local Edit Validity,exclude,exclude,agreement,exclude
+R8527d9a153,Governance Decay: How Context Compaction Silently Erases Safety Constraints in Long-Horizon LLM Agents,exclude,exclude,agreement,exclude
+R97001837da,Hell or High Water: Evaluating Agentic Recovery from External Failures,exclude,exclude,agreement,exclude
+Re60d610de9,Instrumental Choices: Measuring the Propensity of LLM Agents to Pursue Instrumental Behaviors,exclude,include,discussion,exclude
+Rf47299eb2f,MCPHunt: An Evaluation Framework for Cross-Boundary Data Propagation in Multi-Server MCP Agents,exclude,exclude,agreement,exclude
+Refe5f66a78,Rethinking Failure Attribution in Multi-Agent Systems: A Multi-Perspective Benchmark and Evaluation,exclude,exclude,agreement,exclude
+R387804d068,SE-Bench: Benchmarking Self-Evolution with Knowledge Internalization,exclude,exclude,agreement,exclude
+Ra623c5a380,SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks,include,include,agreement,include
+R7b2185b467,SKT: Skill-Use Training at Scale via Verified Synthetic Data Generation,include,include,agreement,include
+R4583cf8231,Addressing the Orchestration Gap in Generalist Robots via Physical Agency,exclude,exclude,agreement,exclude
+Rb48dd33d9a,AECG: Asymmetric Experience Consolidation and Governance In Multi-Agent Systems,exclude,exclude,agreement,exclude
+R8c11a1cbd1,AEL: Evolving Agent Harness in Open-Ended Environments,exclude,exclude,agreement,exclude
+R91aa66ada7,"AgenticRag-R1: Agentic Reinforcement Learning with Stack Memory for Multi-Step Reasoning, Retrieval and Memorizing",exclude,exclude,agreement,exclude
+Re522d53fba,Agents of Change: Self-Evolving LLM Agents for Strategic Planning,exclude,exclude,agreement,exclude
+R36a52d5af9,Among Us: Measuring and Mitigating Malicious Contributions in Model Collaboration Systems,exclude,include,discussion,exclude
+R67a706da1c,Are LLM Safety Judges Policy-Invariant? A Three-Principle Stress-Test,include,exclude,discussion,exclude
+Rffed6074a3,Attack Selection In Agentic AI Control Evaluations Meaningfully Decreases Safety,exclude,exclude,agreement,exclude
+R9926d0842e,Beyond Scalar Rewards: Dense Feedback for LLM Policy Synthesis in Sequential Social Dilemmas,exclude,include,discussion,exclude
+Rd887a11b6b,DeltaMem: Towards Agentic Memory Management via Reinforcement Learning,exclude,exclude,agreement,exclude
+Rff5b62e654,Disparity Laundering: Consensus Without Fairness in Clinical Multi-Agent Systems,exclude,exclude,agreement,exclude
+R55f372534f,From Soliloquy to Agora: Memory-Enhanced LLM Agents with Decentralized Debate for Optimization Modeling,exclude,exclude,agreement,exclude
+R016efdf313,Harness-R1: Learning to Edit Executable Runtime Harnesses from Agent Failure Trajectories,include,include,agreement,include
+Ree7fb76a17,Injection-Execution Dissociation: A Mechanistic Evaluation of Persistent Memory Attacks and Defenses in Stateful LLM Agents,exclude,exclude,agreement,exclude
+R3cb5d5ac9b,MemOCR: Layout-Aware Visual Memory for Efficient Long-Horizon Reasoning,include,include,agreement,include
+R02deacca8b,Multi-Agent Teams Hold Experts Back,include,include,agreement,include
+R357e6bd19b,Peer-Voted LLM-Agent Stress Tests Find Feed-Induced Lexical Convergence but No Reliable Matched-Exposure Advantage for Distributed Sources,exclude,exclude,agreement,exclude
+R2f265b527b,PolyWorkBench: Benchmarking LLM Agents for Cross-Lingual Long-Horizon Workflows,exclude,exclude,agreement,exclude
+Rf11af25280,Profile-Aware Maneuvering: A Dynamic Multi-Agent System for Robust GAIA Problem Solving by AWorld,exclude,exclude,agreement,exclude
+Ra1653ead4a,Recoverability and Verifier Strength: Two Measured Preconditions for Unattended Agent Self-Improvement,exclude,exclude,agreement,exclude
+R7be3b6eca7,ReproAgent: Contract-Guided Paper-to-Code Reproduction,exclude,exclude,agreement,exclude
+Rd42808c4fd,"Research Agents Feed Doubts, Not Beliefs: Auditing Belief Framing in Live-Web Search",exclude,exclude,agreement,exclude
+R67e8523e87,SHE: Trajectory-driven Safety Harness Evolution for LLM Agents,exclude,exclude,agreement,exclude
+R5e644fe9dd,SkillAdaptor: Self-Adapting Skills for LLM Agents from Trajectories,exclude,exclude,agreement,exclude
+R5a67cfe292,Statistical Priors for Implicit Preferences: Decoupling Skill Selection as a Local Harness in Personal Agents,exclude,exclude,agreement,exclude
+R555b241c2e,SYNAPSE: TRAJECTORY-AS-EXEMPLAR PROMPTING WITH MEMORY FOR COMPUTER CONTROL,exclude,exclude,agreement,exclude
+Rb6e98d4008,"Talk, Judge, Cooperate: Gossip-Driven Indirect Reciprocity in Self-Interested LLM Agents",exclude,exclude,agreement,exclude
+R12a51badb1,WHEN LLMS PLAY THE TELEPHONE GAME: CULTURAL ATTRACTORS AS CONCEPTUAL TOOLS TO EVALUATE LLMS IN MULTI-TURN SETTINGS,exclude,exclude,agreement,exclude
+R249ed5ca25,When Local Monitors Miss Compositional Harm: Diagnosing Distributed Backdoors in Multi-Agent Systems,exclude,exclude,agreement,exclude
+Rfd624b62a0,When Messages Go Wrong: Understanding Communication Faults in LLM-Based Multi-Agent Systems,exclude,include,discussion,include
+R9a829e0136,ForensicBench: Evaluating Agentic LLMs on Journal-Entry Fraud Detection,exclude,exclude,agreement,exclude
+Rd3499c8470,$\tau^2$-Bench: Evaluating Conversational Agents in a Dual-Control Environment,include,include,agreement,include
+Re5cc5a3261,"An LLM-Agnostic, MAVLink-Based Drone Command and Control Interface and Agentic Harness Using the Model Context Protocol",exclude,exclude,agreement,exclude
+R882be8254d,HANDBOOK.md: A Benchmark for Long-Context Agentic Instruction Following,exclude,exclude,agreement,exclude
+Rfeea10c7b3,JADE: Expert-Grounded Dynamic Evaluation for Open-Ended Professional Tasks,exclude,exclude,agreement,exclude
+R2450b019b8,$\pi$-Bench: Evaluating Proactive Personal Assistant Agents in Long-Horizon Workflows,exclude,exclude,agreement,exclude
+Rb96385e0bf,Can Agent Benchmarks Support Their Scores? Evidence-Supported Bounds for Interactive-Agent Evaluation,exclude,exclude,agreement,exclude
+Rf61edc0623,GameEngineBench: Full-Session Verification of Coding Agents in a Networked Game Engine,exclude,include,discussion,exclude
+R0f2b1cb941,The Era by Eon Benchmark: A Generated Enterprise Estate with Exact Ground Truth for Benchmarking LLM Agents,exclude,exclude,agreement,exclude
+Ra3980a83fd,How Consistent Are LLM Agents? Measuring Behavioral Reproducibility in Multi-Step Tool-Calling Pipelines,exclude,exclude,agreement,exclude
+R4a56cb9ea1,The Same Answer Every Time: Auditing Small Medical LLM Agents,exclude,exclude,agreement,exclude
+Rd51f3a122c,Invited: Polymath: Self-Improving Hierarchical Workflow for Multi-Domain Problem Solving,exclude,exclude,agreement,exclude
+Re1e1c9ce31,Reliable and Flexible Task Planning Framework Via Agentic Collaboration,exclude,exclude,agreement,exclude
+Rb69368d3c8,ROGUE: Evaluating Corrigibility Failures in Frontier Computer-Use Agents,exclude,exclude,agreement,exclude
+Rd88a490d19,"Observable Channels, Not Just Storage: Evaluating Privacy Leakage in LLM Agent Pipelines",exclude,exclude,agreement,exclude
+R52b3a97f8e,AM-Bench: A Unified Taxonomy and Evaluation Suite for Agentic Misalignment,exclude,exclude,agreement,exclude
+R31e207a982,MemTrace: Probing What Final Accuracy Misses in Long-Term Memory,exclude,exclude,agreement,exclude
+R67a55c5434,PersonaArena: Dynamic Simulation for Evaluating and Enhancing Persona-Level Role-Playing in Large Language Models,exclude,include,discussion,include
+R614bd55597,VideoGAIA: A Benchmark for General AI Assistants on Agentic Video Understanding,include,include,agreement,include
+R9ec997ac84,AgentRobustBench: A Sim-to-Real Benchmark and Domain-Randomized RL Recipe for Tool-Use Agents,exclude,exclude,agreement,exclude
+R1ac8531611,Are We There Yet? Assessing Computer-Use Agents for Blind Users' Accessible Interaction with Desktop Applications,exclude,exclude,agreement,exclude
+R88995b9f00,BAITBENCH: Measuring Agent Reward Hacking with Optional Shortcuts Planted in ML Tasks,exclude,exclude,agreement,exclude
+Red637cb2f8,MemEye: A Visual-Centric Evaluation Framework for Multimodal Agent Memory,include,include,agreement,include
+Rf9ffae244a,Are Performance-Optimization Benchmarks Reliably Measuring Coding Agents?,exclude,exclude,agreement,exclude
+R5a6250afef,Beyond Guardrails: Tracing Cross-Layer Evidence in Local LLM-Agent Execution,exclude,exclude,agreement,exclude
+R9d42ad918e,"Coding Agents Have Converged: Why the SWE-bench Leaderboard Can No Longer Order Its Top Entries, and What to Measure Instead",exclude,include,discussion,exclude
+Ra3fa2ab7c9,CollabSkill: Evaluating Human-Agent Collaboration On Real-World Tasks,exclude,exclude,agreement,exclude
+Re6d877bbc5,Echo-CoPilot: A Multiple-Perspective Agentic Framework for Reliable Echocardiography Interpretation,exclude,exclude,agreement,exclude
+R8c7a92cf21,LITMUS: Benchmarking Behavioral Jailbreaks of LLM Agents in Real OS Environments,include,include,agreement,include
+R5b09eab76e,Unified Resource-Grounded Coordination Protocol for Orchestrator-Free Heterogeneous Multi-Agent Systems,exclude,exclude,agreement,exclude
+R8f60245bec,CodeClash: Benchmarking Goal-Oriented Software Engineering,exclude,exclude,agreement,exclude
+Rad262155f5,Claw-Eval: Towards Trustworthy Evaluation of Autonomous Agents,include,include,agreement,include
+Rd7da9380c7,Replayable Financial Agents: A Determinism-Faithfulness Assurance Harness for Tool-Using LLM Agents,exclude,exclude,agreement,exclude
+R332e026346,Large Language Models Often Know When They Are Being Evaluated,exclude,exclude,agreement,exclude
+R303d797659,Lost in Simulation: LLM-Simulated Users are Unreliable Proxies for Human Users in Agentic Evaluations,exclude,exclude,agreement,exclude
+Re32cf00965,MATRIX: Multi-Agent simulaTion fRamework for safe Interactions and conteXtual clinical conversational evaluation,exclude,exclude,agreement,exclude
+R58d2cd3012,AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks,exclude,exclude,agreement,exclude
+R0bbf812b72,"Do LLM Agents Know How to Ground, Recover, and Assess? Evaluating Epistemic Competence in Information-Seeking Agents",exclude,exclude,agreement,exclude
+Rce3ffae9a3,FraudBench: A Legal Evaluation of AI Deception,exclude,exclude,agreement,exclude
+R7d828a04f5,Implicit Intelligence - Evaluating Agents on What Users Don’t Say,exclude,exclude,agreement,exclude
+R201542615c,ShiJianBench: From Dialogue to Decision for Long-Horizon Evaluation of Investment Advisors,exclude,exclude,agreement,exclude
+R281328fdcc,Stochasticity in Agentic Evaluations: Quantifying Inconsistency with Intraclass Correlation,exclude,exclude,agreement,exclude
+R29f502d35d,TaxoBench: Can Deep Research Agents Retrieve and Organize? Evaluating the Synthesis Gap with Expert Taxonomies,exclude,exclude,agreement,exclude
+Rb15afcfe5b,"Agentic AI for Autonomous Marketing: Taxonomy, Benchmark, and an Open-Source Agent",exclude,exclude,agreement,exclude
+R5814074701,EvoBrowseComp: Benchmarking Search Agents on Evolving Knowledge,exclude,exclude,agreement,exclude
+Rb9d99a7e77,TrialAgentBench: Evaluating AI Agents for Clinical-Trial Analysis and Long-Horizon Drug-Development Decisions,exclude,exclude,agreement,exclude

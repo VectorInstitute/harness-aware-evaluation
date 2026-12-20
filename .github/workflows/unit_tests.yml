@@ -1,0 +1,51 @@
+name: unit tests
+permissions:
+  contents: read
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - .github/workflows/unit_tests.yml
+      - '**.py'
+      - protocol/**
+      - uv.lock
+      - pyproject.toml
+  pull_request:
+    branches:
+      - main
+    paths:
+      - .github/workflows/unit_tests.yml
+      - '**.py'
+      - protocol/**
+      - uv.lock
+      - pyproject.toml
+
+jobs:
+  unit-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v10.4.2
+        with:
+          version: "0.9.11"
+          enable-cache: true
+
+      - name: "Set up Python"
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version-file: ".python-version"
+
+      - name: Install the project
+        run: uv sync --all-extras --dev
+
+      - name: Run the offline tests (no API calls, no network)
+        run: uv run pytest tests
+
+      - name: Rebuild the paper's results from the bundled data
+        run: |
+          uv run python -m slr results
+          git diff --stat --exit-code -- results ':!results/summary.md' ':!results/*.png' ':!results/*.pdf'

@@ -1,0 +1,894 @@
+rid,part,item_id,variant,delta,cost_ratio,cost_unit,ckey
+R157dfde4a0,Tool interfaces,R157dfde4a0-t1,Opus 4.6 +XML,21.15,0.71,steps,t62797b9792d2
+R157dfde4a0,Tool interfaces,R157dfde4a0-t1,Sonnet 4.6 +XML,17.35,0.5856,steps,tace9ddaae7e2
+R157dfde4a0,Tool interfaces,R157dfde4a0-t1,GPT-5.4 +XML,19.0,0.3723,steps,td06a8de6a786
+R157dfde4a0,Tool interfaces,R157dfde4a0-t1,GPT-5.4 Mini +XML,-8.55,0.6208,steps,td06a8de6a786
+R157dfde4a0,Tool interfaces,R157dfde4a0-t1,Gemini 3 Flash +XML,0.4,1.0455,steps,td06a8de6a786
+R157dfde4a0,Tool interfaces,R157dfde4a0-t1,Qwen3.5 35B-A3B +XML,-2.2,1.3652,steps,td06a8de6a786
+R163aa88b98,Whole harness,R163aa88b98-t2,BayesFlow,8.85,0.1372,tokens,tfd6345d13ac0
+R19deada642,Context & memory,R19deada642-t4,NavHarness (agent-directed access),7.0,0.9439,time,t412ce2e7d4bd
+R1e00c43883,Tool interfaces,R1e00c43883-t3,LIDA,1.9,1.4147,tokens,t95a3bf510ea8
+R1f09c047ee,Context & memory,R1f09c047ee-t1,HeMeR,24.29,0.2045,time,t9cb34fa1fdd8
+R1f09c047ee,Verification & recovery,R1f09c047ee-t1,Reflexion,-2.85,1.1136,time,tf9250346a3ea
+R1f09c047ee,Context & memory,R1f09c047ee-t1,MemRL,5.72,1.0227,time,t837a58d08d4f
+R1f09c047ee,Context & memory,R1f09c047ee-t1,CacheBlend,1.25,0.5455,time,tbbb311ec6ff9
+R1f09c047ee,Context & memory,R1f09c047ee-t1,KEEP,4.67,0.5227,time,t1b659069d83b
+R1f09c047ee,Context & memory,R1f09c047ee-t1,LRAgent,-0.71,0.5909,time,tbac12a01723c
+R1f09c047ee,Context & memory,R1f09c047ee-t2,HeMeR,24.27,0.7552,time,t31f63bcf6a9b
+R1f09c047ee,Verification & recovery,R1f09c047ee-t2,Reflexion,-1.53,0.9876,time,tf7fc5f5d6555
+R1f09c047ee,Context & memory,R1f09c047ee-t2,MemRL,9.8,1.112,time,td72e76cab497
+R1f09c047ee,Context & memory,R1f09c047ee-t2,CacheBlend,4.33,0.8174,time,t3b2a085d988e
+R1f09c047ee,Context & memory,R1f09c047ee-t2,KEEP,7.4,0.8672,time,t56e77c164fc4
+R1f09c047ee,Context & memory,R1f09c047ee-t2,LRAgent,5.47,0.8423,time,t08efd6ad079f
+R1f09c047ee,Context & memory,R1f09c047ee-t3,HeMeR,18.92,0.6361,time,t8f700cf2dea3
+R1f09c047ee,Context & memory,R1f09c047ee-t3,CacheBlend,-13.07,0.7279,time,tba8711593799
+R1f09c047ee,Context & memory,R1f09c047ee-t3,KEEP,-0.88,0.8265,time,t0243469f5095
+R1f09c047ee,Context & memory,R1f09c047ee-t3,LRAgent,-10.85,0.7517,time,t1d2605931351
+R1f09c047ee,Context & memory,R1f09c047ee-t4,w/o Memory Schema,-8.76,2.1111,time,taa245908c3ac
+R1f09c047ee,Context & memory,R1f09c047ee-t4,w/o Chunk-Level KV Reconciliation,-12.03,2.6111,time,t65fc4dcfa606
+R1f09c047ee,Context & memory,R1f09c047ee-t4,w/o Adapter-Stable KV Reconciliation,-6.58,1.5556,time,tfae326e24031
+R207713d5be,Coordination,R207713d5be-t1,Always,-1.46,1.75,usd,t3ebc07af4c22
+R207713d5be,Coordination,R207713d5be-t1,Random,-4.97,1.67,usd,t523b342a5f5a
+R207713d5be,Coordination,R207713d5be-t1,Self-cons.,-1.75,3.0,usd,t8678e12dd7dd
+R207713d5be,Verification & recovery,R207713d5be-t1,Judge,-1.17,2.67,usd,t5d1e77935cff
+R207713d5be,Planning & execution,R207713d5be-t1,Regressor,2.93,2.35,usd,tc88335efac1c
+R207713d5be,Coordination,R207713d5be-t1,MOC,-1.17,1.75,usd,tfb3e81f05913
+R207713d5be,Coordination,R207713d5be-t1,Nexa,1.17,1.09,usd,t36c4cfbd7784
+R207713d5be,Verification & recovery,R207713d5be-t1,Nexa + rb.,2.05,1.09,usd,t829b05048f4e
+R207713d5be,Verification & recovery,R207713d5be-t1,MAS-ProVe,4.97,2.71,usd,t9b158a772bb4
+R207713d5be,Verification & recovery,R207713d5be-t1,Best-of-Evid.,0.59,1.85,usd,tdd2a13ff11e9
+R207713d5be,Verification & recovery,R207713d5be-t1,DoVer,0.0,1.33,usd,t4d07eb77ad70
+R207713d5be,Coordination,R207713d5be-t1,Consilience,3.8,2.71,usd,td4eb38374df6
+R207713d5be,Verification & recovery,R207713d5be-t1,SPLICE (full),8.48,1.9,usd,tb7fad951ec95
+R2300f8c604,Whole harness,R2300f8c604-t1,gemma-4-26b-a4b + optimized harness,46.65,1.08,usd,ta9e1660ce2a6
+R2300f8c604,Whole harness,R2300f8c604-t1,qwen3-coder-30b-a3b + optimized harness,48.95,0.8333,usd,ta9e1660ce2a6
+R2300f8c604,Whole harness,R2300f8c604-t1,ministral-3-8b + optimized harness,7.75,0.013,usd,ta9e1660ce2a6
+R27fd5fef26,Verification & recovery,R27fd5fef26-t3,RQGM prover (generalist),0.0,1.7628,tokens,tbabec2773c75
+R27fd5fef26,Verification & recovery,R27fd5fef26-t3,RQGM prover (specialist),6.65,4.093,tokens,t566956fa45ba
+R298fbf670b,Context & memory,R298fbf670b-t1,BM25,-16.0,0.25,usd,t9b735f318d29
+R298fbf670b,Context & memory,R298fbf670b-t1,text-embedding-3-small,-4.0,0.1875,usd,tf70fde08e7d4
+R298fbf670b,Context & memory,R298fbf670b-t1,Mem0,-13.0,0.0625,usd,taba2d3cde592
+R298fbf670b,Context & memory,R298fbf670b-t1,MD-flat,1.0,0.0625,usd,tab0d3d2389a5
+R298fbf670b,Context & memory,R298fbf670b-t1,Karpathy Wiki,-31.0,1.375,usd,t0ceeac8f19c4
+R2cb8aa2f3a,Context & memory,R2cb8aa2f3a-t2,Pro Python (186) - ContextWeaver,6.1,1.1352,usd,t66a7848ea52c
+R2cb8aa2f3a,Context & memory,R2cb8aa2f3a-t2,Pro large-change (22) - ContextWeaver,4.7,1.2213,usd,t33b137fc0bd4
+R2cb8aa2f3a,Context & memory,R2cb8aa2f3a-t2,Pro hardest 51 (28) - ContextWeaver,-47.5,1.3361,usd,t4c16af291171
+R2cb8aa2f3a,Context & memory,R2cb8aa2f3a-t2,Multilingual (48) - ContextWeaver,-20.0,1.4549,usd,te7ccb330a0f5
+R2cb8aa2f3a,Context & memory,R2cb8aa2f3a-t2,Multilingual (all 300) - ContextWeaver,-19.8,1.4508,usd,t066d7911bb40
+R2cb8aa2f3a,Context & memory,R2cb8aa2f3a-t2,SWE-EVO (42) - ContextWeaver,-34.8,1.3115,usd,t8095a87676e0
+R2cb8aa2f3a,Context & memory,R2cb8aa2f3a-t2,Terminal-Bench 2.0 (61) - ContextWeaver,-21.7,1.0041,usd,ta4effa021271
+R2cb8aa2f3a,Planning & execution,R2cb8aa2f3a-t3,Kimi-K2.5 Pro Python: Sliding window (cap $1.08),-0.7,1.4444,usd,tde3ff7cf6f29
+R2cb8aa2f3a,Context & memory,R2cb8aa2f3a-t3,Kimi-K2.5 Pro Python: ContextWeaver,8.6,2.0222,usd,t6690b974f942
+R2cb8aa2f3a,Context & memory,R2cb8aa2f3a-t3,Kimi-K2.5 Verified: ContextWeaver,14.6,1.5111,usd,t2b65922ff623
+R2cb8aa2f3a,Context & memory,R2cb8aa2f3a-t3,GLM-5 Pro Python: ContextWeaver,7.9,1.6494,usd,t6690b974f942
+R2cb8aa2f3a,Context & memory,R2cb8aa2f3a-t6,Full history,-0.7,1.0354,usd,t294dc99e5a35
+R2cb8aa2f3a,Context & memory,R2cb8aa2f3a-t6,LLM summarization,-3.35,1.3819,usd,t859094ffb503
+R2cb8aa2f3a,Context & memory,R2cb8aa2f3a-t6,Retrieval (BM25),0.5,1.0118,usd,tf8d935994ba9
+R2cb8aa2f3a,Context & memory,R2cb8aa2f3a-t6,Hybrid,-2.95,1.0472,usd,t9c8ea6b77ceb
+R2cb8aa2f3a,Context & memory,R2cb8aa2f3a-t6,ContextWeaver,5.3,1.1102,usd,t19b37976cf72
+R2ff602b0ef,Prompts & instructions,R2ff602b0ef-t6,Constraints K=2,-2.6,0.8118,tokens,t569e706e010f
+R2ff602b0ef,Prompts & instructions,R2ff602b0ef-t6,Constraints K=3,-0.9,0.914,tokens,tbbc70e36b8bf
+R2ff602b0ef,Verification & recovery,R2ff602b0ef-t6,Constraints K=6,-0.3,1.1452,tokens,t716fd540d3be
+R2ff602b0ef,Verification & recovery,R2ff602b0ef-t6,Constraints K=8,-1.4,1.3011,tokens,t24f7f5d0b937
+R2ff602b0ef,Coordination,R2ff602b0ef-t6,Operators 1,-2.9,0.7473,tokens,taf0d5d5219fc
+R2ff602b0ef,Coordination,R2ff602b0ef-t6,Operators 2,-0.7,0.8763,tokens,tad5d4b0ec352
+R2ff602b0ef,Prompts & instructions,R2ff602b0ef-t9,CoT,-4.66,0.0839,tokens,t0ae0c14df128
+R2ff602b0ef,Verification & recovery,R2ff602b0ef-t9,Self-Reflection,-3.66,0.2903,tokens,t843edf5975b3
+R2ff602b0ef,Coordination,R2ff602b0ef-t9,Self-Consistency,-2.0,0.5871,tokens,te47bae3d86d1
+R2ff602b0ef,Coordination,R2ff602b0ef-t9,MAD,-2.33,0.9516,tokens,ta4831da8a2b7
+R2ff602b0ef,Verification & recovery,R2ff602b0ef-t9,Self-Contrast,-3.0,0.6774,tokens,tad74da078b4b
+R2ff602b0ef,Coordination,R2ff602b0ef-t9,Single-Agent Elimination,-1.0,0.4597,tokens,t2e45fbb59432
+R2ff602b0ef,Whole harness,R2ff602b0ef-t9,TRACE-QA (full),2.34,0.8226,tokens,t608716ff4c30
+R2ff602b0ef,Coordination,R2ff602b0ef-t9,TRACE-QA (adaptive),1.67,0.5806,tokens,te8d9a08d0172
+R34a405fcd0,Prompts & instructions,R34a405fcd0-t6,Global,0.385,553.522,time,ta6e7b8d1166c
+R3c374c6710,Planning & execution,R3c374c6710-t1,DepDAG,-6.3,1.6081,calls,t3e439b300509
+R3c374c6710,Coordination,R3c374c6710-t1,Spec-Cyc,-9.1,1.527,calls,t50136f44ff74
+R3c374c6710,Coordination,R3c374c6710-t1,Gen-Cyc,-0.4,1.2703,calls,t00ab2823afd6
+R3c374c6710,Planning & execution,R3c374c6710-t2,DepDAG-NoRetry,-35.7,1.7838,calls,t7a78ce7676d6
+R3c374c6710,Planning & execution,R3c374c6710-t7,Gen-Cyc (gpt-4o-mini planner/router) / Gemini 2.5 Pro,-5.8,1.4074,calls,t5ffacfb5dba6
+R3c374c6710,Planning & execution,R3c374c6710-t7,Gen-Cyc (gpt-4o-mini planner/router) / DeepSeek-v3.1-Terminus,1.5,2.3,calls,t5ffacfb5dba6
+R3c53a0681d,Whole harness,R3c53a0681d-t1,CodeLlama-Python-7B AgentCoder,-0.98,14.4505,tokens,t187db445be19
+R3c53a0681d,Whole harness,R3c53a0681d-t1,CodeLlama-Python-7B MapCoder,19.75,27.1648,tokens,t69d53fbfb400
+R3c53a0681d,Verification & recovery,R3c53a0681d-t1,CodeLlama-Python-7B INTERVENOR,8.16,18.2308,tokens,t1ed3013348ef
+R3c53a0681d,Coordination,R3c53a0681d-t1,CodeLlama-Python-7B Self-Collaboration,-0.98,30.7033,tokens,taec8f2440a33
+R3c53a0681d,Whole harness,R3c53a0681d-t1,CodeLlama-Python-13B AgentCoder,-0.67,13.8261,tokens,t187db445be19
+R3c53a0681d,Whole harness,R3c53a0681d-t1,CodeLlama-Python-13B MapCoder,22.5,23.6848,tokens,t69d53fbfb400
+R3c53a0681d,Verification & recovery,R3c53a0681d-t1,CodeLlama-Python-13B INTERVENOR,11.52,15.5761,tokens,t1ed3013348ef
+R3c53a0681d,Coordination,R3c53a0681d-t1,CodeLlama-Python-13B Self-Collaboration,4.81,23.0326,tokens,taec8f2440a33
+R3c53a0681d,Whole harness,R3c53a0681d-t1,CodeLlama-Python-34B AgentCoder,4.45,11.4842,tokens,t187db445be19
+R3c53a0681d,Whole harness,R3c53a0681d-t1,CodeLlama-Python-34B MapCoder,30.06,20.7579,tokens,t69d53fbfb400
+R3c53a0681d,Verification & recovery,R3c53a0681d-t1,CodeLlama-Python-34B INTERVENOR,12.38,11.7895,tokens,t1ed3013348ef
+R3c53a0681d,Coordination,R3c53a0681d-t1,CodeLlama-Python-34B Self-Collaboration,0.79,20.9158,tokens,taec8f2440a33
+R3c53a0681d,Whole harness,R3c53a0681d-t1,DeepSeek-Coder-1.3B AgentCoder,-15.24,11.3451,tokens,t187db445be19
+R3c53a0681d,Whole harness,R3c53a0681d-t1,DeepSeek-Coder-1.3B MapCoder,10.98,24.1593,tokens,t69d53fbfb400
+R3c53a0681d,Verification & recovery,R3c53a0681d-t1,DeepSeek-Coder-1.3B INTERVENOR,3.66,7.3097,tokens,t1ed3013348ef
+R3c53a0681d,Coordination,R3c53a0681d-t1,DeepSeek-Coder-1.3B Self-Collaboration,-7.32,16.2124,tokens,taec8f2440a33
+R3c53a0681d,Whole harness,R3c53a0681d-t1,DeepSeek-Coder-6.7B AgentCoder,1.83,8.2931,tokens,t187db445be19
+R3c53a0681d,Whole harness,R3c53a0681d-t1,DeepSeek-Coder-6.7B MapCoder,9.14,25.7931,tokens,t69d53fbfb400
+R3c53a0681d,Verification & recovery,R3c53a0681d-t1,DeepSeek-Coder-6.7B INTERVENOR,9.14,8.2241,tokens,t1ed3013348ef
+R3c53a0681d,Coordination,R3c53a0681d-t1,DeepSeek-Coder-6.7B Self-Collaboration,-17.69,19.2931,tokens,taec8f2440a33
+R3c53a0681d,Whole harness,R3c53a0681d-t1,DeepSeek-Coder-33B AgentCoder,-17.68,9.2203,tokens,t187db445be19
+R3c53a0681d,Whole harness,R3c53a0681d-t1,DeepSeek-Coder-33B MapCoder,3.05,22.5424,tokens,t69d53fbfb400
+R3c53a0681d,Verification & recovery,R3c53a0681d-t1,DeepSeek-Coder-33B INTERVENOR,2.44,8.7797,tokens,t1ed3013348ef
+R3c53a0681d,Coordination,R3c53a0681d-t1,DeepSeek-Coder-33B Self-Collaboration,-19.51,19.0678,tokens,taec8f2440a33
+R3c53a0681d,Whole harness,R3c53a0681d-t2,CodeLlama-Python-7B AgentCoder,-5.32,15.037,tokens,t39dc8eeb51e3
+R3c53a0681d,Whole harness,R3c53a0681d-t2,CodeLlama-Python-7B MapCoder,12.88,40.0741,tokens,t210c973ca13c
+R3c53a0681d,Whole harness,R3c53a0681d-t2,CodeLlama-Python-7B INTERVENOR,4.88,17.3951,tokens,t3cbf034191a7
+R3c53a0681d,Whole harness,R3c53a0681d-t2,CodeLlama-Python-7B Self-Collaboration,-6.92,30.2716,tokens,t4912280b109f
+R3c53a0681d,Whole harness,R3c53a0681d-t2,CodeLlama-Python-13B AgentCoder,-10.26,16.3158,tokens,t39dc8eeb51e3
+R3c53a0681d,Whole harness,R3c53a0681d-t2,CodeLlama-Python-13B MapCoder,14.74,37.25,tokens,t210c973ca13c
+R3c53a0681d,Whole harness,R3c53a0681d-t2,CodeLlama-Python-13B INTERVENOR,6.14,15.8684,tokens,t3cbf034191a7
+R3c53a0681d,Whole harness,R3c53a0681d-t2,CodeLlama-Python-13B Self-Collaboration,-6.46,24.8421,tokens,t4912280b109f
+R3c53a0681d,Whole harness,R3c53a0681d-t2,CodeLlama-Python-34B AgentCoder,1.78,9.8868,tokens,t39dc8eeb51e3
+R3c53a0681d,Whole harness,R3c53a0681d-t2,CodeLlama-Python-34B MapCoder,16.58,23.3396,tokens,t210c973ca13c
+R3c53a0681d,Whole harness,R3c53a0681d-t2,CodeLlama-Python-34B INTERVENOR,6.58,9.217,tokens,t3cbf034191a7
+R3c53a0681d,Whole harness,R3c53a0681d-t2,CodeLlama-Python-34B Self-Collaboration,-6.62,15.9057,tokens,t4912280b109f
+R3c53a0681d,Whole harness,R3c53a0681d-t2,DeepSeek-Coder-1.3B AgentCoder,-26.2,13.0541,tokens,t39dc8eeb51e3
+R3c53a0681d,Whole harness,R3c53a0681d-t2,DeepSeek-Coder-1.3B MapCoder,-10.4,29.7838,tokens,t210c973ca13c
+R3c53a0681d,Whole harness,R3c53a0681d-t2,DeepSeek-Coder-1.3B INTERVENOR,-10.8,13.7387,tokens,t3cbf034191a7
+R3c53a0681d,Whole harness,R3c53a0681d-t2,DeepSeek-Coder-1.3B Self-Collaboration,-9.2,16.6216,tokens,t4912280b109f
+R3c53a0681d,Whole harness,R3c53a0681d-t2,DeepSeek-Coder-6.7B AgentCoder,1.6,7.5776,tokens,t39dc8eeb51e3
+R3c53a0681d,Whole harness,R3c53a0681d-t2,DeepSeek-Coder-6.7B MapCoder,-14.0,32.569,tokens,t210c973ca13c
+R3c53a0681d,Whole harness,R3c53a0681d-t2,DeepSeek-Coder-6.7B INTERVENOR,9.2,8.1897,tokens,t3cbf034191a7
+R3c53a0681d,Whole harness,R3c53a0681d-t2,DeepSeek-Coder-6.7B Self-Collaboration,-5.2,14.4224,tokens,t4912280b109f
+R3c53a0681d,Whole harness,R3c53a0681d-t2,DeepSeek-Coder-33B AgentCoder,-18.4,8.7949,tokens,t39dc8eeb51e3
+R3c53a0681d,Whole harness,R3c53a0681d-t2,DeepSeek-Coder-33B MapCoder,-6.0,26.453,tokens,t210c973ca13c
+R3c53a0681d,Whole harness,R3c53a0681d-t2,DeepSeek-Coder-33B INTERVENOR,-5.2,9.7949,tokens,t3cbf034191a7
+R3c53a0681d,Whole harness,R3c53a0681d-t2,DeepSeek-Coder-33B Self-Collaboration,-13.2,15.5128,tokens,t4912280b109f
+R3c53a0681d,Whole harness,R3c53a0681d-t3,CodeLlama-Python-7B AdaCoder,28.5,5.2637,tokens,t34437520a390
+R3c53a0681d,Whole harness,R3c53a0681d-t3,CodeLlama-Python-13B AdaCoder,29.42,4.0789,tokens,t34437520a390
+R3c53a0681d,Whole harness,R3c53a0681d-t3,CodeLlama-Python-34B AdaCoder,31.98,3.6421,tokens,t34437520a390
+R3c53a0681d,Whole harness,R3c53a0681d-t3,DeepSeek-Coder-1.3B AdaCoder,25.72,3.4159,tokens,t34437520a390
+R3c53a0681d,Whole harness,R3c53a0681d-t3,DeepSeek-Coder-6.7B AdaCoder,23.42,2.7845,tokens,t34437520a390
+R3c53a0681d,Whole harness,R3c53a0681d-t3,DeepSeek-Coder-33B AdaCoder,20.61,2.735,tokens,t34437520a390
+R3c53a0681d,Whole harness,R3c53a0681d-t3,GPT-3.5-turbo AdaCoder,36.925,2.075,tokens,t34437520a390
+R3c53a0681d,Whole harness,R3c53a0681d-t3,GPT-4 AdaCoder,26.025,2.561,tokens,t34437520a390
+R3c53a0681d,Whole harness,R3c53a0681d-t3,GPT-4-turbo AdaCoder,19.035,1.9348,tokens,t34437520a390
+R3c53a0681d,Whole harness,R3c53a0681d-t3,GPT-4o AdaCoder,16.085,1.7838,tokens,t34437520a390
+R3e81f42b8a,Coordination,R3e81f42b8a-t5,MEP,18.97,4.0,usd,tfe88c50cbc0d
+R3e81f42b8a,Coordination,R3e81f42b8a-t5,MetaCrit (ours),23.74,5.0,usd,t51ebc5967062
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t3,BoN-10 LLM-as-a-Judge,-9.6,1.2538,tokens,t5c9c674779d6
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t3,BoN-10 Generated Tests (8 Tests),0.6,0.9903,tokens,t2645dee9a89b
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t3,BoN-10 S*,1.1,1.2332,tokens,t0ad02442bb60
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t3,BoN-10 CodeMonkey,1.9,1.1324,tokens,t9b370590e7b6
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t3,BoN-10 SplitTester (early stop=1),4.0,1.1396,tokens,t6ae3f4eb8f96
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t3,BoN-10 SplitTester (early stop=2),3.9,1.2485,tokens,tbc788ab866f9
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t3,BoN-10 SplitTester (early stop=3),4.4,1.3508,tokens,t95e16f1ac8e8
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t3,BoN-15 LLM-as-a-Judge,-8.5,1.7424,tokens,t13facd67272b
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t3,BoN-15 Generated Tests (8 Tests),3.3,1.3906,tokens,t6dfaead9dc1b
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t3,BoN-15 S*,3.0,1.7393,tokens,tc3ce11479826
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t3,BoN-15 CodeMonkey,5.5,1.5739,tokens,tc052678a3fd0
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t3,BoN-15 SplitTester (early stop=1),7.2,1.579,tokens,t1efbd3c0945c
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t3,BoN-15 SplitTester (early stop=2),7.7,1.7063,tokens,t3812761fe615
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t3,BoN-15 SplitTester (early stop=3),7.8,1.8626,tokens,t59fda0854b6b
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t3,BoN-20 LLM-as-a-Judge,-6.7,2.2732,tokens,td89e6feafd3e
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t3,BoN-20 Generated Tests (8 Tests),4.3,1.7849,tokens,t7fe662de5c20
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t3,BoN-20 S*,3.5,2.2045,tokens,te613e961d3a7
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t3,BoN-20 CodeMonkey,6.4,1.9687,tokens,tdea0cdcb0fd7
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t3,BoN-20 SplitTester (early stop=1),9.7,2.0038,tokens,tfd5aab833de1
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t3,BoN-20 SplitTester (early stop=2),9.7,2.1852,tokens,t85887915b1ec
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t3,BoN-20 SplitTester (early stop=3),10.1,2.3267,tokens,t8f2405602125
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t3,BoN-10 LLM-as-a-Judge,-16.3,1.2723,tokens,t5c9c674779d6
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t3,BoN-10 Generated Tests (8 Tests),0.6,0.9995,tokens,t2645dee9a89b
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t3,BoN-10 S*,0.4,1.1673,tokens,t0ad02442bb60
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t3,BoN-10 CodeMonkey,3.0,1.1866,tokens,t9b370590e7b6
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t3,BoN-10 SplitTester (early stop=1),4.1,1.1877,tokens,t6ae3f4eb8f96
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t3,BoN-10 SplitTester (early stop=2),4.3,1.3233,tokens,tbc788ab866f9
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t3,BoN-10 SplitTester (early stop=3),4.5,1.4488,tokens,t95e16f1ac8e8
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t3,BoN-15 LLM-as-a-Judge,-16.1,1.7409,tokens,t13facd67272b
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t3,BoN-15 Generated Tests (8 Tests),2.5,1.3784,tokens,t6dfaead9dc1b
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t3,BoN-15 S*,2.4,1.6043,tokens,tc3ce11479826
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t3,BoN-15 CodeMonkey,6.3,1.5997,tokens,tc052678a3fd0
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t3,BoN-15 SplitTester (early stop=1),7.2,1.5854,tokens,t1efbd3c0945c
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t3,BoN-15 SplitTester (early stop=2),8.1,1.7522,tokens,t3812761fe615
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t3,BoN-15 SplitTester (early stop=3),8.5,1.9097,tokens,t59fda0854b6b
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t3,BoN-20 LLM-as-a-Judge,-16.3,2.282,tokens,td89e6feafd3e
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t3,BoN-20 Generated Tests (8 Tests),5.5,1.7777,tokens,t7fe662de5c20
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t3,BoN-20 S*,5.4,2.0449,tokens,te613e961d3a7
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t3,BoN-20 CodeMonkey,8.8,2.0112,tokens,tdea0cdcb0fd7
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t3,BoN-20 SplitTester (early stop=1),9.9,2.0051,tokens,tfd5aab833de1
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t3,BoN-20 SplitTester (early stop=2),10.3,2.1892,tokens,t85887915b1ec
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t3,BoN-20 SplitTester (early stop=3),10.7,2.3371,tokens,t8f2405602125
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t4,BoN-10 LLM-as-a-Judge,-0.5,0.7886,tokens,t0f4179786268
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t4,BoN-10 Generated Tests (8 Tests),0.2,0.7878,tokens,t18036ba67740
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t4,BoN-10 S*,-0.4,0.9056,tokens,t3067da45f0c1
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t4,BoN-10 CodeMonkey,0.6,0.9064,tokens,ta51c3994a90d
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t4,BoN-10 SplitTester (early stop=1),1.3,0.9017,tokens,t5bb953863054
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t4,BoN-10 SplitTester (early stop=2),1.2,0.9875,tokens,td71db73e50de
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t4,BoN-10 SplitTester (early stop=3),1.5,1.1014,tokens,t10c330718626
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t4,BoN-15 LLM-as-a-Judge,-0.5,0.9134,tokens,t82908a3c7c2d
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t4,BoN-15 Generated Tests (8 Tests),0.9,0.9126,tokens,t8c9feb54578e
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t4,BoN-15 S*,0.0,1.0398,tokens,t64c513022fef
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t4,BoN-15 CodeMonkey,1.0,1.0335,tokens,t2e8b0de4c036
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t4,BoN-15 SplitTester (early stop=1),1.8,1.0289,tokens,tb8610d5033e1
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t4,BoN-15 SplitTester (early stop=2),1.9,1.1108,tokens,t665c0de0439a
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t4,BoN-15 SplitTester (early stop=3),2.0,1.259,tokens,t90f83d945228
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t4,BoN-20 LLM-as-a-Judge,-0.2,1.0335,tokens,t11080d28e764
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t4,BoN-20 Generated Tests (8 Tests),1.1,1.032,tokens,tdb644ab16954
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t4,BoN-20 S*,-0.5,1.1786,tokens,t27195a8a8b77
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t4,BoN-20 CodeMonkey,1.0,1.163,tokens,t4e80adb4ee8e
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t4,BoN-20 SplitTester (early stop=1),1.8,1.1443,tokens,t03aa7b5d257f
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t4,BoN-20 SplitTester (early stop=2),2.1,1.2988,tokens,tb314efa7a53f
+R3f6ff6bcf4,Verification & recovery,R3f6ff6bcf4-t4,BoN-20 SplitTester (early stop=3),2.3,1.3081,tokens,tb351fb1348ef
+R4087644092,Prompts & instructions,R4087644092-t4,CoT,-3.3,0.0925,tokens,tc831658d735f
+R4087644092,Coordination,R4087644092-t4,CoT SC × 5,-3.1,0.7593,tokens,t06d8bfcce7e6
+R4087644092,Coordination,R4087644092-t4,MultiPersona,-2.1,0.748,tokens,t508c6857f536
+R4087644092,Coordination,R4087644092-t4,AFlow (Single-agent execution),3.7,1.4201,tokens,t92dc688af255
+R4087644092,Coordination,R4087644092-t4,OneFlow (Single-agent execution),0.6,0.5595,tokens,t5b99c75c9793
+R413409992f,Coordination,R413409992f-t1,Codex (subagent),0.0,2.8635,usd,t14a5c2a03d51
+R413409992f,Whole harness,R413409992f-t1,AOrchestra,-1.67,1.3252,usd,t74b0c4e41ffb
+R413409992f,Coordination,R413409992f-t1,DELM (n = 2),13.33,1.515,usd,t9a9c2be235bc
+R413409992f,Coordination,R413409992f-t1,DELM (n = 4),10.0,2.6526,usd,t4e15e31d9b7f
+R413409992f,Coordination,R413409992f-t1,Claude Code (subagent),-1.67,1.5204,usd,t4aba00e8929f
+R413409992f,Whole harness,R413409992f-t1,AOrchestra,-5.0,1.1925,usd,t74b0c4e41ffb
+R413409992f,Coordination,R413409992f-t1,DELM (n = 2),11.66,0.8818,usd,t9a9c2be235bc
+R413409992f,Coordination,R413409992f-t1,DELM (n = 4),7.5,1.4761,usd,t4e15e31d9b7f
+R413409992f,Coordination,R413409992f-t2,Codex (subagent),1.67,2.6564,usd,t20122566d135
+R413409992f,Whole harness,R413409992f-t2,AOrchestra,-5.0,1.1426,usd,t7341568fccdf
+R413409992f,Coordination,R413409992f-t2,DELM (n = 2),10.0,1.7904,usd,tb0229e218c4d
+R413409992f,Coordination,R413409992f-t2,DELM (n = 4),1.67,3.284,usd,t3e94fb5f279a
+R413409992f,Coordination,R413409992f-t2,Claude Code (subagent),-21.67,1.6511,usd,tb8ba163740fd
+R413409992f,Whole harness,R413409992f-t2,AOrchestra,1.66,1.0083,usd,t7341568fccdf
+R413409992f,Coordination,R413409992f-t2,DELM (n = 2),16.66,1.0117,usd,tb0229e218c4d
+R413409992f,Coordination,R413409992f-t2,DELM (n = 4),19.16,2.0391,usd,t3e94fb5f279a
+R413409992f,Coordination,R413409992f-t3,DELM (n = 2),11.66,1.7368,usd,taf1d75634014
+R413409992f,Whole harness,R413409992f-t4,mini-SWE-agent,5.41,0.26,usd,t2be1427a7ff4
+R413409992f,Coordination,R413409992f-t4,DELM (n = 2),14.4,0.24,usd,tc80b512f27cb
+R413409992f,Coordination,R413409992f-t4,DELM (n = 4),16.76,0.47,usd,t6bad76ed33bc
+R413409992f,Whole harness,R413409992f-t6,DELM,-0.3,1.093,usd,tb4b6a599e4ef
+R413409992f,Coordination,R413409992f-t6,DELM+RLM,6.25,0.9302,usd,t1fe1a78bcc3d
+R44070a8077,Context & memory,R44070a8077-t1,C3: GPT-5 + User (Last 5 TC),8.0,0.3614,tokens,t00b52c8078f5
+R44070a8077,Context & memory,R44070a8077-t1,C4: GPT-5 + User (Last 5 + Sum.),20.6,0.3737,tokens,tb291ef2ebe9a
+R44070a8077,Context & memory,R44070a8077-t2,Travel C3: GPT-5 + User (Last 5 TC),10.6,0.3495,tokens,t111b9a008321
+R44070a8077,Context & memory,R44070a8077-t2,Travel C4: GPT-5 + User (Last 5 + Sum.),19.0,0.3838,tokens,t7883e35df895
+R44070a8077,Context & memory,R44070a8077-t2,Meals & Gifts C3: GPT-5 + User (Last 5 TC),13.4,0.2714,tokens,tf6352f6eece2
+R44070a8077,Context & memory,R44070a8077-t2,Meals & Gifts C4: GPT-5 + User (Last 5 + Sum.),20.1,0.281,tokens,tba9e83f7b66f
+R44070a8077,Context & memory,R44070a8077-t3,"N=3, W=0",-5.0,0.7939,tokens,t3f814e1728e4
+R44070a8077,Context & memory,R44070a8077-t3,"N=10, W=0",1.0,1.5319,tokens,t5e124cb8f84d
+R44070a8077,Context & memory,R44070a8077-t3,N=∞ (C2),-8.0,2.7667,tokens,t5fbd92ff4de5
+R44070a8077,Context & memory,R44070a8077-t3,"N=5, W=1",7.4,1.0088,tokens,tddc1cacca90a
+R44070a8077,Context & memory,R44070a8077-t3,"N=5, W=3",12.6,1.0338,tokens,ta329e05155d1
+R44070a8077,Context & memory,R44070a8077-t3,"N=5, W=5",13.0,1.0742,tokens,t4fbe706ff697
+R44070a8077,Context & memory,R44070a8077-t3,full-hist. summ. (W=-1),13.0,1.1489,tokens,t887fb86ec463
+R44070a8077,Context & memory,R44070a8077-t4,Pruning (Last 5 TC),4.0,0.6067,tokens,t59e57da83c16
+R44070a8077,Context & memory,R44070a8077-t4,Pruning + Summ.,6.5,0.6275,tokens,t1f332889cdb1
+R46918514c0,Whole harness,R46918514c0-t1,o4-mini On,24.0,0.875,usd,tbc1f1de9860b
+R46918514c0,Whole harness,R46918514c0-t1,GPT-5 On,6.0,0.3846,usd,tbc1f1de9860b
+R46918514c0,Whole harness,R46918514c0-t1,Sonnet 4 On,-6.0,0.2537,usd,tbc1f1de9860b
+R46918514c0,Whole harness,R46918514c0-t1,Sonnet 4.5 On,-14.0,0.2679,usd,tbc1f1de9860b
+R4747f8cac7,Context & memory,R4747f8cac7-t5,Workflow Memory,0.7,0.7717,tokens,t9937d90f53e3
+R4747f8cac7,Context & memory,R4747f8cac7-t5,Skill,5.5,0.945,tokens,ta7a83991b1e2
+R4942003613,Prompts & instructions,R4942003613-t2,ACE,-0.6,1.2909,tokens,t9a72719a3538
+R4942003613,Context & memory,R4942003613-t2,TF-GRPO,-1.0,1.1065,tokens,t310c87f14a03
+R4942003613,Whole harness,R4942003613-t2,AHE,0.4,0.8764,tokens,t2eb1a5ad39a2
+R4ceab9ac46,Verification & recovery,R4ceab9ac46-t3,wait 0 s,0.5,0.9655,time,t88c02d63fbd4
+R4ceab9ac46,Verification & recovery,R4ceab9ac46-t3,wait 60 s,6.0,1.1034,time,te7d2b89ef4e8
+R4ceab9ac46,Verification & recovery,R4ceab9ac46-t3,wait 120 s,60.0,1.3103,time,t915cf135cfe2
+R4ceab9ac46,Verification & recovery,R4ceab9ac46-t3,wait 300 s,46.5,2.1379,time,t24372cfcc951
+R4ceab9ac46,Verification & recovery,R4ceab9ac46-t3,wait 900 s,37.0,5.1071,time,t9febbc6b361e
+R4ceab9ac46,Verification & recovery,R4ceab9ac46-t3,wait 3600 s,50.0,17.8214,time,t43ad193d57d3
+R4ceab9ac46,Guardrails & permissions,R4ceab9ac46-t3,guard,-4.5,0.7586,time,t8afa5d8008bb
+R4ceab9ac46,Verification & recovery,R4ceab9ac46-t3,state oracle,15.0,0.6552,time,tae95f2b5eeb1
+R4ceab9ac46,Verification & recovery,R4ceab9ac46-t3,outcome oracle,63.0,0.7931,time,tb150c48a0e03
+R4e22b1dfc9,Context & memory,R4e22b1dfc9-t7,EvoSkill,-1.39,0.271,tokens,t9cf361acf02d
+R4e22b1dfc9,Context & memory,R4e22b1dfc9-t7,SkillX,2.17,0.5579,tokens,tdac6926ad4cd
+R4e22b1dfc9,Context & memory,R4e22b1dfc9-t7,SKILLER Step 1,4.72,0.1199,tokens,t10b58e51cc2e
+R4e22b1dfc9,Context & memory,R4e22b1dfc9-t7,SKILLER Step 2,6.5,0.137,tokens,tab19e40dc14f
+R4e22b1dfc9,Context & memory,R4e22b1dfc9-t7,SKILLER Step 3,4.56,0.1367,tokens,t9a8fd60728ed
+R4e22b1dfc9,Prompts & instructions,R4e22b1dfc9-t7,SKILLER Step 4,4.45,0.1516,tokens,t849a03114400
+R4e22b1dfc9,Context & memory,R4e22b1dfc9-t7,SKILLER Step 5,4.56,0.1332,tokens,t10ba6d8b61dd
+R4ef446bfd5,Tool interfaces,R4ef446bfd5-t4,RAG Chunked + Tools,28.0,6.797,time,t520d018442c3
+R4ef446bfd5,Tool interfaces,R4ef446bfd5-t4,RAG Chunked + Tools,20.0,6.3038,time,t520d018442c3
+R4ef446bfd5,Tool interfaces,R4ef446bfd5-t4,RAG Chunked + Tools,8.0,5.6131,time,t520d018442c3
+R4ef446bfd5,Tool interfaces,R4ef446bfd5-t4,RAG Chunked + Tools,0.0,8.4587,time,t520d018442c3
+R4ef446bfd5,Tool interfaces,R4ef446bfd5-t4,RAG Chunked + Tools,2.0,8.724,time,t520d018442c3
+R4ef446bfd5,Tool interfaces,R4ef446bfd5-t4,RAG Chunked + Tools,-2.0,4.6337,time,t520d018442c3
+R4ef446bfd5,Tool interfaces,R4ef446bfd5-t4,Full + Tools,20.0,5.883,time,t891a2820e1ea
+R4ef446bfd5,Tool interfaces,R4ef446bfd5-t4,Full + Tools,12.0,7.3197,time,t891a2820e1ea
+R4ef446bfd5,Tool interfaces,R4ef446bfd5-t4,Full + Tools,6.0,8.0416,time,t891a2820e1ea
+R4ef446bfd5,Tool interfaces,R4ef446bfd5-t4,Full + Tools,4.0,9.4346,time,t891a2820e1ea
+R4ef446bfd5,Tool interfaces,R4ef446bfd5-t4,Full + Tools,6.0,12.2001,time,t891a2820e1ea
+R4ef446bfd5,Tool interfaces,R4ef446bfd5-t4,Full + Tools,0.0,4.5676,time,t891a2820e1ea
+R546a78704b,Context & memory,R546a78704b-t4,"K=0, N=8",5.5,0.8576,calls,td622bf145886
+R546a78704b,Context & memory,R546a78704b-t4,"K=2, N=8",0.0,1.2485,calls,tdab8dee940d6
+R546a78704b,Context & memory,R546a78704b-t4,"K=3, N=8",-16.7,1.4364,calls,t99b32e39f0d1
+R546a78704b,Context & memory,R546a78704b-t4,"K=4, N=8",-11.1,1.3909,calls,t716ffd56c81d
+R546a78704b,Context & memory,R546a78704b-t4,"K=1, N=1",-5.6,2.1212,calls,t0c54e2135539
+R546a78704b,Context & memory,R546a78704b-t4,"K=1, N=2",-5.6,2.2,calls,t3103634f78b1
+R546a78704b,Context & memory,R546a78704b-t4,"K=1, N=4",-22.2,1.5364,calls,tce4a5a2a5375
+R546a78704b,Context & memory,R546a78704b-t4,"K=1, N=16",0.0,1.0909,calls,taf4a961ddfa0
+R57a5d699ba,Whole harness,R57a5d699ba-t1,OpenHands CodeAct / Llama-3.1-Instruct-70B,1.0,145.0,usd,tefad23cc0f82
+R57a5d699ba,Whole harness,R57a5d699ba-t1,OpenHands CodeAct / Llama-3.1-Instruct-405B,2.0,38.3,usd,tefad23cc0f82
+R57a5d699ba,Whole harness,R57a5d699ba-t1,OpenHands CodeAct / Mistral-Large-2 (2407),-3.9,57.0,usd,tefad23cc0f82
+R57a5d699ba,Whole harness,R57a5d699ba-t1,OpenHands CodeAct / GPT-4o (2024-05-13),7.8,73.0,usd,tefad23cc0f82
+R57a5d699ba,Whole harness,R57a5d699ba-t1,OpenHands CodeAct / Claude-3.5-Sonnet (2024-06-20),3.9,56.3529,usd,tefad23cc0f82
+R57a5d699ba,Verification & recovery,R57a5d699ba-t1,Self-Debug / Llama-3.1-Instruct-70B,7.8,7.0,usd,t80ed0133723b
+R57a5d699ba,Verification & recovery,R57a5d699ba-t1,Self-Debug / Llama-3.1-Instruct-405B,10.8,4.7,usd,t80ed0133723b
+R57a5d699ba,Verification & recovery,R57a5d699ba-t1,Self-Debug / Mistral-Large-2 (2407),9.8,3.7778,usd,t80ed0133723b
+R57a5d699ba,Verification & recovery,R57a5d699ba-t1,Self-Debug / GPT-4o (2024-05-13),10.8,4.2727,usd,t80ed0133723b
+R57a5d699ba,Verification & recovery,R57a5d699ba-t1,Self-Debug / Claude-3.5-Sonnet (2024-06-20),14.7,3.3529,usd,t80ed0133723b
+R57a5d699ba,Verification & recovery,R57a5d699ba-t1,Self-Debug / OpenAI o1-preview,7.9,2.8778,usd,t80ed0133723b
+R57a5d699ba,Whole harness,R57a5d699ba-t2,OpenHands CodeAct / Llama-3.1-Instruct-70B,-0.3,234.0,usd,t2645f26fe0c2
+R57a5d699ba,Whole harness,R57a5d699ba-t2,OpenHands CodeAct / Llama-3.1-Instruct-405B,-1.0,52.3636,usd,t2645f26fe0c2
+R57a5d699ba,Whole harness,R57a5d699ba-t2,OpenHands CodeAct / Mistral-Large-2 (2407),-2.6,73.5,usd,t2645f26fe0c2
+R57a5d699ba,Whole harness,R57a5d699ba-t2,OpenHands CodeAct / GPT-4o,5.6,99.3636,usd,t2645f26fe0c2
+R57a5d699ba,Whole harness,R57a5d699ba-t2,OpenHands CodeAct / Claude-3.5-Sonnet,2.3,66.0,usd,t2645f26fe0c2
+R57a5d699ba,Verification & recovery,R57a5d699ba-t2,Self-Debug / Llama-3.1-Instruct-70B,3.6,9.0,usd,t1279847ec2b6
+R57a5d699ba,Verification & recovery,R57a5d699ba-t2,Self-Debug / Llama-3.1-Instruct-405B,5.2,4.9091,usd,t1279847ec2b6
+R57a5d699ba,Verification & recovery,R57a5d699ba-t2,Self-Debug / Mistral-Large-2 (2407),5.9,4.3,usd,t1279847ec2b6
+R57a5d699ba,Verification & recovery,R57a5d699ba-t2,Self-Debug / GPT-4o,7.2,5.1818,usd,t1279847ec2b6
+R57a5d699ba,Verification & recovery,R57a5d699ba-t2,Self-Debug / Claude-3.5-Sonnet,11.1,3.8824,usd,t1279847ec2b6
+R57a5d699ba,Verification & recovery,R57a5d699ba-t2,Self-Debug / OpenAI o1-preview,3.2,2.9578,usd,t1279847ec2b6
+R57a5d699ba,Whole harness,R57a5d699ba-t3,OpenHands CodeAct / Llama-3.1-Instruct-70B,-1.0,296.0,usd,t1100d430beee
+R57a5d699ba,Whole harness,R57a5d699ba-t3,OpenHands CodeAct / Llama-3.1-Instruct-405B,1.4,59.3636,usd,t1100d430beee
+R57a5d699ba,Whole harness,R57a5d699ba-t3,OpenHands CodeAct / Mistral-Large-2 (2407),-2.2,75.7,usd,t1100d430beee
+R57a5d699ba,Whole harness,R57a5d699ba-t3,OpenHands CodeAct / GPT-4o,8.5,116.8333,usd,t1100d430beee
+R57a5d699ba,Whole harness,R57a5d699ba-t3,OpenHands CodeAct / Claude-3.5-Sonnet,-1.0,64.4118,usd,t1100d430beee
+R57a5d699ba,Verification & recovery,R57a5d699ba-t3,Self-Debug / Llama-3.1-Instruct-70B,7.2,11.0,usd,te920be15431b
+R57a5d699ba,Verification & recovery,R57a5d699ba-t3,Self-Debug / Llama-3.1-Instruct-405B,5.3,6.5455,usd,te920be15431b
+R57a5d699ba,Verification & recovery,R57a5d699ba-t3,Self-Debug / Mistral-Large-2 (2407),6.9,5.1,usd,te920be15431b
+R57a5d699ba,Verification & recovery,R57a5d699ba-t3,Self-Debug / GPT-4o,6.8,5.25,usd,te920be15431b
+R57a5d699ba,Verification & recovery,R57a5d699ba-t3,Self-Debug / Claude-3.5-Sonnet,11.1,4.2353,usd,te920be15431b
+R57a5d699ba,Verification & recovery,R57a5d699ba-t3,Self-Debug / OpenAI o1-preview,9.5,3.4534,usd,te920be15431b
+R5a925e8f3f,Context & memory,R5a925e8f3f-t1,Qwen3-480B Ablation A (Brain+CM),5.75,216.0,usd,t54ca9f8a20af
+R5a925e8f3f,Verification & recovery,R5a925e8f3f-t1,Qwen3-480B Ablation B (Brain+Critic),0.65,3.5,usd,te2cbf4fdd292
+R5a925e8f3f,Context & memory,R5a925e8f3f-t1,Sonnet 4.5 Ablation A (Brain+CM),5.25,8.1754,usd,t8b00666c155d
+R5a925e8f3f,Verification & recovery,R5a925e8f3f-t1,Sonnet 4.5 Ablation B (Brain+Critic),1.8,1.193,usd,tff5fac54a73f
+R5a925e8f3f,Context & memory,R5a925e8f3f-t1,"Opus 4.5 Ablation A (Haiku CM, W=25)",-2.0,4.5353,usd,t6534301b287c
+R5a925e8f3f,Verification & recovery,R5a925e8f3f-t1,"Opus 4.5 Ablation B (Brain+Critic, Haiku CM row)",-4.15,1.2412,usd,td2b0f05a2c35
+R5a925e8f3f,Context & memory,R5a925e8f3f-t1,"Opus 4.5 Ablation A (Opus CM, W=25)",0.1,3.0588,usd,t80be7f9201c2
+R5a925e8f3f,Verification & recovery,R5a925e8f3f-t1,"Opus 4.5 Ablation B (Brain+Critic, Opus CM row)",-4.15,2.0588,usd,t27c2a06828eb
+R5a925e8f3f,Context & memory,R5a925e8f3f-t1,"Opus 4.5 Ablation A (Haiku CM, W=50)",-0.4,5.2,usd,t7bf359243830
+R5a925e8f3f,Context & memory,R5a925e8f3f-t1,"Opus 4.5 Ablation A (Opus CM, W=50)",0.8,2.4353,usd,tde393f7128a4
+R5a925e8f3f,Verification & recovery,R5a925e8f3f-t2,Qwen3-480B Ablation B (Brain+Critic),5.05,6.0938,usd,tb62055d9bbdf
+R5a925e8f3f,Context & memory,R5a925e8f3f-t2,Sonnet 4.5 Ablation A (Brain+CM),2.85,1.3859,usd,tcd2f70e2e107
+R5a925e8f3f,Verification & recovery,R5a925e8f3f-t2,Sonnet 4.5 Ablation B (Brain+Critic),2.0,1.2901,usd,ta9c0a712229d
+R5a925e8f3f,Context & memory,R5a925e8f3f-t2,"Opus 4.5 Ablation A (Haiku CM, W=25)",-0.8,1.0482,usd,t486482ead0fe
+R5a925e8f3f,Verification & recovery,R5a925e8f3f-t2,Opus 4.5 Ablation B (Brain+Critic),0.45,1.165,usd,t8f29653df4a8
+R5a925e8f3f,Context & memory,R5a925e8f3f-t2,"Opus 4.5 Ablation A (Opus CM, W=25)",-0.25,0.9315,usd,t3c17b0e7c41d
+R5a925e8f3f,Context & memory,R5a925e8f3f-t2,"Opus 4.5 Ablation A (Haiku CM, W=50)",-0.65,1.1802,usd,t1989761204ab
+R5a925e8f3f,Context & memory,R5a925e8f3f-t2,"Opus 4.5 Ablation A (Opus CM, W=50)",0.65,0.9721,usd,t52dceada7d2c
+R5b9964ec4c,Context & memory,R5b9964ec4c-t3,WM only,23.9,0.8793,tokens,td4ac4afd89c0
+R5b9964ec4c,Prompts & instructions,R5b9964ec4c-t3,Model-controlled,7.5,1.2672,tokens,t065c9bbd56c6
+R5b9964ec4c,Context & memory,R5b9964ec4c-t3,Recuris,25.5,0.8707,tokens,t85abbcde3f67
+R5b9964ec4c,Context & memory,R5b9964ec4c-t8,Working memory only,23.91,1.0916,tokens,t0b9ee467c89e
+R5b9964ec4c,Context & memory,R5b9964ec4c-t8,Model-controlled invocation,7.46,1.6026,tokens,t7ea387914db9
+R5b9964ec4c,Context & memory,R5b9964ec4c-t8,Recuris,25.44,1.0908,tokens,t7799ff149b6b
+R6600adf295,Context & memory,R6600adf295-t2,CliffCompaction,5.72,1.1429,usd,t4755d3914fa6
+R6600adf295,Context & memory,R6600adf295-t6,"CliffCompaction (128K) Kimi K2.7, 200 steps",8.0,1.0,steps,t174373701c37
+R6600adf295,Context & memory,R6600adf295-t6,CliffCompaction (200K) Kimi K2.6,0.0,1.0,steps,t0ab5e5ed5062
+R6600adf295,Context & memory,R6600adf295-t6,"CliffCompaction (128K) Kimi K2.6, 200 steps",0.0,1.0,steps,t174373701c37
+R6600adf295,Context & memory,R6600adf295-t7,Sliding window,2.565,1.4444,usd,t652d3518ea11
+R6600adf295,Context & memory,R6600adf295-t7,+ Microcompaction,1.595,1.1111,usd,tb465ee6c1c6a
+R6600adf295,Context & memory,R6600adf295-t7,CliffCompaction,1.695,1.0556,usd,t52078b8b025a
+R69a0edf18e,Tool interfaces,R69a0edf18e-t1,SC-ON,24.35,0.8099,usd,t6e08c262173f
+R69a0edf18e,Whole harness,R69a0edf18e-t1,OpenCode,17.2,1.0282,usd,t32ead5f02f93
+R73b5366609,Context & memory,R73b5366609-t1,Frozen verified experience,0.0,0.8922,tokens,tc03135169733
+R73b5366609,Context & memory,R73b5366609-t1,Irrelevant-memory control,-3.4,0.9042,tokens,t0a27935f0877
+R73b5366609,Context & memory,R73b5366609-t1,Frozen verified experience,2.4,0.7878,tokens,tc03135169733
+R73b5366609,Context & memory,R73b5366609-t1,Irrelevant-memory control,-0.7,0.8694,tokens,t0a27935f0877
+R73b5366609,Context & memory,R73b5366609-t1,Frozen verified experience,3.6,0.8374,tokens,tc03135169733
+R73b5366609,Context & memory,R73b5366609-t1,Frozen verified experience,4.5,1.0064,tokens,tc03135169733
+R73b5366609,Context & memory,R73b5366609-t1,Irrelevant-memory control,-0.7,1.0385,tokens,t0a27935f0877
+R73b5366609,Context & memory,R73b5366609-t1,Frozen verified experience,1.1,0.9926,tokens,tc03135169733
+R73b5366609,Context & memory,R73b5366609-t2,Mem0,-4.3,1.0479,tokens,t5ed4af14499d
+R73b5366609,Context & memory,R73b5366609-t2,SimpleMem,-0.2,0.9222,tokens,t2b8ac55f5e1d
+R73b5366609,Context & memory,R73b5366609-t2,MemoryOS,-2.5,1.018,tokens,t8159da9e2b15
+R73b5366609,Context & memory,R73b5366609-t2,A-MEM,-4.0,1.024,tokens,t0aeb9d08c3a4
+R73b5366609,Context & memory,R73b5366609-t2,Mem0,-5.5,0.8857,tokens,t5ed4af14499d
+R73b5366609,Context & memory,R73b5366609-t2,SimpleMem,-1.8,0.8245,tokens,t2b8ac55f5e1d
+R73b5366609,Context & memory,R73b5366609-t2,MemoryOS,2.0,0.8,tokens,t8159da9e2b15
+R73b5366609,Context & memory,R73b5366609-t2,A-MEM,-2.5,0.8204,tokens,t0aeb9d08c3a4
+R73b5366609,Context & memory,R73b5366609-t2,Mem0,-1.8,1.0321,tokens,t5ed4af14499d
+R73b5366609,Context & memory,R73b5366609-t2,SimpleMem,-0.2,1.0385,tokens,t2b8ac55f5e1d
+R73b5366609,Context & memory,R73b5366609-t2,MemoryOS,-3.8,1.0256,tokens,t8159da9e2b15
+R73b5366609,Context & memory,R73b5366609-t2,A-MEM,-4.0,1.0641,tokens,t0aeb9d08c3a4
+R73b5366609,Context & memory,R73b5366609-t3,Frozen verified exp.,35.4,0.9018,steps,tafe3fbadd1f5
+R789cfa8f64,Tool interfaces,R789cfa8f64-t4,V1 (+A5 arith.),15.7,0.4815,time,tde6a94a3ac7b
+R789cfa8f64,Tool interfaces,R789cfa8f64-t4,V2 (+A4 algebra),29.7,0.3017,time,t7c7b661f2f20
+R789cfa8f64,Verification & recovery,R789cfa8f64-t4,V3.1 (+A3 repair),33.4,0.1641,time,t5589f896f797
+R789cfa8f64,Tool interfaces,R789cfa8f64-t4,V5 (30 tokens),42.4,0.0007,time,tc88ed5415a4d
+R789cfa8f64,Planning & execution,R789cfa8f64-t4,V5 (512 tokens),61.7,0.0007,time,tbf9b5c09437a
+R789cfa8f64,Planning & execution,R789cfa8f64-t5,"Phi-4-mini, 300 tok, CoT",73.3,4.9462,time,ta67eb889ed10
+R789cfa8f64,Planning & execution,R789cfa8f64-t5,"Phi-4-mini, 512 tok, CoT",77.3,5.2,time,t6224801387e0
+R789cfa8f64,Planning & execution,R789cfa8f64-t5,"Qwen-1.5B, 300 tok, CoT",45.3,3.85,time,t3a150fe893b9
+R789cfa8f64,Planning & execution,R789cfa8f64-t5,"Qwen-1.5B, 512 tok, CoT",77.3,4.9308,time,td88a68af9006
+R82444229a9,Whole harness,R82444229a9-t2,OpenClaw + GLM-5.2,-0.7,2.1319,time,t4a8039cd3496
+R82444229a9,Whole harness,R82444229a9-t3,OpenClaw (GLM-5.2 / GLM-4.6V),-4.7,1.1455,time,t507f442e8574
+R893fd61a88,Context & memory,R893fd61a88-t8,Hybrid with selector cache,-0.35,0.3803,calls,t6fdf2981c5dc
+R9274f387e1,Context & memory,R9274f387e1-t3,w/o strategy memory,-6.2,0.6333,tokens,t4b81d5d3f40b
+R9274f387e1,Context & memory,R9274f387e1-t3,w/o trajectory memory,-30.7,0.65,tokens,t1d1ee0724f71
+R9274f387e1,Context & memory,R9274f387e1-t3,w/o both (no memory),-20.3,0.35,tokens,td77f89e53374
+R9274f387e1,Context & memory,R9274f387e1-t4,ReasoningBank,4.1,1.0456,time,t97fefbf865c6
+R9274f387e1,Context & memory,R9274f387e1-t4,Synapse,6.9,1.4982,time,t8fecd11a0f50
+R9274f387e1,Context & memory,R9274f387e1-t4,ADAMEM,8.8,1.2912,time,t1cb944ede98e
+R9274f387e1,Context & memory,R9274f387e1-t5,ReasoningBank,4.1,1.0519,tokens,t46942e32f7df
+R9274f387e1,Context & memory,R9274f387e1-t5,Synapse,6.9,1.5195,tokens,t53f78fe9b00a
+R9274f387e1,Context & memory,R9274f387e1-t5,ADAMEM-LOW,8.8,1.1688,tokens,t26e5ee956b75
+R9274f387e1,Context & memory,R9274f387e1-t5,ADAMEM-HIGH,9.3,1.9481,tokens,ta2cb8e5eb86a
+R9274f387e1,Context & memory,R9274f387e1-t5,ADAMEM-MFT,20.3,2.1429,tokens,t50f799214f15
+R9545ba60ed,Coordination,R9545ba60ed-t4,Single agent (Matched),-0.26,1.0,time,tc9206c788cfd
+R9545ba60ed,Whole harness,R9545ba60ed-t4,CodeTeam (Full),2.19,1.0067,time,tb727a185798c
+R9b58ecbdf0,Whole harness,R9b58ecbdf0-t4,DyLAN,-13.2,0.9342,tokens,t7d2fba1416d7
+R9b58ecbdf0,Whole harness,R9b58ecbdf0-t4,ADAS,-5.6,13.516,tokens,t62eb9da9000c
+R9b58ecbdf0,Whole harness,R9b58ecbdf0-t4,AgentNet,-14.3,0.1268,tokens,t480a4877b275
+R9b58ecbdf0,Coordination,R9b58ecbdf0-t4,SELFORG,-3.2,0.1365,tokens,t569f40d5be3c
+R9b58ecbdf0,Whole harness,R9b58ecbdf0-t4,MaAS,-2.4,0.0357,tokens,td594905e333d
+R9b58ecbdf0,Whole harness,R9b58ecbdf0-t4,FlowMAS (Ours),4.5,0.0614,tokens,tebbf9a7dc25b
+R9b58ecbdf0,Whole harness,R9b58ecbdf0-t8,"10 operators, MaAS",-2.4,0.0357,tokens,t9967c7c0ba05
+R9b58ecbdf0,Whole harness,R9b58ecbdf0-t8,"10 operators, FlowMAS",4.5,0.0614,tokens,tf45886f741dd
+R9b58ecbdf0,Whole harness,R9b58ecbdf0-t8,"15 operators, MaAS",-3.3,0.0788,tokens,t94891ecde149
+R9b58ecbdf0,Whole harness,R9b58ecbdf0-t8,"15 operators, FlowMAS",3.6,0.0683,tokens,t99c1fb3b29b9
+R9b58ecbdf0,Whole harness,R9b58ecbdf0-t8,"20 operators, MaAS",-5.6,0.1004,tokens,t9d200dd3c6c6
+R9b58ecbdf0,Whole harness,R9b58ecbdf0-t8,"20 operators, FlowMAS",0.5,0.1043,tokens,t308725414719
+R9b58ecbdf0,Whole harness,R9b58ecbdf0-t10,ADAS,-5.6,2.0619,time,t336d03cce381
+R9b58ecbdf0,Whole harness,R9b58ecbdf0-t10,MaAS,-2.4,0.3196,time,t1cc086d32b3d
+R9b58ecbdf0,Whole harness,R9b58ecbdf0-t10,FlowMAS,4.5,0.4021,time,t7d980709ef70
+R9c9a3225e6,Prompts & instructions,R9c9a3225e6-t3,Claude-Sonnet-4.6 w/o hints,2.0,0.9498,usd,te87cbba99889
+R9c9a3225e6,Prompts & instructions,R9c9a3225e6-t3,Claude-Sonnet-4.6 w/o desc+hints,-5.0,0.9725,usd,tcaa41a10570b
+R9c9a3225e6,Prompts & instructions,R9c9a3225e6-t3,GPT-5.5 w/o hints,1.0,0.9979,usd,te87cbba99889
+R9c9a3225e6,Prompts & instructions,R9c9a3225e6-t3,GPT-5.5 w/o desc+hints,-2.0,0.936,usd,tcaa41a10570b
+R9c9a3225e6,Prompts & instructions,R9c9a3225e6-t3,Gemini-3.1-Pro w/o hints,-4.0,0.9514,usd,te87cbba99889
+R9c9a3225e6,Prompts & instructions,R9c9a3225e6-t3,Gemini-3.1-Pro w/o desc+hints,-5.0,1.016,usd,tcaa41a10570b
+R9d40d4918e,Whole harness,R9d40d4918e-t1,Naive 7%,-3.1,0.0615,calls,t430f5e5ea648
+R9d40d4918e,Whole harness,R9d40d4918e-t1,Random-Resample 20%,-0.6,0.2,calls,t43b0ef16149b
+R9d40d4918e,Whole harness,R9d40d4918e-t1,Task-CoEvolve (ours) 20%,1.35,0.2,calls,tfd15efac15c9
+R9eb67c90f6,Prompts & instructions,R9eb67c90f6-t1,Shell-only w/o Demonstration,4.66,6.0769,usd,tb8810666c2c1
+R9eb67c90f6,Whole harness,R9eb67c90f6-t1,SWE-agent w/ GPT-4 Turbo,13.245,12.2308,usd,t4ff034b48849
+R9eb67c90f6,Whole harness,R9eb67c90f6-t1,SWE-agent w/ Claude 3 Opus,7.67,10.36,usd,tb626ae41722d
+R9f43d12aaf,Context & memory,R9f43d12aaf-t1,Qwen3-0.6B RAG,9.7,0.8421,time,t73dc32f9fec3
+R9f43d12aaf,Context & memory,R9f43d12aaf-t1,Qwen3-0.6B Memobase,2.8,0.4316,time,tadb3bb26cfed
+R9f43d12aaf,Context & memory,R9f43d12aaf-t1,Qwen3-0.6B MemSearch,13.6,1.0895,time,t0f528136edd6
+R9f43d12aaf,Context & memory,R9f43d12aaf-t1,Qwen3-0.6B Oracle,21.3,0.2579,time,t5a066f58d888
+R9f43d12aaf,Context & memory,R9f43d12aaf-t1,Llama-3.2-3B RAG,12.2,0.5402,time,t73dc32f9fec3
+R9f43d12aaf,Context & memory,R9f43d12aaf-t1,Llama-3.2-3B Memobase,-3.9,0.4239,time,tadb3bb26cfed
+R9f43d12aaf,Context & memory,R9f43d12aaf-t1,Llama-3.2-3B MemSearch,16.2,0.9299,time,t0f528136edd6
+R9f43d12aaf,Context & memory,R9f43d12aaf-t1,Llama-3.2-3B Oracle,31.2,0.2957,time,t5a066f58d888
+R9f43d12aaf,Context & memory,R9f43d12aaf-t1,Qwen3-8B RAG,19.5,0.5072,time,t73dc32f9fec3
+R9f43d12aaf,Context & memory,R9f43d12aaf-t1,Qwen3-8B Memobase,3.0,0.4234,time,tadb3bb26cfed
+R9f43d12aaf,Context & memory,R9f43d12aaf-t1,Qwen3-8B MemSearch,24.2,0.8854,time,t0f528136edd6
+R9f43d12aaf,Context & memory,R9f43d12aaf-t1,Qwen3-8B Oracle,41.7,0.3044,time,t5a066f58d888
+R9f43d12aaf,Context & memory,R9f43d12aaf-t1,Qwen3-32B RAG,22.6,0.4284,time,t9ae6f61a2417
+R9f43d12aaf,Context & memory,R9f43d12aaf-t1,Qwen3-32B Memobase,-1.5,0.3776,time,t1ddc6ebc858b
+R9f43d12aaf,Context & memory,R9f43d12aaf-t1,Qwen3-32B MemSearch,25.5,0.8445,time,t4f10b5fd6a23
+Ra43d4f3b20,Planning & execution,Ra43d4f3b20-t1,Qwen 3.5 0.8B Deterministic +Loc.,11.0,1.6667,tokens,t9038923fbc45
+Ra43d4f3b20,Verification & recovery,Ra43d4f3b20-t1,Qwen 3.5 0.8B Deterministic +Loc. +Exec.,15.0,1.5238,tokens,te2f2732e77c8
+Ra43d4f3b20,Planning & execution,Ra43d4f3b20-t1,Qwen 3.5 2B Deterministic +Loc.,14.1,0.0725,tokens,t9038923fbc45
+Ra43d4f3b20,Verification & recovery,Ra43d4f3b20-t1,Qwen 3.5 2B Deterministic +Loc. +Exec.,4.8,0.1231,tokens,te2f2732e77c8
+Ra43d4f3b20,Planning & execution,Ra43d4f3b20-t1,Qwen 3.5 4B Deterministic +Loc.,-7.2,0.0478,tokens,t9038923fbc45
+Ra43d4f3b20,Verification & recovery,Ra43d4f3b20-t1,Qwen 3.5 4B Deterministic +Loc. +Exec.,-0.6,0.0916,tokens,te2f2732e77c8
+Ra43d4f3b20,Planning & execution,Ra43d4f3b20-t1,Qwen 3.5 9B Deterministic +Loc.,-13.3,0.0458,tokens,t9038923fbc45
+Ra43d4f3b20,Verification & recovery,Ra43d4f3b20-t1,Qwen 3.5 9B Deterministic +Loc. +Exec.,-4.3,0.0871,tokens,te2f2732e77c8
+Ra43d4f3b20,Planning & execution,Ra43d4f3b20-t1,Qwen 3.5 27B Deterministic +Loc.,-8.0,0.046,tokens,t9038923fbc45
+Ra43d4f3b20,Verification & recovery,Ra43d4f3b20-t1,Qwen 3.5 27B Deterministic +Loc. +Exec.,-6.3,0.0951,tokens,te2f2732e77c8
+Ra43d4f3b20,Planning & execution,Ra43d4f3b20-t1,Gemma 4 E2B Deterministic +Loc.,31.1,0.2072,tokens,t9038923fbc45
+Ra43d4f3b20,Verification & recovery,Ra43d4f3b20-t1,Gemma 4 E2B Deterministic +Loc. +Exec.,35.7,0.3874,tokens,te2f2732e77c8
+Ra43d4f3b20,Planning & execution,Ra43d4f3b20-t1,Gemma 4 E4B Deterministic +Loc.,35.3,0.2955,tokens,t9038923fbc45
+Ra43d4f3b20,Verification & recovery,Ra43d4f3b20-t1,Gemma 4 E4B Deterministic +Loc. +Exec.,40.3,0.9318,tokens,te2f2732e77c8
+Ra43d4f3b20,Planning & execution,Ra43d4f3b20-t1,Gemma 4 31B Deterministic +Loc.,-1.5,0.0947,tokens,t9038923fbc45
+Ra43d4f3b20,Verification & recovery,Ra43d4f3b20-t1,Gemma 4 31B Deterministic +Loc. +Exec.,-3.9,0.2012,tokens,te2f2732e77c8
+Ra43d4f3b20,Planning & execution,Ra43d4f3b20-t2,Qwen 3.5 0.8B Det. self-provided +Loc.,2.4,2.25,tokens,t4a396d7d20ab
+Ra43d4f3b20,Verification & recovery,Ra43d4f3b20-t2,Qwen 3.5 0.8B Det. self-provided +Loc. +Exec.,3.0,1.5577,tokens,t440aebf5f501
+Ra43d4f3b20,Coordination,Ra43d4f3b20-t2,"Qwen 3.5 0.8B Det. delegated +Loc. (Loc 9B, Exec 27B)",10.4,2.5577,tokens,t9cb0e538682c
+Ra43d4f3b20,Coordination,Ra43d4f3b20-t2,"Qwen 3.5 0.8B Det. delegated +Loc. +Exec. (Loc 9B, Exec 27B)",14.1,2.5192,tokens,t5f86324df6d2
+Ra43d4f3b20,Planning & execution,Ra43d4f3b20-t2,Qwen 3.5 2B Det. self-provided +Loc.,-2.6,0.094,tokens,t4a396d7d20ab
+Ra43d4f3b20,Verification & recovery,Ra43d4f3b20-t2,Qwen 3.5 2B Det. self-provided +Loc. +Exec.,-7.2,0.128,tokens,t440aebf5f501
+Ra43d4f3b20,Coordination,Ra43d4f3b20-t2,"Qwen 3.5 2B Det. delegated +Loc. (Loc 9B, Exec 27B)",12.4,0.1151,tokens,t9cb0e538682c
+Ra43d4f3b20,Coordination,Ra43d4f3b20-t2,"Qwen 3.5 2B Det. delegated +Loc. +Exec. (Loc 9B, Exec 27B)",6.9,0.1864,tokens,t5f86324df6d2
+Ra43d4f3b20,Planning & execution,Ra43d4f3b20-t2,Qwen 3.5 4B Det. self-provided +Loc.,-12.7,0.0717,tokens,t4a396d7d20ab
+Ra43d4f3b20,Verification & recovery,Ra43d4f3b20-t2,Qwen 3.5 4B Det. self-provided +Loc. +Exec.,-15.1,0.124,tokens,t440aebf5f501
+Ra43d4f3b20,Coordination,Ra43d4f3b20-t2,"Qwen 3.5 4B Det. delegated +Loc. (Loc 9B, Exec 27B)",-8.9,0.1008,tokens,t9cb0e538682c
+Ra43d4f3b20,Coordination,Ra43d4f3b20-t2,"Qwen 3.5 4B Det. delegated +Loc. +Exec. (Loc 9B, Exec 27B)",-5.5,0.1686,tokens,t5f86324df6d2
+Ra43d4f3b20,Planning & execution,Ra43d4f3b20-t2,Qwen 3.5 9B Det. self-provided +Loc.,-12.0,0.1006,tokens,t4a396d7d20ab
+Ra43d4f3b20,Verification & recovery,Ra43d4f3b20-t2,Qwen 3.5 9B Det. self-provided +Loc. +Exec.,-8.3,0.1569,tokens,t440aebf5f501
+Ra43d4f3b20,Coordination,Ra43d4f3b20-t2,"Qwen 3.5 9B Det. delegated +Loc. (Loc 27B, Exec 27B)",-10.7,0.1046,tokens,ta360a76be9c0
+Ra43d4f3b20,Coordination,Ra43d4f3b20-t2,"Qwen 3.5 9B Det. delegated +Loc. +Exec. (Loc 27B, Exec 27B)",-3.7,0.161,tokens,t68639d88efa1
+Ra43d4f3b20,Planning & execution,Ra43d4f3b20-t2,Qwen 3.5 27B Det. self-provided +Loc.,-10.4,0.1213,tokens,t4a396d7d20ab
+Ra43d4f3b20,Verification & recovery,Ra43d4f3b20-t2,Qwen 3.5 27B Det. self-provided +Loc. +Exec.,-8.5,0.2075,tokens,t440aebf5f501
+Ra43d4f3b20,Coordination,Ra43d4f3b20-t2,"Qwen 3.5 27B Det. delegated +Loc. (Loc 27B, Exec 27B)",-10.4,0.1213,tokens,t508ac3b5e313
+Ra43d4f3b20,Coordination,Ra43d4f3b20-t2,"Qwen 3.5 27B Det. delegated +Loc. +Exec. (Loc 27B, Exec 27B)",-8.5,0.2075,tokens,tbf200f717c1b
+Ra43d4f3b20,Planning & execution,Ra43d4f3b20-t2,Gemma 4 E2B Det. self-provided +Loc.,24.4,0.302,tokens,t4a396d7d20ab
+Ra43d4f3b20,Verification & recovery,Ra43d4f3b20-t2,Gemma 4 E2B Det. self-provided +Loc. +Exec.,22.4,0.4161,tokens,t440aebf5f501
+Ra43d4f3b20,Coordination,Ra43d4f3b20-t2,"Gemma 4 E2B Det. delegated +Loc. (Loc 9B, Exec 27B)",31.1,0.3423,tokens,t9cb0e538682c
+Ra43d4f3b20,Coordination,Ra43d4f3b20-t2,"Gemma 4 E2B Det. delegated +Loc. +Exec. (Loc 9B, Exec 27B)",34.8,0.5705,tokens,t5f86324df6d2
+Ra43d4f3b20,Planning & execution,Ra43d4f3b20-t2,Gemma 4 E4B Det. self-provided +Loc.,30.0,0.3924,tokens,t4a396d7d20ab
+Ra43d4f3b20,Verification & recovery,Ra43d4f3b20-t2,Gemma 4 E4B Det. self-provided +Loc. +Exec.,31.1,0.8101,tokens,t440aebf5f501
+Ra43d4f3b20,Coordination,Ra43d4f3b20-t2,"Gemma 4 E4B Det. delegated +Loc. (Loc 9B, Exec 27B)",34.1,0.5316,tokens,t9cb0e538682c
+Ra43d4f3b20,Coordination,Ra43d4f3b20-t2,"Gemma 4 E4B Det. delegated +Loc. +Exec. (Loc 9B, Exec 27B)",39.1,0.9873,tokens,t5f86324df6d2
+Ra43d4f3b20,Planning & execution,Ra43d4f3b20-t2,Gemma 4 31B Det. self-provided +Loc.,-5.7,0.123,tokens,t4a396d7d20ab
+Ra43d4f3b20,Verification & recovery,Ra43d4f3b20-t2,Gemma 4 31B Det. self-provided +Loc. +Exec.,-7.7,0.2541,tokens,t440aebf5f501
+Ra43d4f3b20,Coordination,Ra43d4f3b20-t2,"Gemma 4 31B Det. delegated +Loc. (Loc 27B, Exec 27B)",-1.8,0.1885,tokens,ta360a76be9c0
+Ra43d4f3b20,Coordination,Ra43d4f3b20-t2,"Gemma 4 31B Det. delegated +Loc. +Exec. (Loc 27B, Exec 27B)",-3.5,0.3074,tokens,t68639d88efa1
+Raa26356b27,Whole harness,Raa26356b27-t1,AgentS3 Claude Opus 4.6,27.7,1.3265,usd,t63f2f4c4bda2
+Raa26356b27,Whole harness,Raa26356b27-t1,AgentS3 GPT-5.4,0.0,1.8333,usd,t63f2f4c4bda2
+Raa26356b27,Whole harness,Raa26356b27-t1,AgentS3 Gemini 3.1 Pro,20.1,0.7347,usd,t63f2f4c4bda2
+Raa26356b27,Whole harness,Raa26356b27-t1,AgentS3 Qwen3VL-235B-A22B,25.1,1.75,usd,t63f2f4c4bda2
+Raa26356b27,Whole harness,Raa26356b27-t1,AgentS3 Qwen3VL-32B,16.1,1.25,usd,t63f2f4c4bda2
+Raa26356b27,Whole harness,Raa26356b27-t1,AgentS3 Qwen3VL-8B,14.1,0.5,usd,t63f2f4c4bda2
+Raa26356b27,Whole harness,Raa26356b27-t1,AgentS3 InternVL3.5-14B,7.1,4.3277,tokens,t63f2f4c4bda2
+Raa26356b27,Whole harness,Raa26356b27-t1,AgentS3 InternVL3.5-8B,4.9,9.3478,tokens,t63f2f4c4bda2
+Raa26356b27,Whole harness,Raa26356b27-t1,OpenClaw Claude Opus 4.6,34.5,1.3776,usd,td3adb665c3fb
+Raa26356b27,Whole harness,Raa26356b27-t1,OpenClaw GPT-5.4,2.3,1.1111,usd,td3adb665c3fb
+Raa26356b27,Whole harness,Raa26356b27-t1,OpenClaw Gemini 3.1 Pro,29.1,0.551,usd,td3adb665c3fb
+Raa26356b27,Whole harness,Raa26356b27-t1,OpenClaw Qwen3VL-235B-A22B,24.4,0.875,usd,td3adb665c3fb
+Raa26356b27,Whole harness,Raa26356b27-t1,OpenClaw Qwen3VL-32B,12.4,0.5,usd,td3adb665c3fb
+Raa26356b27,Whole harness,Raa26356b27-t1,OpenClaw Qwen3VL-8B,12.4,0.7,usd,td3adb665c3fb
+Raa26356b27,Whole harness,Raa26356b27-t1,OpenClaw InternVL3.5-14B,-6.4,0.0672,tokens,td3adb665c3fb
+Raa26356b27,Whole harness,Raa26356b27-t1,OpenClaw InternVL3.5-8B,-4.7,0.0696,tokens,td3adb665c3fb
+Rab6115e961,Planning & execution,Rab6115e961-t1,LLM-DP,75.0,0.0932,tokens,t1af03bccbecc
+Rab6115e961,Prompts & instructions,Rab6115e961-t1,GPT-4o + Domain,65.0,1.9278,tokens,ta7443a042c6c
+Rab6115e961,Planning & execution,Rab6115e961-t1,ReAct (LLM-DP),33.0,1.349,tokens,te641d93908f5
+Rad262155f5,Planning & execution,Rad262155f5-t3,GPT 5.4 medium,3.7,1.525,tokens,tbc0515a14bab
+Rad262155f5,Planning & execution,Rad262155f5-t3,GPT 5.4 high (main setting),2.4,2.3175,tokens,tae8f7b0d54c7
+Rad262155f5,Planning & execution,Rad262155f5-t3,Gemini 3.1 Pro medium,1.9,1.214,tokens,tbc0515a14bab
+Rad262155f5,Planning & execution,Rad262155f5-t3,Gemini 3.1 Pro high (main setting),23.6,2.6172,tokens,tae8f7b0d54c7
+Raf91860c51,Context & memory,Raf91860c51-t1,Synapse,0.7,0.9953,steps,t98867d4487c3
+Raf91860c51,Context & memory,Raf91860c51-t1,AWM,1.6,0.9766,steps,t72cd31c5c4bd
+Raf91860c51,Context & memory,Raf91860c51-t1,ReasoningBank,4.3,0.9556,steps,t995d1269482a
+Raf91860c51,Verification & recovery,Raf91860c51-t1,Verifier-only Filter,4.9,0.9509,steps,t35743510961f
+Raf91860c51,Context & memory,Raf91860c51-t1,MemGuard,7.3,0.9065,steps,t39912154aa11
+Raf91860c51,Context & memory,Raf91860c51-t1,Synapse,0.8,1.0205,steps,t98867d4487c3
+Raf91860c51,Context & memory,Raf91860c51-t1,AWM,1.6,1.0117,steps,t72cd31c5c4bd
+Raf91860c51,Context & memory,Raf91860c51-t1,ReasoningBank,3.8,0.9386,steps,t995d1269482a
+Raf91860c51,Verification & recovery,Raf91860c51-t1,Verifier-only Filter,5.3,0.9474,steps,t35743510961f
+Raf91860c51,Context & memory,Raf91860c51-t1,MemGuard,7.0,0.8889,steps,t39912154aa11
+Raf91860c51,Context & memory,Raf91860c51-t1,Synapse,0.8,1.0107,steps,t98867d4487c3
+Raf91860c51,Context & memory,Raf91860c51-t1,AWM,1.2,0.9733,steps,t72cd31c5c4bd
+Raf91860c51,Context & memory,Raf91860c51-t1,ReasoningBank,3.8,0.9519,steps,t995d1269482a
+Raf91860c51,Verification & recovery,Raf91860c51-t1,Verifier-only Filter,4.7,0.9332,steps,t35743510961f
+Raf91860c51,Context & memory,Raf91860c51-t1,MemGuard,6.2,0.9118,steps,t39912154aa11
+Raf91860c51,Context & memory,Raf91860c51-t1,Synapse,0.8,1.0163,steps,t98867d4487c3
+Raf91860c51,Context & memory,Raf91860c51-t1,AWM,1.7,0.9805,steps,t72cd31c5c4bd
+Raf91860c51,Context & memory,Raf91860c51-t1,ReasoningBank,4.6,0.9381,steps,t995d1269482a
+Raf91860c51,Verification & recovery,Raf91860c51-t1,Verifier-only Filter,5.1,0.9414,steps,t35743510961f
+Raf91860c51,Context & memory,Raf91860c51-t1,MemGuard,7.3,0.8893,steps,t39912154aa11
+Raf91860c51,Verification & recovery,Raf91860c51-t2,w/o Adm.,-3.1,1.0438,steps,tc9edf35f6a91
+Raf91860c51,Verification & recovery,Raf91860c51-t2,w/o Rep.,-2.2,1.0284,steps,tdc3862208dd9
+Raf91860c51,Context & memory,Raf91860c51-t2,w/o Gov.,-4.3,1.067,steps,t316057d8832e
+Raf91860c51,Context & memory,Raf91860c51-t2,w/o Fail.,-1.5,1.0258,steps,t6ce0b3883077
+Raf91860c51,Context & memory,Raf91860c51-t2,Sem. Ret.,-4.6,1.0696,steps,t6339a9014b3d
+Raf91860c51,Verification & recovery,Raf91860c51-t2,w/o Adm.,-3.0,1.0526,steps,tc9edf35f6a91
+Raf91860c51,Verification & recovery,Raf91860c51-t2,w/o Rep.,-2.1,1.0362,steps,tdc3862208dd9
+Raf91860c51,Context & memory,Raf91860c51-t2,w/o Gov.,-3.8,1.0724,steps,t316057d8832e
+Raf91860c51,Context & memory,Raf91860c51-t2,w/o Fail.,-1.4,1.0329,steps,t6ce0b3883077
+Raf91860c51,Context & memory,Raf91860c51-t2,Sem. Ret.,-4.2,1.0822,steps,t6339a9014b3d
+Raf91860c51,Verification & recovery,Raf91860c51-t2,w/o Adm.,-2.9,1.0499,steps,tc9edf35f6a91
+Raf91860c51,Verification & recovery,Raf91860c51-t2,w/o Rep.,-2.2,1.0352,steps,tdc3862208dd9
+Raf91860c51,Context & memory,Raf91860c51-t2,w/o Gov.,-4.5,1.0704,steps,t316057d8832e
+Raf91860c51,Context & memory,Raf91860c51-t2,w/o Fail.,-1.5,1.0264,steps,t6ce0b3883077
+Raf91860c51,Context & memory,Raf91860c51-t2,Sem. Ret.,-5.2,1.0733,steps,t6339a9014b3d
+Raf91860c51,Verification & recovery,Raf91860c51-t2,w/o Adm.,-3.8,1.0659,steps,tc9edf35f6a91
+Raf91860c51,Verification & recovery,Raf91860c51-t2,w/o Rep.,-2.0,1.033,steps,tdc3862208dd9
+Raf91860c51,Context & memory,Raf91860c51-t2,w/o Gov.,-5.5,1.0769,steps,t316057d8832e
+Raf91860c51,Context & memory,Raf91860c51-t2,w/o Fail.,-1.5,1.0256,steps,t6ce0b3883077
+Raf91860c51,Context & memory,Raf91860c51-t2,Sem. Ret.,-6.3,1.0842,steps,t6339a9014b3d
+Raf91860c51,Context & memory,Raf91860c51-t4,MemGuard,2.96,0.9514,steps,t6831ca5f8ef0
+Raf91860c51,Context & memory,Raf91860c51-t5,MemGuard 10% noise,-1.1,1.0309,steps,tf2fada1a8d04
+Raf91860c51,Verification & recovery,Raf91860c51-t5,MemGuard 20% noise,-2.4,1.0206,steps,tb9070deb87a4
+Raf91860c51,Context & memory,Raf91860c51-t5,MemGuard 30% noise,-3.3,1.0902,steps,tf2f16f177b25
+Raf91860c51,Context & memory,Raf91860c51-t5,MemGuard 10% noise,-1.3,1.0428,steps,tf2fada1a8d04
+Raf91860c51,Verification & recovery,Raf91860c51-t5,MemGuard 20% noise,-2.4,1.0263,steps,tb9070deb87a4
+Raf91860c51,Context & memory,Raf91860c51-t5,MemGuard 30% noise,-4.2,1.1118,steps,tf2f16f177b25
+Raf91860c51,Verification & recovery,Raf91860c51-t6,G=3,-1.3,1.029,steps,t41b29c17b4ad
+Raf91860c51,Verification & recovery,Raf91860c51-t6,G=10,-0.3,1.0145,steps,t4fe23d626f00
+Raf91860c51,Context & memory,Raf91860c51-t7,"{label, confidence}",-1.1,1.0197,steps,tc3f123543a47
+Raf91860c51,Verification & recovery,Raf91860c51-t8,"R≥.65, c≥.55, α=.5",-0.9,1.029,steps,tc43ec5bc8dfb
+Raf91860c51,Verification & recovery,Raf91860c51-t8,"R≥.70, c≥.60, α=.3",-0.8,1.0145,steps,tb123c90d100b
+Raf91860c51,Verification & recovery,Raf91860c51-t8,"R≥.70, c≥.60, α=.7",-0.4,1.0145,steps,tc5840b5635ed
+Raf91860c51,Verification & recovery,Raf91860c51-t8,"R≥.65, c≥.55, α=.5",-0.9,1.023,steps,tc43ec5bc8dfb
+Raf91860c51,Verification & recovery,Raf91860c51-t8,"R≥.70, c≥.60, α=.3",-0.7,1.023,steps,tb123c90d100b
+Raf91860c51,Verification & recovery,Raf91860c51-t8,"R≥.70, c≥.60, α=.7",-0.3,1.0115,steps,tc5840b5635ed
+Raf91860c51,Verification & recovery,Raf91860c51-t9,Mask runtime status,-1.2,1.0197,steps,t8128da5a60ec
+Raf91860c51,Verification & recovery,Raf91860c51-t11,"Agent Qwen-3.5-Plus, Gemini-family verifier",-0.8,1.0132,steps,td1ab92fd050b
+Raf91860c51,Verification & recovery,Raf91860c51-t11,"Agent Gemini-3.1-Pro, Qwen-family verifier",-0.9,1.0147,steps,tb6747a4b208f
+Raf91860c51,Context & memory,Raf91860c51-t12,Budget 128,-3.8,0.5806,time,td575ba40e03f
+Raf91860c51,Context & memory,Raf91860c51-t12,Budget 256,-1.5,0.7742,time,t58e647b8d49c
+Raf91860c51,Context & memory,Raf91860c51-t12,Budget 1024,-0.7,1.4839,time,tbb693926de20
+Rafb087be69,Context & memory,Rafb087be69-t1,CoLFA,15.76,0.8214,tokens,t749ee9e05a47
+Rafb087be69,Context & memory,Rafb087be69-t1,CoLFA,20.925,0.8659,tokens,t749ee9e05a47
+Rafb087be69,Verification & recovery,Rafb087be69-t2,ECHO,2.45,6.5795,tokens,td742b06d2231
+Rafb087be69,Verification & recovery,Rafb087be69-t2,RAFFLES,6.58,4.089,tokens,tccc64e0b5ebb
+Rafb087be69,Whole harness,Rafb087be69-t2,DeepDebug,5.17,1.3504,tokens,ta952fa8c7bb4
+Rafb087be69,Context & memory,Rafb087be69-t2,CoLFA,9.56,0.4242,tokens,ta6f2480f0454
+Rafb087be69,Verification & recovery,Rafb087be69-t2,ECHO,3.86,6.4551,tokens,td742b06d2231
+Rafb087be69,Verification & recovery,Rafb087be69-t2,RAFFLES,16.4,4.0593,tokens,tccc64e0b5ebb
+Rafb087be69,Whole harness,Rafb087be69-t2,DeepDebug,0.35,1.3748,tokens,ta952fa8c7bb4
+Rafb087be69,Context & memory,Rafb087be69-t2,CoLFA,14.47,0.4207,tokens,ta6f2480f0454
+Rafb087be69,Verification & recovery,Rafb087be69-t3,RAFFLES,7.065,4.3145,tokens,tb2db087212fe
+Rafb087be69,Whole harness,Rafb087be69-t3,DeepDebug,1.09,1.6935,tokens,tf0e1af0d7cd9
+Rafb087be69,Context & memory,Rafb087be69-t3,CoLFA,10.875,0.8629,tokens,t8cc9eea2cc00
+Rafb087be69,Context & memory,Rafb087be69-t4,CoLFA,7.6,0.8214,tokens,t0b699c8d91e2
+Rafb087be69,Context & memory,Rafb087be69-t4,w/o Expansion,2.17,0.9048,tokens,t040b285af3ad
+Rafb087be69,Context & memory,Rafb087be69-t4,w/o Organization,3.8,0.8929,tokens,t3065d7219412
+Rafb087be69,Context & memory,Rafb087be69-t4,CoLFA,7.61,0.8353,tokens,t0b699c8d91e2
+Rafb087be69,Context & memory,Rafb087be69-t4,w/o Expansion,3.5,0.9059,tokens,t040b285af3ad
+Rafb087be69,Context & memory,Rafb087be69-t4,w/o Organization,4.35,0.9059,tokens,t3065d7219412
+Rb1bf682dc4,Verification & recovery,Rb1bf682dc4-t4,"Planning GPT-4, Reward GPT-3.5",-2.05,0.8594,steps,t948ec93ae4bf
+Rb1bf682dc4,Verification & recovery,Rb1bf682dc4-t4,"Planning GPT-4, Reward GPT-4",-3.95,0.8143,steps,tb5450ba0e1f6
+Rb1bf682dc4,Verification & recovery,Rb1bf682dc4-t4,"Planning GPT-3.5, Reward GPT-4",-0.5,0.7105,steps,tace15b644426
+Rb1bf682dc4,Verification & recovery,Rb1bf682dc4-t4,"Planning GPT-4, Reward GPT-4V",-6.45,0.9072,steps,tefead6d8d1bb
+Rb1bf682dc4,Verification & recovery,Rb1bf682dc4-t4,"Planning GPT-3.5, Reward GPT-4(+)",4.5,0.6248,steps,t17ec64ce2206
+Rb1bf682dc4,Verification & recovery,Rb1bf682dc4-t4,"Planning GPT-4, Reward GPT-4(+)",0.4,0.8674,steps,td97ffd524114
+Rb1bf682dc4,Verification & recovery,Rb1bf682dc4-t4,"Planning GPT-4, Reward GPT-4V(+)",-0.1,0.7188,steps,t289d068d0265
+Rb1bf682dc4,Context & memory,Rb1bf682dc4-t6,GPT-3.5 Memory✗ ReAct✓,3.0,1.0297,steps,t7db4b6e4efc1
+Rb1bf682dc4,Planning & execution,Rb1bf682dc4-t6,GPT-3.5 Memory✓ ReAct✗,3.95,0.9835,steps,t1b426d4e6fd9
+Rb1bf682dc4,Context & memory,Rb1bf682dc4-t6,Mixtral-8x22B Memory✗ ReAct✓,2.55,0.9146,steps,t7db4b6e4efc1
+Rb1bf682dc4,Planning & execution,Rb1bf682dc4-t6,Mixtral-8x22B Memory✓ ReAct✗,3.6,0.9167,steps,t1b426d4e6fd9
+Rb1bf682dc4,Context & memory,Rb1bf682dc4-t6,GPT4 Memory✗ ReAct✓,-1.2,1.0931,steps,t2ad5a27ca699
+Rb1bf682dc4,Planning & execution,Rb1bf682dc4-t6,GPT4 Memory✓ ReAct✗,-1.6,1.081,steps,t50d1e9b85b6f
+Rb23e3d0e6e,Context & memory,Rb23e3d0e6e-t4,"10 steps, pruned",1.215,0.8688,tokens,t02e293ca3cd8
+Rb23e3d0e6e,Planning & execution,Rb23e3d0e6e-t4,15 steps,2.77,1.125,tokens,t899a19a98799
+Rb23e3d0e6e,Planning & execution,Rb23e3d0e6e-t4,"15 steps, pruned (Vanilla-IB)",2.08,0.9521,tokens,t099d0e4a9bfe
+Rb23e3d0e6e,Context & memory,Rb23e3d0e6e-t5,AWM + pruning,-0.085,0.9449,tokens,tfd2a9b4b41a1
+Rb23e3d0e6e,Context & memory,Rb23e3d0e6e-t5,ASI + pruning,4.455,1.0113,tokens,t5955cabcec1f
+Rb23e3d0e6e,Context & memory,Rb23e3d0e6e-t5,RBank + pruning,-0.535,0.7218,tokens,t54aa083f6158
+Rbb663e4ee4,Context & memory,Rbb663e4ee4-t1,Qwen3-32B Observation Masking,-2.0,0.4911,usd,tacebeb976b93
+Rbb663e4ee4,Context & memory,Rbb663e4ee4-t1,Qwen3-32B LLM-Summary,-1.0,0.4464,usd,t41a96cda2b05
+Rbb663e4ee4,Context & memory,Rbb663e4ee4-t1,Qwen3-32B (thinking) Observation Masking,1.6,0.902,usd,tacebeb976b93
+Rbb663e4ee4,Context & memory,Rbb663e4ee4-t1,Qwen3-32B (thinking) LLM-Summary,1.8,1.0,usd,t41a96cda2b05
+Rbb663e4ee4,Context & memory,Rbb663e4ee4-t1,Qwen3-Coder 480B Observation Masking,1.4,0.4729,usd,tacebeb976b93
+Rbb663e4ee4,Context & memory,Rbb663e4ee4-t1,Qwen3-Coder 480B LLM-Summary,0.4,0.4961,usd,t41a96cda2b05
+Rbb663e4ee4,Context & memory,Rbb663e4ee4-t1,Gemini 2.5 Flash Observation Masking,2.8,0.439,usd,tacebeb976b93
+Rbb663e4ee4,Context & memory,Rbb663e4ee4-t1,Gemini 2.5 Flash LLM-Summary,3.2,0.5854,usd,t41a96cda2b05
+Rbb663e4ee4,Context & memory,Rbb663e4ee4-t1,Gemini 2.5 Flash (thinking) Observation Masking,-4.0,0.4286,usd,tacebeb976b93
+Rbb663e4ee4,Context & memory,Rbb663e4ee4-t1,Gemini 2.5 Flash (thinking) LLM-Summary,-9.0,0.4464,usd,t41a96cda2b05
+Rbbfe72a967,Coordination,Rbbfe72a967-t1,Static Routing,3.1,0.7549,tokens,tdca947149b1c
+Rbbfe72a967,Context & memory,Rbbfe72a967-t1,Self-RAG,4.6,0.7686,tokens,tf27d5583211d
+Rbbfe72a967,Context & memory,Rbbfe72a967-t1,End-to-End Retrieval,6.4,0.7451,tokens,tcac60f1df7e2
+Rbbfe72a967,Coordination,Rbbfe72a967-t1,Multi-Agent Debate,1.1,0.7961,tokens,t34d70388c9fb
+Rbbfe72a967,Context & memory,Rbbfe72a967-t1,RCR (Ours),8.2,0.7118,tokens,t449aabc56fb6
+Rbbfe72a967,Context & memory,Rbbfe72a967-t2,BM25 Retrieval,-3.2,1.0271,tokens,t3b3dcd142e3d
+Rbbfe72a967,Context & memory,Rbbfe72a967-t2,Semantic Retrieval,-2.3,1.019,tokens,t4d89dbbf3e1c
+Rbbfe72a967,Context & memory,Rbbfe72a967-t2,Role-only Routing,-0.4,1.0054,tokens,t44ed9cf7a1f2
+Rbbfe72a967,Planning & execution,Rbbfe72a967-t2,Stage-only Routing,-1.1,1.0136,tokens,t5925cd6eeeb5
+Rbbfe72a967,Context & memory,Rbbfe72a967-t2,RCR,1.0,0.9837,tokens,t4071be47ad52
+Rbbfe72a967,Coordination,Rbbfe72a967-t3,T=2,3.6,1.5871,tokens,t3fde83ecde3c
+Rbbfe72a967,Coordination,Rbbfe72a967-t3,T=3,4.4,2.059,tokens,te62f6b61acef
+Rbbfe72a967,Planning & execution,Rbbfe72a967-t5,w/o TBA,-2.9,1.0799,tokens,t6bd986adf662
+Rbbfe72a967,Context & memory,Rbbfe72a967-t5,w/o IS (Recency only),-4.0,1.0579,tokens,t36aa0fd5b7cb
+Rbbfe72a967,Context & memory,Rbbfe72a967-t5,w/o SFR (FC-in-B),-5.0,1.0386,tokens,t188fdd658c96
+Rbbfe72a967,Context & memory,Rbbfe72a967-t6,Learned Reranker,0.3,0.9946,tokens,t90b341d77dc8
+Rbbfe72a967,Context & memory,Rbbfe72a967-t6,Prompt Compression,-0.9,0.8333,tokens,tbbc37a4863ce
+Rbbfe72a967,Context & memory,Rbbfe72a967-t6,RCR,0.6,0.9758,tokens,t23c8584de6dc
+Rbbfe72a967,Coordination,Rbbfe72a967-t9,GPT-5-mini Static Routing,3.1,0.7549,tokens,te16d08ee54e8
+Rbbfe72a967,Context & memory,Rbbfe72a967-t9,GPT-5-mini RCR,8.2,0.7118,tokens,t0688e47017df
+Rbbfe72a967,Coordination,Rbbfe72a967-t9,Qwen3-Max Static Routing,2.8,0.7613,tokens,te16d08ee54e8
+Rbbfe72a967,Context & memory,Rbbfe72a967-t9,Qwen3-Max RCR,7.6,0.7179,tokens,t0688e47017df
+Rbbfe72a967,Coordination,Rbbfe72a967-t9,Gemini 2.5 Pro Static Routing,2.6,0.7578,tokens,te16d08ee54e8
+Rbbfe72a967,Context & memory,Rbbfe72a967-t9,Gemini 2.5 Pro RCR,8.3,0.7148,tokens,t0688e47017df
+Rbbfe72a967,Context & memory,Rbbfe72a967-t11,Dev-oracle static per-role,1.3,1.1409,tokens,t5357385fc675
+Rbbfe72a967,Context & memory,Rbbfe72a967-t11,Learned TBA (RCR),1.0,0.9837,tokens,t357bf2fa95c1
+Rbbfe72a967,Context & memory,Rbbfe72a967-t12,Bi=512,-6.8,0.6667,tokens,tbd7fa3bd7fe3
+Rbbfe72a967,Context & memory,Rbbfe72a967-t12,Bi=1024,-2.7,0.8595,tokens,tc5a35362eecf
+Rbbfe72a967,Context & memory,Rbbfe72a967-t12,Bi=4096,-0.2,1.6116,tokens,t02afa2267602
+Rbcbdcfd82e,Tool interfaces,Rbcbdcfd82e-t1,Qwen2.5-VL + MCP 15,4.4,1.0462,steps,t04ae8cd9f9e6
+Rbcbdcfd82e,Tool interfaces,Rbcbdcfd82e-t1,Qwen2.5-VL + MCP 50,3.4,2.9692,steps,tc188c9a1e06e
+Rbcbdcfd82e,Tool interfaces,Rbcbdcfd82e-t1,Qwen3-VL + MCP 15,5.9,0.887,steps,ta42f027f2af8
+Rbcbdcfd82e,Tool interfaces,Rbcbdcfd82e-t1,Qwen3-VL + MCP 50,13.7,1.7565,steps,tb936d1e53e0a
+Rbcbdcfd82e,Tool interfaces,Rbcbdcfd82e-t1,Gemini-2.5-Pro + MCP 15,13.1,0.7445,steps,tb2ff6ebd69a5
+Rbcbdcfd82e,Tool interfaces,Rbcbdcfd82e-t1,Gemini-2.5-Pro + MCP 50,19.8,1.8394,steps,t1805a0d25879
+Rbcbdcfd82e,Tool interfaces,Rbcbdcfd82e-t1,OpenAI o3 + MCP 15,12.1,0.7609,steps,tb2ff6ebd69a5
+Rbcbdcfd82e,Tool interfaces,Rbcbdcfd82e-t1,OpenAI o3 + MCP 50,16.9,1.9565,steps,t1805a0d25879
+Rbcbdcfd82e,Tool interfaces,Rbcbdcfd82e-t1,Seed1.5-VL + MCP 15,4.1,0.9057,steps,tb2ff6ebd69a5
+Rbcbdcfd82e,Tool interfaces,Rbcbdcfd82e-t1,Seed1.5-VL + MCP 50,10.5,1.9623,steps,t1805a0d25879
+Rbcbdcfd82e,Tool interfaces,Rbcbdcfd82e-t1,Claude-4-Sonnet + MCP 15,5.1,0.8305,steps,tae430429a067
+Rbcbdcfd82e,Tool interfaces,Rbcbdcfd82e-t1,Claude-4-Sonnet + MCP 50,13.1,1.5932,steps,t4d03fcda992c
+Rbcbdcfd82e,Tool interfaces,Rbcbdcfd82e-t1,Agent-S2.5 + MCP 15,5.4,0.8421,steps,tf2d9ee5c5d2e
+Rbcbdcfd82e,Tool interfaces,Rbcbdcfd82e-t1,Agent-S2.5 + MCP 50,12.8,1.4298,steps,tf477a4d980c6
+Rbcbdcfd82e,Tool interfaces,Rbcbdcfd82e-t2,w/ Tools Shuffle,2.2,1.0196,steps,t13178deb26b8
+Rbcbdcfd82e,Tool interfaces,Rbcbdcfd82e-t2,w/o Tools RAG,-5.0,0.8529,steps,t9d546fdc4fe0
+Rc0fcaabc52,Context & memory,Rc0fcaabc52-t1,BM25,-0.6,1.2092,tokens,tab2524b19707
+Rc0fcaabc52,Context & memory,Rc0fcaabc52-t1,Jina-1.5B,0.0,0.9303,tokens,t0ecd60400e1c
+Rc0fcaabc52,Context & memory,Rc0fcaabc52-t1,CodeGrep v1,1.2,0.9937,tokens,t6cd005abd81b
+Rc0fcaabc52,Context & memory,Rc0fcaabc52-t1,CodeGrep v2,0.8,0.9255,tokens,t4a5a79d8f4d5
+Rc0fcaabc52,Context & memory,Rc0fcaabc52-t1,CodeGrep v3,1.2,0.8146,tokens,t39d705bfdbff
+Rc1d6ac25ce,Context & memory,Rc1d6ac25ce-t1,ReadAgent-P,-0.7,1.1765,tokens,t9840c8508656
+Rc1d6ac25ce,Context & memory,Rc1d6ac25ce-t1,ReadAgent-P,-3.1,1.0917,tokens,t9840c8508656
+Rc1d6ac25ce,Context & memory,Rc1d6ac25ce-t1,ReadAgent-P,-1.9,1.1282,tokens,t9840c8508656
+Rc1d6ac25ce,Context & memory,Rc1d6ac25ce-t1,ReadAgent-P,-0.7,1.1783,tokens,t9840c8508656
+Rc1d6ac25ce,Context & memory,Rc1d6ac25ce-t1,Ctx2Skill,0.1,16.2941,tokens,t73f0c84501ab
+Rc1d6ac25ce,Context & memory,Rc1d6ac25ce-t1,Ctx2Skill,-0.9,15.95,tokens,t73f0c84501ab
+Rc1d6ac25ce,Context & memory,Rc1d6ac25ce-t1,Ctx2Skill,0.0,15.641,tokens,t73f0c84501ab
+Rc1d6ac25ce,Context & memory,Rc1d6ac25ce-t1,Ctx2Skill,0.0,14.9845,tokens,t73f0c84501ab
+Rc1d6ac25ce,Context & memory,Rc1d6ac25ce-t1,CCA (ours),6.0,2.8571,tokens,td812f88df271
+Rc1d6ac25ce,Context & memory,Rc1d6ac25ce-t1,CCA (ours),5.1,2.55,tokens,td812f88df271
+Rc1d6ac25ce,Context & memory,Rc1d6ac25ce-t1,CCA (ours),2.7,2.5043,tokens,td812f88df271
+Rc1d6ac25ce,Context & memory,Rc1d6ac25ce-t1,CCA (ours),0.5,2.6434,tokens,td812f88df271
+Rcb8c7651ba,Whole harness,Rcb8c7651ba-t2,Devstral 2 / Mini-SWE,0.0,0.3596,usd,tcba23b0f064f
+Rcb8c7651ba,Whole harness,Rcb8c7651ba-t2,Devstral 2 / OpenHands,0.0,0.3099,usd,t6fe82c484db8
+Rcb8c7651ba,Whole harness,Rcb8c7651ba-t2,Devstral 2 / Mistral Vibe,0.0,0.0058,usd,td8cb54500a40
+Rcb8c7651ba,Whole harness,Rcb8c7651ba-t2,Devstral Small 2 / Mini-SWE,0.0,0.2,usd,tcba23b0f064f
+Rcb8c7651ba,Whole harness,Rcb8c7651ba-t2,Devstral Small 2 / OpenHands,0.0,0.3231,usd,t6fe82c484db8
+Rcb8c7651ba,Whole harness,Rcb8c7651ba-t2,Devstral Small 2 / Mistral Vibe,0.0,0.0154,usd,td8cb54500a40
+Rcb8c7651ba,Whole harness,Rcb8c7651ba-t2,GLM-5 / Mini-SWE,-25.0,0.1135,usd,tcba23b0f064f
+Rcb8c7651ba,Whole harness,Rcb8c7651ba-t2,GLM-5 / OpenHands,-25.0,0.0649,usd,t6fe82c484db8
+Rcb8c7651ba,Whole harness,Rcb8c7651ba-t2,Kimi K2.5 / Mini-SWE,0.0,0.1576,usd,tcba23b0f064f
+Rcb8c7651ba,Whole harness,Rcb8c7651ba-t2,Kimi K2.5 / OpenHands,0.0,0.0909,usd,t6fe82c484db8
+Rcb8c7651ba,Whole harness,Rcb8c7651ba-t2,Nemotron Super / Mini-SWE,0.0,0.4674,usd,tcba23b0f064f
+Rcb8c7651ba,Whole harness,Rcb8c7651ba-t2,Nemotron Super / OpenHands,0.0,0.3043,usd,t6fe82c484db8
+Rcb8c7651ba,Whole harness,Rcb8c7651ba-t2,Qwen3-Coder-Next / Mini-SWE,0.0,0.6803,usd,tcba23b0f064f
+Rcb8c7651ba,Whole harness,Rcb8c7651ba-t2,Qwen3-Coder-Next / OpenHands,0.0,0.377,usd,t6fe82c484db8
+Rcb8c7651ba,Whole harness,Rcb8c7651ba-t2,Qwen3.5-122B / Mini-SWE,5.0,0.3596,usd,tcba23b0f064f
+Rcb8c7651ba,Whole harness,Rcb8c7651ba-t2,Qwen3.5-122B / OpenHands,-10.0,0.094,usd,t6fe82c484db8
+Rcedced42e5,Context & memory,Rcedced42e5-t3,+TACO Qwen3-Coder-480B,2.5,0.9193,tokens,t0d2ead1ba5ac
+Rcedced42e5,Context & memory,Rcedced42e5-t3,+TACO DeepSeek-V3.2,2.1,0.883,tokens,t0d2ead1ba5ac
+Rcedced42e5,Context & memory,Rcedced42e5-t3,+TACO MiniMax-M2.5,1.3,0.9975,tokens,t0d2ead1ba5ac
+Rcedced42e5,Context & memory,Rcedced42e5-t3,+TACO Qwen3-32B,3.5,1.031,tokens,t0d2ead1ba5ac
+Rcedced42e5,Context & memory,Rcedced42e5-t3,+TACO Qwen3-14B,2.1,0.9721,tokens,t0d2ead1ba5ac
+Rcedced42e5,Context & memory,Rcedced42e5-t3,+TACO Qwen3-8B,2.2,1.0004,tokens,t0d2ead1ba5ac
+Rcedced42e5,Context & memory,Rcedced42e5-t6,TACO w/o GRPE,-0.2,0.819,tokens,t8bad76f7c92b
+Rcedced42e5,Context & memory,Rcedced42e5-t6,TACO w/o ITRSE,-1.7,0.693,tokens,td688f1105ce1
+Rcedced42e5,Context & memory,Rcedced42e5-t6,TACO (Full),2.1,0.8178,tokens,t679d89533e20
+Rd62f85c5ac,Context & memory,Rd62f85c5ac-t1,MPNet,3.62,0.1231,tokens,t64b3ec846e96
+Rd62f85c5ac,Context & memory,Rd62f85c5ac-t1,Contriever,5.85,0.1169,tokens,taf9955819064
+Rd62f85c5ac,Context & memory,Rd62f85c5ac-t1,MPC,5.075,0.1336,tokens,t91f6c94746f8
+Rd62f85c5ac,Context & memory,Rd62f85c5ac-t1,RecurSum,-13.035,0.1531,tokens,t0d41e397d0ac
+Rd62f85c5ac,Context & memory,Rd62f85c5ac-t1,SeCom,8.09,0.0509,tokens,tcf04b42cfbbd
+Rd62f85c5ac,Context & memory,Rd62f85c5ac-t1,HippoRAG 2,9.595,0.149,tokens,t948689a60ba8
+Rd62f85c5ac,Context & memory,Rd62f85c5ac-t1,RAPTOR,-10.055,0.0962,tokens,tccde30d3a0c4
+Rd62f85c5ac,Context & memory,Rd62f85c5ac-t1,A-Mem,6.19,0.1515,tokens,t01a8a7429862
+Rd62f85c5ac,Context & memory,Rd62f85c5ac-t1,MemGAS,8.62,0.1407,tokens,t77b61c633ac4
+Rd62f85c5ac,Context & memory,Rd62f85c5ac-t1,MemoryOS,10.53,0.1411,tokens,t3b4cb875892c
+Rd62f85c5ac,Context & memory,Rd62f85c5ac-t1,CreaMem (Ours),18.49,0.1397,tokens,teb7a8114b237
+Rd62f85c5ac,Context & memory,Rd62f85c5ac-t3,CreaMem,5.97,1.1743,tokens,tbdb2a66dbcc9
+Rd62f85c5ac,Context & memory,Rd62f85c5ac-t3,SeCom,-4.68,0.3654,tokens,t2b7bf5563336
+Rd62f85c5ac,Context & memory,Rd62f85c5ac-t3,MemoryOS,-12.34,1.2434,tokens,te909044bfd87
+Rd62f85c5ac,Context & memory,Rd62f85c5ac-t3,MemGAS,-13.9,1.2945,tokens,tec3a0f374a5d
+Rdbe1421383,Whole harness,Rdbe1421383-t1,ADAS,-2.8,0.9003,tokens,t1d7f0f0b1370
+Rdbe1421383,Whole harness,Rdbe1421383-t1,AFlow,-1.8,0.9144,tokens,t52eef3bef358
+Rdbe1421383,Whole harness,Rdbe1421383-t1,FlowEvo,6.1,0.2831,tokens,tb6fb2866c1de
+Rdbe1421383,Context & memory,Rdbe1421383-t5,Text workflow memory,5.6,1.6838,tokens,taf057013f01c
+Rdbe1421383,Context & memory,Rdbe1421383-t5,Executable skill reuse,4.2,0.9117,tokens,t9e4882b20e34
+Rdbe1421383,Coordination,Rdbe1421383-t6,FlowEvo (seed-only router),0.0,1.0856,tokens,t964ff83a1a30
+Rdbe1421383,Coordination,Rdbe1421383-t6,FlowEvo (bifurcated router),2.2,1.0456,tokens,t57c899e0e51d
+Rdbe1421383,Coordination,Rdbe1421383-t7,FlowEvo (seed-only router),3.0,1.0519,tokens,td5a2da397ecb
+Rdbe1421383,Coordination,Rdbe1421383-t7,FlowEvo (bifurcated router),0.8,1.0346,tokens,tb594260e2042
+Rdbe1421383,Coordination,Rdbe1421383-t7,FlowEvo (exact-or-seeded router),0.0,1.08,tokens,t08412a5df6d4
+Rdd3032a60b,Planning & execution,Rdd3032a60b-t1,IO,-4.2,0.1513,tokens,t8a6db18b299a
+Rdd3032a60b,Prompts & instructions,Rdd3032a60b-t1,COT,-2.2,0.611,tokens,tbafbb65f02ad
+Rdd3032a60b,Verification & recovery,Rdd3032a60b-t1,Self Refine,-3.8,0.5727,tokens,td66cdbf98d9b
+Rdd3032a60b,Verification & recovery,Rdd3032a60b-t1,Reflexion,-3.0,0.6565,tokens,tc36908ebbf66
+Rdd3032a60b,Whole harness,Rdd3032a60b-t1,ADAS,-3.6,0.8767,tokens,t005de23de192
+Rdd3032a60b,Coordination,Rdd3032a60b-t1,Ours,-0.8,0.3658,tokens,t1a20d9c6f840
+Rdd3032a60b,Planning & execution,Rdd3032a60b-t2,Only Gate,-7.5,0.3788,tokens,tefc4ff0b9ac6
+Rdd3032a60b,Whole harness,Rdd3032a60b-t2,Gate+LAS (ours),-0.5,0.3658,tokens,t4757a75b19af
+Rde3d61910a,Prompts & instructions,Rde3d61910a-t1,CoT-Extended,2.0,1.2339,tokens,t97eda346b15a
+Rde3d61910a,Tool interfaces,Rde3d61910a-t1,Create+Discard_full,0.7,2.9783,tokens,te57814e5f92f
+Rde3d61910a,Context & memory,Rde3d61910a-t1,Create+Reuse,1.4,4.849,tokens,t9e529193d275
+Rde3d61910a,Tool interfaces,Rde3d61910a-t10,Create+Discard,14.0,4.2609,steps,t0e15b5ca0a86
+Rde3d61910a,Context & memory,Rde3d61910a-t10,Create+Reuse,8.0,3.8696,steps,t36b0be150802
+Rde3d61910a,Context & memory,Rde3d61910a-t10,Create+Admit,0.0,3.3478,steps,t6e5e478239f2
+Re37b7920f9,Context & memory,Re37b7920f9-t1,Dynamic Cheatsheet,3.4,1.191,usd,t3bb812143b40
+Re37b7920f9,Context & memory,Re37b7920f9-t1,ReasoningBank,2.2,1.1124,usd,t47e00bd56eb9
+Re37b7920f9,Context & memory,Re37b7920f9-t1,Sleep-time Compute,5.1,1.1685,usd,tdc582a61a620
+Re37b7920f9,Whole harness,Re37b7920f9-t1,RHO,8.5,1.2247,usd,t266201901235
+Re37b7920f9,Prompts & instructions,Re37b7920f9-t1,Balance,5.4,0.8876,usd,ta81a6a1c0c2b
+Re37b7920f9,Whole harness,Re37b7920f9-t1,RHO+Iteration,8.0,0.9213,usd,te69a874af622
+Re37b7920f9,Whole harness,Re37b7920f9-t1,HarnessPro-Lite,4.0,0.4831,usd,tf3de85948f70
+Re37b7920f9,Whole harness,Re37b7920f9-t1,HarnessPro-Medium,7.6,0.6292,usd,t0d7d09878924
+Re37b7920f9,Whole harness,Re37b7920f9-t1,HarnessPro-Heavy,11.3,0.809,usd,t8c40fd86c224
+Re37b7920f9,Whole harness,Re37b7920f9-t1,RHO,3.6,1.087,usd,t266201901235
+Re37b7920f9,Whole harness,Re37b7920f9-t1,HarnessPro-Lite,0.5,0.4674,usd,tf3de85948f70
+Re37b7920f9,Whole harness,Re37b7920f9-t1,HarnessPro-Medium,3.3,0.5435,usd,t0d7d09878924
+Re37b7920f9,Whole harness,Re37b7920f9-t1,HarnessPro-Heavy,6.8,0.6739,usd,t8c40fd86c224
+Re37b7920f9,Planning & execution,Re37b7920f9-t2,RHO + dynamic routing,-2.0,0.844,usd,t7407a0e97f9c
+Re37b7920f9,Planning & execution,Re37b7920f9-t2,RHO + budget hooks,-2.5,0.844,usd,t997401188330
+Re37b7920f9,Planning & execution,Re37b7920f9-t2,RHO + low reasoning effort,-17.3,0.4128,usd,t6d981d270fe8
+Re37b7920f9,Whole harness,Re37b7920f9-t2,HarnessPro-Lite,-5.55,0.3945,usd,t942e49d33cd7
+Re37b7920f9,Coordination,Re37b7920f9-t2,w/o planner (Lite),-6.7,0.3761,usd,t219e0c63931c
+Re37b7920f9,Whole harness,Re37b7920f9-t2,w/o test synthesizer (Lite),-12.25,0.6147,usd,t38626faa285d
+Re37b7920f9,Whole harness,Re37b7920f9-t2,HarnessPro-Medium,-0.5,0.5138,usd,tb3fe0bd8647c
+Re37b7920f9,Whole harness,Re37b7920f9-t2,w/o planner (Medium),-4.35,0.5596,usd,tda1ef9d2add4
+Re37b7920f9,Verification & recovery,Re37b7920f9-t2,w/o test synthesizer (Medium),-7.2,0.7523,usd,t5a4b7fbb8181
+Re37b7920f9,Whole harness,Re37b7920f9-t2,HarnessPro-Heavy,2.6,0.6606,usd,t276a803c6294
+Re37b7920f9,Coordination,Re37b7920f9-t2,w/o planner (Heavy),1.2,0.9541,usd,t5d9a31ea0e8a
+Re37b7920f9,Verification & recovery,Re37b7920f9-t2,w/o test synthesizer (Heavy),-4.85,0.8073,usd,te64774aa56e7
+Ref2bece0af,Whole harness,Ref2bece0af-t1,Agentless [53],-10.5,0.9231,usd,t111ba8065671
+Ref2bece0af,Prompts & instructions,Ref2bece0af-t1,ThinkRepair [58],-17.1,0.75,usd,t991024f8ade5
+Ref2bece0af,Planning & execution,Ref2bece0af-t1,APR-MCTS [20],-9.3,1.1923,usd,tfa55354f3587
+Ref2bece0af,Whole harness,Ref2bece0af-t1,MetaGPT [19],-10.9,1.8654,usd,t93087aed4d71
+Ref2bece0af,Whole harness,Ref2bece0af-t1,AutoDev [50],-4.2,1.3077,usd,ta7c6bcfef2a5
+Ref2bece0af,Whole harness,Ref2bece0af-t1,Claude Code [3],-0.1,2.3846,usd,t87b1c479fb2e
+Ref2bece0af,Whole harness,Ref2bece0af-t1,Codex [41],-4.0,2.1538,usd,t7ceacba70819
+Ref2bece0af,Whole harness,Ref2bece0af-t1,RegoMender,13.4,1.6731,usd,t53bac260e74b
+Rf440b3c318,Context & memory,Rf440b3c318-t1,Gemma4 Pred-Qwen4B,4.6,1.1847,tokens,t1b345b68faf8
+Rf440b3c318,Context & memory,Rf440b3c318-t1,Gemma4 Pred-Gemma4E4B,2.0,1.377,tokens,t92585d468413
+Rf440b3c318,Context & memory,Rf440b3c318-t1,Gemma4 Gold,6.6,1.1527,tokens,t14642ff8c291
+Rf440b3c318,Context & memory,Rf440b3c318-t1,GLM-4.7 Pred-Qwen4B,3.8,0.9696,tokens,t8434ec301474
+Rf440b3c318,Context & memory,Rf440b3c318-t1,GLM-4.7 Pred-Gemma4E4B,6.2,0.9795,tokens,t338d10d789dc
+Rf440b3c318,Context & memory,Rf440b3c318-t1,GLM-4.7 Gold,9.2,1.0251,tokens,t53d9d7672834
+Rf440b3c318,Planning & execution,Rf440b3c318-t1,Qwen3.5 Pred-Qwen4B,4.4,1.004,tokens,t00d67c393c52
+Rf440b3c318,Context & memory,Rf440b3c318-t1,Qwen3.5 Pred-Gemma4E4B,5.2,0.9689,tokens,t3ad1efc16359
+Rf440b3c318,Context & memory,Rf440b3c318-t1,Qwen3.5 Gold,7.4,0.9906,tokens,t69cf724bb88c
+Rf84a397acf,Context & memory,Rf84a397acf-t3,Fixed-interval,4.9,0.4286,usd,tc9b2268715ea
+Rf84a397acf,Context & memory,Rf84a397acf-t3,Delete-all,1.6,0.2143,usd,t4dbc0a548e6e
+Rf84a397acf,Context & memory,Rf84a397acf-t3,Keep-last-N,4.6,0.3571,usd,t90f6a1083f8b
+Rf84a397acf,Context & memory,Rf84a397acf-t3,SELFCOMPACT (Ours),9.8,0.7143,usd,t9ac848155995
+Rf84a397acf,Context & memory,Rf84a397acf-t3,Fixed-interval,4.7,0.3684,usd,tc9b2268715ea
+Rf84a397acf,Context & memory,Rf84a397acf-t3,Delete-all,2.95,0.2632,usd,t4dbc0a548e6e
+Rf84a397acf,Context & memory,Rf84a397acf-t3,Keep-last-N,5.2,0.3158,usd,t90f6a1083f8b
+Rf84a397acf,Context & memory,Rf84a397acf-t3,SELFCOMPACT (Ours),9.3,0.4737,usd,t9ac848155995
+Rf84a397acf,Context & memory,Rf84a397acf-t3,Fixed-interval,5.8,0.5185,usd,tc9b2268715ea
+Rf84a397acf,Context & memory,Rf84a397acf-t3,Delete-all,3.2,0.2963,usd,t4dbc0a548e6e
+Rf84a397acf,Context & memory,Rf84a397acf-t3,Keep-last-N,6.5,0.2222,usd,t90f6a1083f8b
+Rf84a397acf,Context & memory,Rf84a397acf-t3,SELFCOMPACT (Ours),10.3,0.4074,usd,t9ac848155995
+R07e5f5d292,Planning & execution,R07e5f5d292-c4,MCP with reasoning,9.0,3.1515,time,cd50e83642817
+R0c3427e242,Whole harness,R0c3427e242-c1,Asclepius (evolved manual + skills + acting subagents),0.3,1.5128,time,cee1e73613045
+R0fb4a56da2,Whole harness,R0fb4a56da2-c1,"FURINA, GPT-5",13.31,2.5667,tokens,c7095b8c13ffb
+R163aa88b98,Whole harness,R163aa88b98-c2,BayesFlow,13.9,0.1372,tokens,c53a2aa27afba
+R163aa88b98,Whole harness,R163aa88b98-c3,BayesFlow,4.5,0.1835,tokens,cabd83ac6d065
+R163aa88b98,Whole harness,R163aa88b98-c4,BayesFlow,3.8,0.722,tokens,cf2c83645b471
+R163aa88b98,Whole harness,R163aa88b98-c5,BayesFlow,1.0,0.2332,tokens,c63a0a0aa9913
+R1e0843925b,Prompts & instructions,R1e0843925b-c1,"flat skill pack, K=20",20.5,0.4808,usd,cbc42b86692f8
+R1f02074366,Whole harness,R1f02074366-c1,mini-swe-agent* (custom optimisation prompt),43.0,5.125,usd,cbcf5cf4b2294
+R2173d09e5d,Whole harness,R2173d09e5d-c1,Harness Scaling [full harness],5.0,0.1809,steps,c6c8f50133164
+R2173d09e5d,Whole harness,R2173d09e5d-c3,Harness Scaling [full harness],2.0,0.436,steps,c829082a77bf2
+R27fd5fef26,Verification & recovery,R27fd5fef26-c1,RQGM coder (co-evolved reviewer),7.1,1.3683,tokens,c8818a561eb0c
+R2ef9534a0e,Prompts & instructions,R2ef9534a0e-c1,SkillCorpus retrieval-and-selection,8.0,1.2951,tokens,c7f46970a6471
+R4087644092,Planning & execution,R4087644092-c1,AFlow single-agent execution,3.7,1.4201,tokens,c20e5e257a961
+R4087644092,Planning & execution,R4087644092-c2,OneFlow single-agent execution,0.4,1.4,tokens,c77f76978de91
+R408f617722,Whole harness,R408f617722-c6,Claude Code,-3.6,0.5546,time,cd81bd8af7e84
+R408f617722,Whole harness,R408f617722-c7,Claude Code,0.1,0.5546,time,ce8ce52797a66
+R408f617722,Whole harness,R408f617722-c8,Claude Code,-6.9,0.5,tokens,ca0dc57a7b4e8
+R44070a8077,Context & memory,R44070a8077-c1,C4: last 5 + summarization W=3,2.5,1.0342,tokens,c48f6d54b0b63
+R44070a8077,Context & memory,R44070a8077-c2,Pruning (Last 5 TC),4.0,0.6067,tokens,ceae0c80d82a6
+R44070a8077,Context & memory,R44070a8077-c3,"N=3, W=0",-5.0,0.7939,tokens,cab1695597b73
+R44070a8077,Context & memory,R44070a8077-c4,"N=10, W=0",1.0,1.5319,tokens,cdba2dfca2632
+R44070a8077,Context & memory,R44070a8077-c5,"N=5, W=1",-5.2,0.9758,tokens,c5964791cf808
+R44070a8077,Context & memory,R44070a8077-c6,"N=5, W=5",0.4,1.039,tokens,c65549481e69a
+R44070a8077,Context & memory,R44070a8077-c7,full-history summarization (W=-1),0.4,1.1113,tokens,c18a391108faf
+R4d695efd70,Context & memory,R4d695efd70-c5,Compaction threshold 64K,3.1,0.9718,tokens,cebf3f4c826fd
+R546a78704b,Tool interfaces,R546a78704b-c1,GPT-6 Astra with K1,30.0,1.6353,time,c937f087ff1de
+R6608b21ef3,Whole harness,R6608b21ef3-c4,SIGIL (Opus-compiled),73.8,2.13,tokens,cf659df0dab67
+R67a55c5434,Planning & execution,R67a55c5434-c1,without early stopping,0.121,2.3026,time,c0ca9cedf6474
+R690c05daa8,Whole harness,R690c05daa8-c1,mini-swe-agent,10.0,1.2292,tokens,c473d39eb9ac8
+R690c05daa8,Whole harness,R690c05daa8-c2,mini-swe-agent,0.0,0.64,tokens,cd2475c3b37c7
+R690c05daa8,Whole harness,R690c05daa8-c3,mini-swe-agent,20.0,1.2,tokens,c5daf25302057
+R76c7e06965,Planning & execution,R76c7e06965-c1,Plan-Execute,-27.0,0.8942,time,c946bc198e38e
+R787a1fca2e,Whole harness,R787a1fca2e-c1,"Pi (structured read/search/edit tools, no command cap)",-1.5,0.5,tokens,c364990a06e3a
+R7b441d8d42,Whole harness,R7b441d8d42-c1,Qwen Code v0.1.5,0.0,1.5231,tokens,c6fc1d8aaea78
+R7b441d8d42,Whole harness,R7b441d8d42-c2,Qwen Code v0.3.0,7.0,2.3151,tokens,c14015d75a53f
+R7b441d8d42,Whole harness,R7b441d8d42-c3,Qwen Code v0.5.1,7.0,1.1444,tokens,c8533a91a40bd
+R81b5796c1f,Whole harness,R81b5796c1f-c1,OpenHands,-1.6,2.1091,usd,ca05bca02ce3c
+R81b5796c1f,Whole harness,R81b5796c1f-c2,OpenHands,-0.2,1.3,usd,cc094e251dca7
+R82444229a9,Whole harness,R82444229a9-c1,"StructureClaw (GLM-5.2, automatic)",0.6,0.5138,time,c6d08510e868c
+R82444229a9,Whole harness,R82444229a9-c2,StructureClaw GLM-5.2,0.7,0.4691,time,c03d7f5ad99f5
+R82444229a9,Whole harness,R82444229a9-c3,StructureClaw GLM-5.2 / GLM-4.6V,4.7,0.873,time,cc2a050e992d0
+R82444229a9,Prompts & instructions,R82444229a9-c4,Automatic,60.9,0.9156,tokens,c981ec07c5331
+R8779cd0d8f,Context & memory,R8779cd0d8f-c1,MDTeamGPT Lead Physician + Residual Context,5.9,0.6933,tokens,c9f9a1587a648
+R883402d379,Prompts & instructions,R883402d379-c1,adaptive coaching arm,9.0,1.3008,usd,c4a2a7c3e1ee3
+R883402d379,Prompts & instructions,R883402d379-c2,adaptive coaching arm,-8.0,0.714,usd,c52dc7f8eec08
+R883402d379,Prompts & instructions,R883402d379-c3,adaptive coaching arm,-2.0,1.4642,usd,c2b6572fe495d
+R883402d379,Prompts & instructions,R883402d379-c4,adaptive coaching arm,3.0,1.3364,usd,c341798ab7a9c
+R883402d379,Whole harness,R883402d379-c5,"<GPT-5.5, V8, CLI> Codex CLI",7.0,0.1961,usd,cef6670cf800a
+R9274f387e1,Context & memory,R9274f387e1-c1,w/o strategy memory,-6.2,0.6333,tokens,c4ba5344ae2b5
+R9274f387e1,Context & memory,R9274f387e1-c2,w/o trajectory memory,-30.7,0.65,tokens,c5670dd05b189
+R95e18bef70,Tool interfaces,R95e18bef70-c1,Browser harness (single a11y-tree browser tool),-16.4,14.3166,usd,c2f38391b0abe
+R95e18bef70,Tool interfaces,R95e18bef70-c2,Computer-use harness (screenshot + pixel actions),-22.4,6.0912,usd,c9cdf3f5f24b2
+R95e18bef70,Tool interfaces,R95e18bef70-c3,Browser harness (single a11y-tree browser tool),-49.3,3.3428,usd,c705fa63e016c
+R95e18bef70,Tool interfaces,R95e18bef70-c4,Computer-use harness (screenshot + pixel actions),-56.3,3.0777,usd,c8776853944d2
+Ra623c5a380,Whole harness,Ra623c5a380-c1,"Codex CLI, curated Skills",-0.8,1.7904,usd,c5854b5696a11
+Ra623c5a380,Whole harness,Ra623c5a380-c2,"Gemini CLI, curated Skills",8.0,0.4808,tokens,c4cd88b0218e7
+Ra623c5a380,Whole harness,Ra623c5a380-c3,"Claude Code, curated Skills",8.1,1.0581,usd,cb5005e2c73ff
+Ra84a0ad5fe,Verification & recovery,Ra84a0ad5fe-c4,Operator-residual feedback,15.7,0.8715,other,ce30ac05b409e
+Ra98b46de49,Planning & execution,Ra98b46de49-c1,"CORE-Agent, $10 cost limit",5.0,2.5,usd,cc32ba7c472d9
+Rb23e3d0e6e,Context & memory,Rb23e3d0e6e-c2,"Vanilla-IB, 20-step horizon",1.2,0.7294,tokens,c645ccd51f6ac
+Rbc2a832cb1,Planning & execution,Rbc2a832cb1-c2,"100 hours, 5000 nodes",3.1,4.1667,time,c09f87730c025
+Rc14b53b2bf,Verification & recovery,Rc14b53b2bf-c1,POLICYGUIDE,42.1,5.4418,time,c8f71a8f87cdd
+Rc14b53b2bf,Verification & recovery,Rc14b53b2bf-c2,POLICYGUIDE,16.0,5.772,time,c8a053640bbda
+Rc14b53b2bf,Verification & recovery,Rc14b53b2bf-c3,POLICYGUIDE,1.8,5.5954,time,c66d00267eb06
+Rc1d6ac25ce,Verification & recovery,Rc1d6ac25ce-c2,Full CCA,1.28,1.4978,tokens,c2b57b6e57f45
+Rc1d6ac25ce,Whole harness,Rc1d6ac25ce-c3,CCA w/o Compiler (scaffold+F7 only),1.82,1.1933,tokens,c3d727bb4575e
+Rdd3032a60b,Coordination,Rdd3032a60b-c1,Only Gate,-7.5,0.3788,tokens,c2a41a7a485f2
+Rdd3032a60b,Planning & execution,Rdd3032a60b-c2,Only LAS,-0.3,0.5537,tokens,cbbb6c3a2bf11
+Re13bf28d29,Whole harness,Re13bf28d29-c1,PI,7.94,0.2337,usd,cd46d9c358339
+Re37b7920f9,Whole harness,Re37b7920f9-c2,"HarnessPro-Heavy, epoch 3",6.2,0.7912,usd,cdc17bd3f7325
+Re37b7920f9,Whole harness,Re37b7920f9-c3,"HarnessPro-Medium, epoch 2",7.0,1.0573,usd,c01624c1e5d68
+Re37b7920f9,Whole harness,Re37b7920f9-c4,"HarnessPro-Medium, epoch 3",2.0,0.759,usd,cf0c3642ea46d
+Re9b377d86d,Context & memory,Re9b377d86d-c1,MM-ContextFold,6.3,0.8082,tokens,c91a89e933882
+Re9b377d86d,Context & memory,Re9b377d86d-c2,MM-ContextFold,6.1,0.889,tokens,c1fb9f653b14f
+Re9b377d86d,Context & memory,Re9b377d86d-c3,MM-ContextFold,9.3,2.7567,tokens,cadec8cff7fc9
+Rf6d6a4614c,Whole harness,Rf6d6a4614c-c1,LongHorizon-Harness (Claude Code backend),28.9,2.2833,tokens,c459c5aa8e306
+Rf6d6a4614c,Tool interfaces,Rf6d6a4614c-c2,LongHorizon-Harness (hybrid),5.5,3.5986,tokens,cea000f1cb04a
+Rf6d6a4614c,Whole harness,Rf6d6a4614c-c3,LongHorizon-Harness (Claude Code backend),7.5,0.7609,tokens,c77987157bfe2
+Rfca61da474,Verification & recovery,Rfca61da474-c3,full system with early detect,2.68,0.6667,time,cf1b7f5372ee3
