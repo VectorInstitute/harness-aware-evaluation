@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Paper map · Harness-Aware Evaluation</title>
+    <meta name="description" content="Interactive map of the 231 studies in the harness-aware evaluation systematic review, organised by harness component and category.">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="canonical" href="https://vectorinstitute.github.io/harness-aware-evaluation/map.html">
+    <meta property="og:title" content="Paper map · Harness-Aware Evaluation">
+    <meta property="og:description" content="The 231 included studies, organised by the harness components and categories they vary.">
+    <meta property="og:image" content="https://vectorinstitute.github.io/harness-aware-evaluation/assets/og.png">
+    <script>document.documentElement.classList.add("js");</script>
+    <link rel="preload" href="assets/fonts/Karbon-Medium.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js" defer></script>
+    <script src="js/map.js" defer></script>
+  </head>
+  <body class="pm-body">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header is-scrolled" data-header>
+      <nav class="nav shell" aria-label="Primary navigation">
+        <a class="brand" href="index.html" aria-label="Harness-Aware Evaluation home">
+          <span class="brand-mark" aria-hidden="true"><img src="assets/logos/vector-black.webp" alt=""></span>
+          <span>Harness-Aware Evaluation</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" data-nav-toggle>
+          <span class="sr-only">Toggle navigation</span>
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-links" id="nav-links" data-nav-links>
+          <a href="index.html#framework">Framework</a>
+          <a href="index.html#method">Review</a>
+          <a href="index.html#evidence">Evidence</a>
+          <a href="index.html#findings">Findings</a>
+          <a href="pipeline.html">Pipeline</a>
+          <a href="map.html" aria-current="page">Paper map</a>
+          <a href="index.html#citation">Citation</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main" class="pm">
+      <section class="pm-panel" aria-label="Components, categories and studies">
+        <header class="pm-head">
+          <h1>Paper map</h1>
+          <p>231 studies, grouped by the harness components they vary.</p>
+        </header>
+
+        <div class="pm-tools">
+          <input type="search" id="search" placeholder="Search studies" aria-label="Search studies">
+          <details class="pm-more">
+            <summary>Filters</summary>
+            <div class="pm-filters">
+              <select id="f-domain" aria-label="Benchmark domain"><option value="">All domains</option></select>
+              <select id="f-type" aria-label="Study type"><option value="">All study types</option></select>
+              <select id="f-year" aria-label="Year"><option value="">All years</option></select>
+              <select id="f-status" aria-label="Publication status"><option value="">All statuses</option></select>
+            </div>
+            <label class="pm-switch"><input type="checkbox" id="show-fixed"> <span>Also show studies that keep a category fixed</span></label>
+          </details>
+        </div>
+
+        <div class="pm-results" id="results" aria-live="polite"></div>
+      </section>
+
+      <section class="pm-stage" id="map-stage" aria-label="Map">
+        <svg id="map" role="img" aria-label="Network of harness categories varied together, with the included studies placed near the categories they vary"></svg>
+        <div class="pm-banner" id="banner" hidden></div>
+        <div class="pm-zoom">
+          <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
+          <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
+          <button type="button" id="zoom-fit" aria-label="Fit map">⤢</button>
+        </div>
+        <div class="pm-legend" id="map-legend"></div>
+        <div class="map-tip" id="map-tip" hidden></div>
+        <aside class="paper-card" id="paper-card" hidden></aside>
+      </section>
+    </main>
+  </body>
+</html>

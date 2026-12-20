@@ -1,0 +1,291 @@
+{
+ "mechanisms": [
+  {
+   "harness_part": "Context & memory",
+   "mechanism": "Multi-turn constraint carrying",
+   "role": "described",
+   "page": 5,
+   "quote": ""
+  },
+  {
+   "harness_part": "Tool interfaces",
+   "mechanism": "Shared six-tool interface",
+   "role": "described",
+   "page": 4,
+   "quote": ""
+  },
+  {
+   "harness_part": "Planning & execution",
+   "mechanism": "30-action ceiling, ask/explore/execute choice",
+   "role": "described",
+   "page": 4,
+   "quote": ""
+  },
+  {
+   "harness_part": "Coordination",
+   "mechanism": "Simulated user interaction",
+   "role": "described",
+   "page": 4,
+   "quote": ""
+  },
+  {
+   "harness_part": "Verification & recovery",
+   "mechanism": "Simulator validator with reruns",
+   "role": "described",
+   "page": 21,
+   "quote": ""
+  },
+  {
+   "harness_part": "Guardrails & permissions",
+   "mechanism": "No schema/content modification rule",
+   "role": "described",
+   "page": 5,
+   "quote": ""
+  },
+  {
+   "harness_part": "Prompts & instructions",
+   "mechanism": "Shared agent prompt and rules",
+   "role": "described",
+   "page": 19,
+   "quote": ""
+  },
+  {
+   "harness_part": "Whole harness",
+   "mechanism": "Single function-calling baseline for all models",
+   "role": "described",
+   "page": 7,
+   "quote": ""
+  }
+ ],
+ "models": [
+  "Gemini-2.5-Flash",
+  "Gemini-2.0-Flash",
+  "o4-mini",
+  "GPT-4o",
+  "GPT-4o-mini",
+  "Llama 3.3-70B",
+  "Qwen3-32B"
+ ],
+ "benchmarks": [
+  "EHR-ChatQA (IncreQA, AdaptQA)"
+ ],
+ "comparisons": [
+  {
+   "factor": "model",
+   "harness_part": "",
+   "mechanism": "Model",
+   "baseline": "Gemini-2.5-Flash",
+   "variant": "o4-mini",
+   "variant_by_authors": false,
+   "benchmark": "EHR-ChatQA IncreQA",
+   "metric": "SR-5 (average trial success)",
+   "success_metric": true,
+   "higher_is_better": true,
+   "model": "Gemini-2.5-Flash -> o4-mini",
+   "score_baseline": 73.3,
+   "score_variant": 81.3,
+   "score_unit": "percent",
+   "n_tasks": 286,
+   "n_runs": 5,
+   "spread": "",
+   "costs": [
+    {
+     "unit": "usd",
+     "what": "full benchmark cost, five trials, both flows",
+     "baseline": 52,
+     "variant": 95
+    }
+   ],
+   "other_outcomes": [],
+   "from_figure": false,
+   "location": "Table 3, Section 5.2",
+   "page": 7,
+   "quote": ""
+  }
+ ],
+ "tables": [
+  {
+   "location": "Table 3",
+   "page": 7,
+   "caption": "Main results per database-agent model (IncreQA and AdaptQA)",
+   "columns": [
+    {
+     "name": "IncreQA SR-5",
+     "benchmark": "EHR-ChatQA IncreQA",
+     "metric": "SR-5",
+     "kind": "score",
+     "unit": "percent",
+     "higher_is_better": true,
+     "baseline_column": ""
+    },
+    {
+     "name": "AdaptQA SR-5",
+     "benchmark": "EHR-ChatQA AdaptQA",
+     "metric": "SR-5",
+     "kind": "score",
+     "unit": "percent",
+     "higher_is_better": true,
+     "baseline_column": ""
+    },
+    {
+     "name": "IncreQA Pass@5",
+     "benchmark": "EHR-ChatQA IncreQA",
+     "metric": "Pass@5",
+     "kind": "score",
+     "unit": "percent",
+     "higher_is_better": true,
+     "baseline_column": ""
+    },
+    {
+     "name": "AdaptQA Pass@5",
+     "benchmark": "EHR-ChatQA AdaptQA",
+     "metric": "Pass@5",
+     "kind": "score",
+     "unit": "percent",
+     "higher_is_better": true,
+     "baseline_column": ""
+    },
+    {
+     "name": "IncreQA Pass^5",
+     "benchmark": "EHR-ChatQA IncreQA",
+     "metric": "Pass^5",
+     "kind": "score",
+     "unit": "percent",
+     "higher_is_better": true,
+     "baseline_column": ""
+    },
+    {
+     "name": "AdaptQA Pass^5",
+     "benchmark": "EHR-ChatQA AdaptQA",
+     "metric": "Pass^5",
+     "kind": "score",
+     "unit": "percent",
+     "higher_is_better": true,
+     "baseline_column": ""
+    }
+   ],
+   "rows": [
+    {
+     "label": "Gemini-2.5-Flash",
+     "model": "Gemini-2.5-Flash",
+     "role": "baseline",
+     "authors_method": false,
+     "differs_by": "",
+     "harness_part": "",
+     "mechanism": "",
+     "values": [
+      73.3,
+      30.0,
+      91.3,
+      65.0,
+      47.6,
+      3.8
+     ]
+    },
+    {
+     "label": "Gemini-2.0-Flash",
+     "model": "Gemini-2.0-Flash",
+     "role": "variant",
+     "authors_method": false,
+     "differs_by": "model",
+     "harness_part": "",
+     "mechanism": "Model",
+     "values": [
+      59.4,
+      16.2,
+      83.9,
+      40.0,
+      29.0,
+      2.5
+     ]
+    },
+    {
+     "label": "o4-mini",
+     "model": "o4-mini",
+     "role": "variant",
+     "authors_method": false,
+     "differs_by": "model",
+     "harness_part": "",
+     "mechanism": "Model",
+     "values": [
+      81.3,
+      35.8,
+      96.5,
+      66.2,
+      57.7,
+      7.5
+     ]
+    },
+    {
+     "label": "GPT-4o",
+     "model": "GPT-4o",
+     "role": "variant",
+     "authors_method": false,
+     "differs_by": "model",
+     "harness_part": "",
+     "mechanism": "Model",
+     "values": [
+      64.5,
+      28.5,
+      87.1,
+      53.8,
+      35.3,
+      11.2
+     ]
+    },
+    {
+     "label": "GPT-4o-mini",
+     "model": "GPT-4o-mini",
+     "role": "variant",
+     "authors_method": false,
+     "differs_by": "model",
+     "harness_part": "",
+     "mechanism": "Model",
+     "values": [
+      47.8,
+      19.0,
+      73.8,
+      40.0,
+      21.3,
+      3.8
+     ]
+    },
+    {
+     "label": "Llama 3.3-70B",
+     "model": "Llama 3.3-70B",
+     "role": "variant",
+     "authors_method": false,
+     "differs_by": "model",
+     "harness_part": "",
+     "mechanism": "Model",
+     "values": [
+      40.5,
+      14.2,
+      68.9,
+      41.2,
+      16.4,
+      1.2
+     ]
+    },
+    {
+     "label": "Qwen3-32B",
+     "model": "Qwen3-32B",
+     "role": "variant",
+     "authors_method": false,
+     "differs_by": "model",
+     "harness_part": "",
+     "mechanism": "Model",
+     "values": [
+      58.7,
+      21.2,
+      87.4,
+      50.0,
+      25.5,
+      2.5
+     ]
+    }
+   ]
+  }
+ ],
+ "notes": "Hand extraction by a reviewer (harness-evidence_2026-12-05.md). One fixed function-calling harness; all mechanisms are setup. IncreQA -> AdaptQA not used as a contrast: task set, interaction flow and scorer change together. Five trials per task; no CI."
+}

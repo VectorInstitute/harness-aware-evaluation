@@ -1,0 +1,33 @@
+{
+ "inputs": [
+  "acl_2026-11-30.matched.csv",
+  "acm_dl_2026-11-30.matched.csv",
+  "arxiv_2026-11-30.matched.csv",
+  "ieee_xplore_2026-11-30.matched.csv",
+  "openalex_2026-11-30.matched.csv",
+  "openreview_2026-11-30.matched.csv",
+  "scopus_2026-11-30.matched.csv"
+ ],
+ "records_per_source": {
+  "acl": 1721,
+  "acm_dl": 1252,
+  "arxiv": 12120,
+  "ieee_xplore": 2112,
+  "openalex": 26176,
+  "openreview": 1321,
+  "scopus": 7601
+ },
+ "database_records": 52303,
+ "database_unique": 27879,
+ "database_duplicates": 24424,
+ "other_streams": {},
+ "unique_records": 27879,
+ "pairs_for_review": 0,
+ "auto_excluded": {
+  "database:A1": 205,
+  "database:A2": 1369,
+  "database:A3": 11673
+ },
+ "database_auto_excluded": 13247,
+ "to_screen": 14632
+}

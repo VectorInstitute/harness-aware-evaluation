@@ -1,0 +1,63 @@
+# Lint only: ruff-check finds real problems (unused imports, undefined names); no auto-formatter, so the compact
+# one-idea-per-line style of the pipeline is kept. Data, results, human decisions and the website are left untouched.
+exclude: ^(data|results|decisions|docs)/|^protocol/.*\.csv$
+
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+    - id: trailing-whitespace
+    - id: check-ast
+    - id: check-builtin-literals
+    - id: check-executables-have-shebangs
+    - id: debug-statements
+    - id: end-of-file-fixer
+    - id: mixed-line-ending
+      args: [--fix=lf]
+    - id: fix-byte-order-marker
+    - id: check-merge-conflict
+    - id: check-symlinks
+    - id: detect-private-key
+    - id: check-yaml
+    - id: check-toml
+    - id: check-added-large-files
+      args: [--maxkb=20000]
+
+  - repo: https://github.com/astral-sh/uv-pre-commit
+    rev: 0.13.15
+    hooks:
+      - id: uv-lock
+
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: 'v0.17.7'
+    hooks:
+    - id: ruff-check
+      args: [--fix, --exit-non-zero-on-fix]
+
+  - repo: https://github.com/crate-ci/typos
+    rev: v1.53.0
+    hooks:
+      - id: typos
+        args: []          # report only: never rewrite (regex stems such as 'complet' and 'secur' are intended)
+        exclude: ^README\.md$   # paper titles of other authors
+
+  - repo: local
+    hooks:
+    - id: pytest
+      name: pytest
+      entry: python3 -m pytest tests -q
+      language: system
+      pass_filenames: false
+      always_run: true
+
+ci:
+    autofix_commit_msg: |
+        [pre-commit.ci] Add auto fixes from pre-commit.com hooks
+
+        for more information, see https://pre-commit.ci
+    autofix_prs: true
+    autoupdate_branch: ''
+    autoupdate_commit_msg: '[pre-commit.ci] pre-commit autoupdate'
+    autoupdate_schedule: weekly
+    skip: [pytest]
+    submodules: false

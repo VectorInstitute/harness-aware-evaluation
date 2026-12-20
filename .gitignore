@@ -1,0 +1,34 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Lint & Test
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Editors
+.vscode
+
+# macos
+*.DS_Store
+
+# Secrets and local working data (API keys, the full 30 GB pipeline data, assistant notes)
+.env
+slr_data/
+CLAUDE.md
+.claude/
+
+# event log written when the pipeline runs on the bundled data
+data/logs/
+
+# manual database exports (publisher records with abstracts): only the generated search guides are shared
+exports/*/*
+!exports/*/SEARCH.md

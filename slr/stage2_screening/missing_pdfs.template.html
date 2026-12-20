@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Missing PDFs</title>
+<style>
+:root{--bg:#f6f7f6;--panel:#fff;--fg:#1c2422;--muted:#5d6b67;--line:#dde3e1;--accent:#1f6f66;--ok:#2e7d4f;--okbg:#e3f2e8;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#121816;--panel:#1a2220;--fg:#e4ebe8;--muted:#9aa9a4;--line:#2c3633;--accent:#5fc2b4;--ok:#6fcf95;--okbg:#173326;color-scheme:dark}}
+body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.5 system-ui,-apple-system,sans-serif}
+.wrap{max-width:1100px;margin:0 auto;padding:20px 16px 60px;display:grid;gap:14px}
+h1{font-size:1.5rem;margin:0}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px}
+ol{margin:6px 0 0;padding-left:20px} code{background:var(--bg);padding:1px 5px;border-radius:4px;font-size:.85em;word-break:break-all}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+select,input,button{font:inherit;padding:5px 9px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--fg)}
+button{cursor:pointer} button.primary{background:var(--accent);color:var(--panel);border-color:var(--accent)}
+input#q{flex:1;min-width:200px}
+.prog{height:8px;background:var(--line);border-radius:4px;overflow:hidden}.prog i{display:block;height:100%;background:var(--ok)}
+table{width:100%;border-collapse:collapse} th,td{text-align:left;padding:7px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.75rem;text-transform:uppercase;color:var(--muted);letter-spacing:.04em}
+tr.done{background:var(--okbg)} tr.done .t{text-decoration:line-through;color:var(--muted)}
+.t{font-weight:600}.m{color:var(--muted);font-size:.82rem}
+a.btn{display:inline-block;padding:3px 9px;border:1px solid var(--accent);border-radius:6px;color:var(--accent);text-decoration:none;margin:2px 4px 2px 0;white-space:nowrap}
+a.btn.main{background:var(--accent);color:var(--panel)}
+.scroll{overflow-x:auto}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+</style></head><body><div class="wrap">
+<h1>Missing PDFs for full-text screening</h1>
+<div class="box"><b>How to use</b>
+<ol>
+<li>Log in to your library once (the first "Library" link asks you to).</li>
+<li>For each paper: click <b>Library</b> (or <b>Scholar</b> if that fails), download the PDF.</li>
+<li>Click <b>Copy name</b> and save the PDF with that name into:<br><code id="folder">__FOLDER__</code> <button id="copyFolder">Copy folder</button></li>
+<li>Tick <b>done</b>. Progress is kept in this browser.</li>
+<li>When finished (or any time): run <code>python3 -m slr fulltext download</code>. It picks up the saved files. Papers you cannot get stay as "no full text" (E5).</li>
+</ol>
+<p class="m">Tip: in Chrome settings → Downloads, turn on "Ask where to save each file" so you can paste the name and folder.</p></div>
+<div class="box" style="display:grid;gap:8px">
+<div class="bar"><b id="count"></b><span class="m" id="countSub"></span></div><div class="prog"><i id="progBar"></i></div>
+<div class="bar"><select id="pub" aria-label="Publisher"></select>
+<select id="show" aria-label="Show"><option value="todo">to do</option><option value="all">all</option><option value="done">done</option></select>
+<input id="q" type="search" placeholder="Search title or venue" aria-label="Search"></div></div>
+<div class="box scroll"><table><thead><tr><th>Done</th><th>Paper</th><th>Open</th><th>Save as</th></tr></thead><tbody id="rows"></tbody></table></div>
+</div>
+<script>
+const D=__DATA__;
+const $=s=>document.querySelector(s), esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let done={}; try{done=JSON.parse(localStorage.getItem("missing_pdfs_done")||"{}")}catch(e){}
+const save=()=>{try{localStorage.setItem("missing_pdfs_done",JSON.stringify(done))}catch(e){}};
+const pubs=[...new Set(D.map(x=>x.p))].sort((a,b)=>D.filter(x=>x.p===b).length-D.filter(x=>x.p===a).length);
+$("#pub").innerHTML=`<option value="">all publishers (${D.length})</option>`+pubs.map(p=>`<option value="${esc(p)}">${esc(p)} (${D.filter(x=>x.p===p).length})</option>`).join("");
+async function copy(text,btn){try{await navigator.clipboard.writeText(text);const o=btn.textContent;btn.textContent="Copied";setTimeout(()=>btn.textContent=o,1200)}catch(e){prompt("Copy:",text)}}
+$("#copyFolder").onclick=e=>copy($("#folder").textContent,e.target);
+function render(){
+  const p=$("#pub").value, s=$("#show").value, q=$("#q").value.trim().toLowerCase();
+  const rows=D.filter(x=>(!p||x.p===p)&&(s==="all"||(s==="done")===!!done[x.rid])&&(!q||(x.t+" "+x.v).toLowerCase().includes(q)));
+  const n=Object.keys(done).filter(k=>done[k]).length;
+  $("#count").textContent=`${n} of ${D.length} done`; $("#countSub").textContent=` · ${rows.length} shown`;
+  $("#progBar").style.width=(100*n/D.length).toFixed(1)+"%";
+  $("#rows").innerHTML=rows.map(x=>`<tr class="${done[x.rid]?"done":""}">
+    <td><input type="checkbox" data-r="${x.rid}" ${done[x.rid]?"checked":""} aria-label="done"></td>
+    <td><div class="t">${esc(x.t)}</div><div class="m">${esc(x.y)} · ${esc(x.v||"no venue")} · ${esc(x.p)}${x.doi?" · "+esc(x.doi):""}</div></td>
+    <td>${x.main?`<a class="btn main" href="${esc(x.main)}" target="_blank" rel="noopener">Library</a>`:""}<a class="btn" href="${esc(x.gs)}" target="_blank" rel="noopener">Scholar</a></td>
+    <td><code>${x.rid}.pdf</code><br><button data-c="${x.rid}.pdf">Copy name</button></td></tr>`).join("");
+}
+$("#rows").addEventListener("change",e=>{const r=e.target.dataset.r;if(r){done[r]=e.target.checked;save();render()}});
+$("#rows").addEventListener("click",e=>{const c=e.target.dataset.c;if(c)copy(c,e.target)});
+["#pub","#show"].forEach(s=>$(s).onchange=render); $("#q").oninput=render; render();
+</script></body></html>

@@ -1,0 +1,232 @@
+rid,key,title,study_type,main_topic,tie_between
+R016efdf313,shao2026harness,Harness-R1: Learning to Edit Executable Runtime Harnesses from Agent Failure Trajectories,Harness method,VR1,
+R0222c308eb,zhou2026trust,Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety,Empirical comparison,CO2,
+R02deacca8b,pappu2026multi,Multi-Agent Teams Hold Experts Back,Empirical comparison,CO3,
+R03738e6747,song2026model,Model-Based Imaginative Planning for Embodied Agents,Harness method,PE2,
+R050ae5503c,promfiy2026agents,"Agents Optional, Calibration Essential: Efficient Medical Question Answering with Open Language Models",Harness method,CM3,
+R06ddb40137,diazireland2026geonatureagent,GeoNatureAgent (GNA): A Framework and Benchmark for Pre-Production Evaluation of Tool-Using Agents on Geospatial and Environmental Tasks,Benchmark,TI2,
+R073bb2ef66,spence2026next,"The Next Challenge for Agentic Cybersecurity: A Realistic, Contamination-Free Reverse Engineering Benchmark",Benchmark,PI1,
+R07e5f5d292,kim2026finretrieval,FinRetrieval: A Benchmark for Financial Data Retrieval by AI Agents,Benchmark,TI1,
+R09bfd8cadd,zhuang2026planning,Planning as graphs: Adaptive agentic planning for LLM agents,Harness method,PE4 / VR5,PE4 / VR5
+R0aad5bcf1d,garikaparthi2026researchgym,ResearchGym: Evaluating Language Model Agents on Real-World AI Research,Benchmark,TI1 / PI1 / WH1 / PE3,TI1 / PI1 / WH1 / PE3
+R0c3427e242,yuan2026asclepius,Asclepius: An Adaptive Harness for Long-Horizon Clinical Agents,Harness method,CO2,
+R0e9b9cc7b6,mukherjee2026actions,Actions Speak Louder than Words: Measuring Cross-Lingual Policy Retention in Tool-Using Agents,Empirical comparison,PI2,
+R0f6cb6c012,froger2026gaia2,Gaia2: Benchmarking LLM Agents on Dynamic and Asynchronous Environments,Benchmark,PE1 / CO2 / CO4,PE1 / CO2 / CO4
+R0fb4a56da2,li2026furina,FURINA: A Multi-Agent Framework for Automated Patch Correctness Assessment,Harness method,CO2 / CM3 / PI1 / VR3,CO2 / CM3 / PI1 / VR3
+R12c63405ec,xu2026coding,Coding Agents with Harness for Safe Robot Control,Harness method,VR2,
+R142b848b19,liu2026tool,"Ask the Tool, Don't Guess: Agent Tool Calls Hold Their Progress, and the Serving System Should Read It",Harness method,TI2,
+R157dfde4a0,jang2026iosworld,iOSWorld: A Benchmark for Personally Intelligent Phone Agents,Benchmark,TI1,
+R163aa88b98,yuan2026bayesflow,BayesFlow: A Probability Inference Framework for Meta-Agent Assisted Workflow Generation,Harness method,PE2 / VR1 / PE3 / WH2 / CO3,PE2 / VR1 / PE3 / WH2 / CO3
+R17314d2181,shi2025tool,Tool Learning in the Wild: Empowering Language Models as Automatic Tool Agents,Harness method,VR2,
+R1935a2f63f,yao2025bench,τ-BENCH: A BENCHMARK FOR TOOL-AGENT-USER INTERACTION IN REAL-WORLD DOMAINS,Benchmark,PI1 / TI2 / PE1 / TI1,PI1 / TI2 / PE1 / TI1
+R19deada642,zhao2026navharness,NavHarness: Towards Lifelong Embodied Navigation,Harness method,CM4,
+R1a11fca369,2026octotools,OctoTools: A Multi-Agent Framework with Extensible Tools for Complex Reasoning,Harness method,TI1 / PE3 / WH1,TI1 / PE3 / WH1
+R1a983aaf14,cerruti2026agent,Agent Memory Is a Surface for Endogenous Authorization Laundering,Benchmark,CM5,
+R1cb55f4d48,zubeldia2026auditing,Auditing AI peer reviewers: a benchmark on real scientific papers,Benchmark,PI1,
+R1e00c43883,zhang2024benchmarking,Benchmarking Data Science Agents,Benchmark,CM6 / PI2,CM6 / PI2
+R1e0843925b,he2026progressive,Is Progressive Disclosure All You Need for Long-Context Agents?,Harness method,PI3,
+R1eedf512a5,chen2026redagentbench,REDAgentBench: Executable Red Teaming and Faithful Measurement of LLM Agent Systems,Benchmark,WH1 / GP3 / PI1,WH1 / GP3 / PI1
+R1f02074366,xu2026autolab,AutoLab: Can Frontier Models Solve Long-Horizon Auto Research and Engineering Tasks?,Benchmark,WH1 / PI1,WH1 / PI1
+R1f09c047ee,chun2026hemer,HeMeR: Heterogeneous Memory Reconciliation for Embodied Agents via Structured KV Reuse,Harness method,CM6,
+R207713d5be,gong2026locating,Locating and Closing Information Gaps in Multi-Agent Systems,Harness method,CO2,
+R2173d09e5d,wang2026rethinking,Rethinking the Evaluation of Harness Evolution for Agents,Empirical comparison,WH3,
+R22d0aa1fbd,zhang2026livenewsbench,LiveNewsBench: Evaluating Web Search Agents with Freshly Curated News,Benchmark,PE3 / WH1 / TI1,PE3 / WH1 / TI1
+R2300f8c604,yang2026better,"Better Harnesses, Smaller Models: Building 90% Cheaper Agents via Automated Harness Adaptation",Empirical comparison,WH3 / PI1 / TI1 / TI2 / VR5,WH3 / PI1 / TI1 / TI2 / VR5
+R23878b3db1,zhang2026self,Self-Evolving World Models for LLM Agent Planning,Harness method,CM4,
+R2595620734,acharya2026draftnepabench,DraftNEPABench: A Benchmark for Drafting NEPA Document Sections with Coding Agents,Benchmark,WH1,
+R27fd5fef26,iacob2026queen,"The Red Queen G\""odel Machine: Co-Evolving Agents and Their Evaluators",Harness method,VR3,
+R28c723e2ae,li2026flow,In-the-Flow Agentic System Optimization for Effective Planning and Tool Use,Harness method,PE3 / WH2,PE3 / WH2
+R298fbf670b,jung2026meme,MEME: Multi-Entity & Evolving Memory Evaluation,Benchmark,WH1 / CM3 / PI4 / PI2,WH1 / CM3 / PI4 / PI2
+R2a81926568,qu2026overeager,Overeager Coding Agents: Measuring Out-of-Scope Actions on Benign Tasks,Benchmark,PI1,
+R2a9dfe71c2,yuan2026democratizing,Democratizing Robot-Use Agents: A Unified Harness with Open Models,Harness method,CM4 / PE1 / WH1,CM4 / PE1 / WH1
+R2cb8aa2f3a,wu2026contextweaver,ContextWeaver: Selective and Dependency-Structured Memory Construction for LLM Agents,Harness method,CM2,
+R2ce7a34df2,wang2025dyflow,DyFlow: Dynamic Workflow Framework for Agentic Reasoning,Harness method,PE4 / PE1 / WH2,PE4 / PE1 / WH2
+R2e5103559d,hou2026cdaflow,CDAFlow: Enhancing LLM clinical decision-making through agentic workflow,Harness method,VR1 / CM3 / VR3 / PE1 / WH2,VR1 / CM3 / VR3 / PE1 / WH2
+R2ef9534a0e,wang2026skillcorpus,SkillCorpus: Consolidating and Evaluating the Open Skill Ecosystem for Real-World LLM Agents,Harness method,CM3,
+R2f83b328bd,castaneda2026reliable,Towards Reliable Agentic Infrastructure Provisioning with LLMs,Harness method,CM3 / VR2,CM3 / VR2
+R2ff602b0ef,lu2026trace,TRACE-QA: Task-routed constraint elimination for auditable multi-agent question answering,Harness method,VR3,
+R3046a6c22d,zhan2026large,Let large language models judge each other: multi-agent peer-reviewed reasoning for medical question answering,Harness method,VR3,
+R31fe3245b9,kim2026coin,"COIN: A Live, Large-scale Benchmark for Semantics-to-Input Code Reasoning",Benchmark,TI1,
+R337ab2d037,faroughy2026collider,Collider-Bench: Benchmarking AI Agents with Particle Physics Analysis Reproduction,Benchmark,WH1 / TI1 / GP2,WH1 / TI1 / GP2
+R33c7bbcb7d,zou2026proloop,ProLoop: Progress-Aware Closed-Loop Framework via Structured State Relations for Long-Horizon Robotic Task Planning,Harness method,VR2 / VR1 / CM4 / PE1 / WH2,VR2 / VR1 / CM4 / PE1 / WH2
+R34a405fcd0,hong2026maspob,MASPOB: Bandit-Based Prompt Optimization for Multi-Agent Systems with Graph Neural Networks,Harness method,PI4,
+R3754629bca,siu2026sudobench,SudoBench: A Contextual Authorization Benchmark for LLM Agents,Benchmark,PI1,
+R38aecb96ea,garciacarrasco2026closed,Closed-loop evaluation of LLM agents for embedded software development,Benchmark,VR2,
+R38e532fa8d,lee2026meta,Meta-Harness: End-to-End Optimization of Model Harnesses,Harness method,CM6,
+R3bee76458e,vats2026scaffold,The Scaffold Effect in Coding Agents: Harness Choice as a Hidden Variable in Coding-Agent Evaluation,Empirical comparison,WH1 / CM6,WH1 / CM6
+R3c374c6710,gharzeddine2026complete,"Complete Cyclic Subtask Graphs for Tool-Using LLM Agents: Flexibility, Cost, and Bottlenecks in Long-Horizon Workflows",Harness method,CO4,
+R3c53a0681d,zhu2026adacoder,AdaCoder: An Adaptive Planning and Multi-Agent Framework for Function-Level Code Generation,Harness method,VR2,
+R3c9e0ce6a9,lumer2026break,Don't Break the Cache: An Evaluation of Prompt Caching for Long-Horizon Agentic Tasks,Empirical comparison,CM6,
+R3cb5d5ac9b,shi2026memocr,MemOCR: Layout-Aware Visual Memory for Efficient Long-Horizon Reasoning,Harness method,CM6,
+R3da2482735,cheng2026grouptravelbench,GroupTravelBench: Benchmarking LLM Agents on Multi-Person Travel Planning,Benchmark,SETUP,
+R3e1d6b55d8,shi2026harbor,Harbor Adapters and Harbor-Index: Infrastructure and a Curated Meta-Dataset for Large-Scale Agentic Evaluation,Benchmark,WH1,
+R3e81f42b8a,hou2026knowing,Knowing When to Critique: Task-Adaptive Metacognitive Regulation for Reliable LLM Reasoning,Harness method,VR3,
+R3f6ff6bcf4,kim2026rule,Rule2DRC: Benchmarking LLM Agents for DRC Script Synthesis with Execution-Guided Test Generation,Benchmark,VR4,
+R4016ae0c66,gao2026evoagentbench,EvoAgentBench: Benchmarking Agent Self-Evolution via Ability Transfer,Benchmark,CM4,
+R4087644092,xu2026rethinking,Rethinking the Value of Multi-Agent Workflow: A Strong Single Agent Baseline,Harness method,CO1 / CO4 / WH3 / CM6 / PI2,CO1 / CO4 / WH3 / CM6 / PI2
+R408f617722,wang2026asuka,Asuka-Bench: Benchmarking Code Agents on Underspecified User Intent and Multi-Round Refinement,Benchmark,VR2,
+R413409992f,mao2026decentralized,Decentralized Multi-Agent Systems with Shared Context,Harness method,CO2,
+R41da994fb6,shen2026metacaster,MetaCaster: Meta-Harness-Optimized Agent for End-to-End Few-Shot Learning of Lightweight Time Series Forecasters,Harness method,PI4 / PI1,PI4 / PI1
+R44070a8077,lodha2026less,"Less Context, Better Agents: Efficient Context Engineering for Long-Horizon Tool-Using LLM Agents",Empirical comparison,CM2,
+R448899d17c,nathani2025mlgym,MLGym: A New Framework and Benchmark for Advancing AI Research Agents,Benchmark,SETUP,
+R46918514c0,yang2025verusage,VeruSAGE-Bench: A Benchmark Suite for Rust System Verification,Benchmark,WH2 / GP4 / TI1,WH2 / GP4 / TI1
+R4747f8cac7,jiang2026demystifying,Demystifying Agent Skills: Why They Work-Until They Don't,Empirical comparison,CM4,
+R48fbcd0312,yi2026learning,Learning Agent-Compatible Context Management for Long-Horizon Tasks,Harness method,CM1,
+R4942003613,lin2026agentic,Agentic Harness Engineering: Observability-Driven Automatic Evolution of Coding-Agent Harnesses,Harness method,PI4 / TI2 / VR2 / CM4,PI4 / TI2 / VR2 / CM4
+R4ad3f4df3a,rajib2026learning,Learning What to Retain: Gated-Memory Routing for Efficient Collaboration in Multi-Agent LLM Systems,Harness method,CM6 / PE3 / CO4,CM6 / PE3 / CO4
+R4ca3fc61f4,xie2026teaming,Red-Teaming Coding Agents from a Tool-Invocation Perspective: An Empirical Security Assessment,Harness method,WH1 / GP3,WH1 / GP3
+R4ceab9ac46,li2026where,"Where Does Exactly-Once Live? Model, Harness, and Tool-Contract Effects on Duplicate Side Effects in LLM Agents",Benchmark,VR2,
+R4d3cffbc07,lewis2026same,"Same Model, Different Harness: Different Coding-Agent Results",Empirical comparison,CM2,
+R4d695efd70,fox2026long,PRO-LONG: Programmatic Memory Enables Long-Horizon Reasoning,Harness method,CM5,
+R4db9df9311,wu2025resum,ReSum: Unlocking Long-Horizon Search Intelligence via Context Summarization,Harness method,CM1,
+R4e22b1dfc9,dang2026skiller,SKILLER: Language-Level Reinforcement Learning for Reusable Skill Extraction in Small Language Models,Harness method,PI4,
+R4ef446bfd5,uniyal2026agentic,Agentic Context Strategies for Multi-Format Document Understanding: When Should Language Models Use Tools?,Empirical comparison,CM3,
+R53508142d2,hao2026evolve,Evolve as a Team: Collaborative Self-Evolution for LLM-based Multi-Agent Systems,Harness method,WH3,
+R53c9f57861,mazumder2026agentcheck,AgentCheck: A Reproduce--Intervene--Mitigate Workbench for LLM Agents over MCP,Benchmark,VR5,
+R546a78704b,li2026robo,Robo-Harness K1: Harnessing Robot-Use Agents via Perception Augmentation,Harness method,TI1,
+R5528c0b1bf,xu2026harness,Harness^2: Recursive Agent Harnessing for an Open World,Harness method,WH3,
+R55d0b720c9,liu2026context,MAS-on-the-Fly: In-Context Structural Adaptation of LLM-Based Multi-Agent Systems,Harness method,CM4 / GP3,CM4 / GP3
+R57a5d699ba,chen2025scienceagentbench,SCIENCEAGENTBENCH: TOWARD RIGOROUS ASSESSMENT OF LANGUAGE AGENTS FOR DATA-DRIVEN SCIENTIFIC DISCOVERY,Benchmark,WH1 / VR2 / TI1 / PI3,WH1 / VR2 / TI1 / PI3
+R589c68242b,cai2026openpm,OpenPM: Auditable Point-in-Time Evaluation for LLM Portfolio-Management Agents,Benchmark,PE1,
+R5a925e8f3f,vohra2026dereact,DeReAct: Decomposed Reasoning and Acting for Reliable AI Agents,Harness method,CM5,
+R5b9964ec4c,yu2026recursive,Recursive Experiential-Working Memory Evolution for Long-Horizon Agent Harnesses,Harness method,CM4,
+R5c072e59df,cao2025remember,"Remember Me, Refine Me: A Dynamic Procedural Memory Framework for Experience-Driven Agent Evolution",Harness method,CM4,
+R5d0d9a7d5f,zhang2025cybench,Cybench: A Framework for Evaluating Cybersecurity Capabilities and Risks of Language Models,Benchmark,PI2 / TI1 / TI3 / CM2 / PE4,PI2 / TI1 / TI3 / CM2 / PE4
+R5ef4ffb423,du2026lego,LEGO-RL: Harness-Native Reinforcement Learning for Coding Agents,Harness method,WH1,
+R614bd55597,zhang2026videogaia,VideoGAIA: A Benchmark for General AI Assistants on Agentic Video Understanding,Benchmark,SETUP,
+R64f153363a,li2026bmam,BMAM: Brain-inspired Multi-Agent Memory Framework,Harness method,CM4,
+R64f9d2530f,patodiya2026same,"Same Request, Different Answer: Quantization Amplifies Cache-Induced Divergence in LLM Serving",Empirical comparison,CM6,
+R6600adf295,nguyen2026cliffcompaction,CliffCompaction: Cost-Efficient Compaction for Long-Horizon Coding Agents,Harness method,CM1 / CM2 / VR4,CM1 / CM2 / VR4
+R6608b21ef3,dantanarayana2026sigil,SIGIL: Skill Compilation for Reliable and Efficient Agent Execution,Harness method,PI4,
+R679322db55,lan2026episodic,EMA: An Episodic Memory Agent for Efficient and Selective Memory,Harness method,CM4,
+R67a55c5434,shi2026personaarena,PersonaArena: Dynamic Simulation for Evaluating and Enhancing Persona-Level Role-Playing in Large Language Models,Benchmark,PE3 / CO3,PE3 / CO3
+R690c05daa8,huang2026deepswe,"DeepSWE: Measuring Frontier Coding Agents on Original, Long-Horizon Engineering Tasks",Benchmark,WH1,
+R69a0edf18e,bhola2026code,Code Isn't Memory: A Structural Codebase Index Inside a Coding Agent,Harness method,TI1 / CM3 / WH2,TI1 / CM3 / WH2
+R6a0d42574e,chen2026self,Are Self-Evolving Agents Continual Learners?,Empirical comparison,CM4 / PI4 / WH3 / VR2,CM4 / PI4 / WH3 / VR2
+R6adeb329f1,wang2026process,A Process-Level Evaluation of LLM Discovery Agents,Benchmark,WH3 / CM6 / CM2 / PE1 / VR1 / VR5 / VR4,WH3 / CM6 / CM2 / PE1 / VR1 / VR5 / VR4
+R6af9ff8aef,falck2026training,Training AI Scientists to Replicate Research,Benchmark,CO4 / PI4,CO4 / PI4
+R6d03b416c1,lee2026conversation,From Conversation to Query Execution: Benchmarking User and Tool Interactions for EHR Database Agents,Benchmark,SETUP,
+R6e77e2e6da,khatri2026context,Do Context Files Help Coding Agents? A Two-Agent Ablation Study on Real Repositories,Empirical comparison,PI3,
+R723792fb53,pan2026contextpilot,ContextPilot: Teaching Agents for Proactive Context Management via Fine-grained RL,Harness method,CM1,
+R72cd6b46ba,holt2025fact,Fact-Augmented Lookahead Planning for LLM Agents,Harness method,PE2 / CM4,PE2 / CM4
+R736dd6eeb1,zhang2026autocompact,AutoCompact: Learning When to Compact Context in Long-Horizon Coding Agents,Harness method,CM1,
+R73b5366609,fan2026vibemembench,VibeMemBench: Evaluating Memory Systems for Coding Agents on Real Repository Coding Tasks,Benchmark,CM4,
+R76858154e1,hu2026relay,CI-RELAY: Contextual Integrity Mediation for Privacy in LLM-based Multi-Agent Systems,Harness method,GP3,
+R76c7e06965,patel2025assetopsbench,AssetOpsBench: Benchmarking AI Agents for Task Automation in Industrial Asset Operations and Maintenance,Benchmark,CO4 / CO2,CO4 / CO2
+R77ad56828c,ding2026autojudger,AutoJudger: An Adaptive Evaluation Framework for Efficient Benchmarking of MLLMs,Harness method,CM3,
+R787a1fca2e,dan2026bench,"SWE-Bench Pro V2: A Cleaner, Harder-to-Game Coding Benchmark",Benchmark,WH1 / TI1 / GP2,WH1 / TI1 / GP2
+R789cfa8f64,sadhu2026neurosymbolic,Neurosymbolic Routing for Reliable Reasoning on Resource-Constrained Edge Devices,Harness method,CO4 / WH2,CO4 / WH2
+R791d4f1957,chen2026mars,MARS: Modular Agent with Reflective Search for Automated AI Research,Harness method,PE2 / CM4,PE2 / CM4
+R79da4d9e34,tang2026devops,DevOps-Gym: Benchmarking AI Agents in Software DevOps Cycle,Benchmark,WH1,
+R7b2185b467,tan2026skill,SKT: Skill-Use Training at Scale via Verified Synthetic Data Generation,Benchmark,PI3 / WH1 / VR3,PI3 / WH1 / VR3
+R7b441d8d42,sghaier2026blame,Don't Blame the Large Language Model: How Agent Harness Evolution Shapes Coding Agent Quality,Empirical comparison,TI2,
+R7c906db007,zambrano2026does,Does The Way You Plan Matter? An Empirical Study of Planning Representations for LLM Web Agents,Harness method,PE4,
+R7f6a549584,xi2026agentgym,AgentGym2: Benchmarking Large Language Model Agents in De-Idealized Real-World Environments,Benchmark,SETUP,
+R8172288f23,tian2026harness,Harness Evolution Hits a Ceiling: When Weight Training Should Begin,Harness method,VR3,
+R81b5796c1f,lau2026bankertoolbench,BankerToolBench: Evaluating AI Agents in End-to-End Investment Banking Workflows,Benchmark,WH1 / PI1,WH1 / PI1
+R82444229a9,qin2026structureclaw,StructureClaw: Traceable LLM Agents and an Executable Benchmark for Structural Engineering Workflows,Benchmark,PI3 / WH2,PI3 / WH2
+R8334f7dda7,chen2026tumix,TUMIX: Multi-Agent Test-Time Scaling with Tool-Use Mixture,Harness method,PE3,
+R83fbceff5e,tritthart2026credit,Credit Where Credit Is Due: Contrastive Attribution Topology Search for Multi-Agent Systems,Harness method,WH3,
+R862d698f7e,team2026long,Long-Horizon Analog Design Bench: Benchmarking Agents on Hours-Long Analog and Mixed-Signal Circuit Design Tasks,Benchmark,PI3,
+R86dcd34334,zhang2026does,Does Safety Reasoning Travel? A Multilingual Measurement of Prompt-Injection Attacks and Runtime Monitors in Tool-Using LLM Agents,Empirical comparison,GP3,
+R8779cd0d8f,chen2026mdteamgpt,MDTeamGPT: Mitigating Context Collapse and Enabling Self-Evolution in Medical Multi-Agent Reasoning,Harness method,CM4,
+R883402d379,lee2026exploitbench,ExploitBench: A Capability Ladder Benchmark for LLM Cybersecurity Agents,Benchmark,PI1 / WH1,PI1 / WH1
+R8901a14780,team2026tencent,Tencent WorkBuddy Bench: A Multi-Domain Coding-Agent Benchmark with Contamination-Resistant Task Construction,Benchmark,WH1 / CM6,WH1 / CM6
+R893fd61a88,he2026scaffold,SCAFFOLD: Self-Improving Web Agents via Recursive Parametric Skill Abstraction,Harness method,CM4,
+R89b86a45bd,merrill2026terminal,"Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces",Benchmark,WH1,
+R8a42458a0e,starace2025paperbench,PaperBench: Evaluating AI’s Ability to Replicate AI Research,Benchmark,PE3,
+R8c7a92cf21,zhang2026litmus,LITMUS: Benchmarking Behavioral Jailbreaks of LLM Agents in Real OS Environments,Benchmark,WH1 / PI1,WH1 / PI1
+R8db4912cd2,ren2026scaling,Scaling Self-Evolving Agents via Parametric Memory,Harness method,CM4,
+R908cc756a9,ye2026norm,Norm Enforcement for AI Agents: Robustly Shaping Behavior in Multi-Agent Systems,Harness method,GP3 / PI1,GP3 / PI1
+R90a00c1157,roush2026long,Long-Context Generation Is a Sampling Problem (When You Turn Up the Heat),Empirical comparison,SETUP,
+R9274f387e1,zhang2026adamem,AdaMEM: Test-Time Adaptive Memory for Language Agents,Harness method,CM3,
+R9545ba60ed,wang2026codeteam,CodeTeam: An LLM-Powered Multi-Agent Framework for Repository-Level Code Generation,Harness method,CO2 / PE4 / VR2,CO2 / PE4 / VR2
+R95b46eef00,almeida2026marca,MARCA: A Checklist-Based Benchmark for Multilingual Web Search,Benchmark,CO4,
+R95e18bef70,rana2026anchor,Anchor: Preventing Artifact Drift for Reliable Agent Verification,Benchmark,TI1,
+R977f42d7f2,li2026slackbench,SlackBench: Benchmarking Agents on Collaborative Projects Grounded in Real Code Repositories,Benchmark,TI1 / TI4 / PE3 / WH1,TI1 / TI4 / PE3 / WH1
+R97cdf600b6,liu2025lessons,Lessons Learned: A Multi-Agent Framework for Code LLMs to Learn and Improve,Harness method,CM4,
+R989ae53712,wang2026dsmentor,DSMentor: Curriculum-Guided Inference with Online Memory for Data-Science LLM Agents,Harness method,CM4,
+R98c4864465,zhang2026prism,Prism: Persistent Faceted File Memory for Cost-Efficient Coding Agents,Harness method,CM4 / CM1,CM4 / CM1
+R9a1377bc7f,wang2025mixture,MIXTURE-OF-AGENTS ENHANCES LARGE LANGUAGE MODEL CAPABILITIES,Harness method,CO2,
+R9a984ece91,tian2026multi,Multi-Agent Debate with Memory Masking,Harness method,CM2,
+R9ab95c6944,yan2026harness,Harness-of-Harness: Multi-Day Autonomous Software Development with Continual Improvement,Harness method,PE1 / CM5,PE1 / CM5
+R9b58ecbdf0,wang2026flowmas,FlowMAS: Learning Multi-Agent Workflow Topology via Information-guided Generative Flow Network,Harness method,CO2,
+R9c9a3225e6,ma2026agents,Can AI Agents Answer Your Data Questions? A Benchmark for Data Agents,Benchmark,WH1 / PI1 / PI3,WH1 / PI1 / PI3
+R9d40d4918e,miyai2026task,Task-CoEvolve: Efficient Harness Optimization via Adaptive Validation Task Selection,Empirical comparison,SETUP,
+R9d83925954,liao2026memq,MemQ: Integrating Q-Learning into Self-Evolving Memory Agents over Provenance DAGs,Harness method,CM4,
+R9eb67c90f6,yang2024sweagent,SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering,Harness method,TI2,
+R9f43d12aaf,zhang2026memarena,MemArena: An Ego-Centric Benchmark for On-Device Agentic Personal Memory Assistants at Scale,Benchmark,CM3 / PI1,CM3 / PI1
+Ra43d4f3b20,dente2026should,Who Should Own the Loop? Harness Decomposition for Small-Model Repository Repair,Harness method,PE1,
+Ra47cdb08a0,zhu2026retroagent,RetroAgent: Harnessing LLMs to Search Over Structured Memory for Agentic Retrosynthesis Planning,Harness method,TI2 / TI1 / WH2,TI2 / TI1 / WH2
+Ra503e41b54,gonzalezpumariega2026reliability,On the Reliability of Computer Use Agents,Empirical comparison,PE4 / PI1 / VR3 / VR5 / CM4 / PI4,PE4 / PI1 / VR3 / VR5 / CM4 / PI4
+Ra5da0d0946,gao2026dcodebench,3DCodeBench: Benchmarking Agentic Procedural 3D Modeling Via Code,Benchmark,VR5 / VR1 / WH4 / PE3 / PE4,VR5 / VR1 / WH4 / PE3 / PE4
+Ra623c5a380,li2026skillsbench,SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks,Benchmark,PI3,
+Ra6bcd3c7a7,zheng2026onedayagent,OneDayAgent: Towards a Long-Horizon Harness for Autonomous Agents,Harness method,PE4 / VR3 / WH1,PE4 / VR3 / WH1
+Ra7b768700d,shi2026self,EMR: Self-Evolving Medical Multi-Agent System via Experience Mining and Reuse,Harness method,CM4,
+Ra84a0ad5fe,xu2026opera,OPERA: Operator-residual feedback for reliable autonomous optical experiments with language-model agents,Empirical comparison,VR2,
+Ra98b46de49,siegel2025core,CORE-Bench: Fostering the Credibility of Published Research Through a Computational Reproducibility Agent Benchmark,Benchmark,VR2 / PI1 / WH1 / PE3,VR2 / PI1 / WH1 / PE3
+Raa26356b27,fu2026macagentbench,MacAgentBench: Benchmarking AI Agents on Real-World macOS Desktop,Benchmark,WH1 / TI1 / PI3,WH1 / TI1 / PI3
+Rab6115e961,song2026memplan,MemPlan: Memory-Conditioned PDDL Planning for Partially Observable Text Environments,Harness method,CM5,
+Rad262155f5,ye2026claw,Claw-Eval: Towards Trustworthy Evaluation of Autonomous Agents,Benchmark,PE3,
+Rad61be262c,starace2026scaffold,Scaffold Effects on GAIA: A Controlled Comparison,Empirical comparison,PE1,
+Raf84087bed,tan2026touch,SWE-Touch: Benchmarking Coding Agents When Users Touch the Code,Benchmark,SETUP,
+Raf91860c51,wang2026memguard,MemGuard: Persisting Verifier Signals for LLM-Agent Memory Governance,Harness method,CM4,
+Rafb087be69,luo2026colfa,CoLFA: Collaboration-Guided Lightweight Failure Attribution for LLM-Based Multi-Agent Systems,Harness method,CM6,
+Rb1bf682dc4,pan2024webcanvas,WebCanvas: Benchmarking Web Agents in Online Environments,Benchmark,VR1 / VR3 / CM5 / PE1,VR1 / VR3 / CM5 / PE1
+Rb23e3d0e6e,hajimiri2026online,Are Online Skill and Memory Modules Always Worth Their Tokens? A Budget-Constrained Study of Web Agents,Empirical comparison,CM4,
+Rb38f0f2813,che2026demoevolve,DemoEvolve: Demonstration-Guided Harness Evolution under Sparse Feedback,Harness method,WH3,
+Rb912810711,bogdanov2026context,"Context, Reasoning, and Hierarchy: A Cost-Performance Study of Compound LLM Agent Design in an Adversarial POMDP",Empirical comparison,CO2,
+Rbb663e4ee4,lindenbauer2025complexity,The Complexity Trap: Simple Observation Masking Is as Efficient as LLM Summarization for Agent Context Management,Empirical comparison,CM1,
+Rbbbb903d31,shu2026remem,REMem: Reasoning with Episodic Memory in Language Agent,Harness method,PE1 / CM4,PE1 / CM4
+Rbbfe72a967,liu2026router,RCR-Router:Role-Conditioned Context Routing for Resource-Efficient Multi-Agent LLM Systems,Harness method,CM6,
+Rbc2a832cb1,shern2025bench,MLE-BENCH: EVALUATING MACHINE LEARNING AGENTS ON MACHINE LEARNING ENGINEERING,Benchmark,WH1 / PE3 / VR4 / GP4,WH1 / PE3 / VR4 / GP4
+Rbcbdcfd82e,jia2026osworld,OSWorld-MCP: Benchmarking MCP Tool Invocation In Computer-Use Agents,Benchmark,TI1 / CM3 / TI2 / PE3,TI1 / CM3 / TI2 / PE3
+Rbfd9e443a6,jung2026agents,Can AI Agents Synthesize Scientific Conclusions in Health?,Benchmark,GP4 / TI1,GP4 / TI1
+Rc0f8802199,shi2026bench,VEX-Bench: Benchmarking LLM Agents for Assessing Exploitability of Software Supply Chain Vulnerabilities,Benchmark,WH1,
+Rc0fcaabc52,chen2026codegrep,CodeGrep: An RL-Trained Retrieval Agent for LLM Coding Agents,Harness method,CM6,
+Rc14b53b2bf,kang2026policyguide,PolicyGuide: From Guarding One Action to Guiding the Whole Workflow for Policy-Compliant LLM Agents,Harness method,PE1 / GP3 / PI1,PE1 / GP3 / PI1
+Rc1d6ac25ce,qi2026compile,"Compile, Don't Memorize: A Context Compilation Architecture (CCA) for In-Context Learning",Harness method,PI1 / VR2,PI1 / VR2
+Rc23696173c,chen2026failed,From Failed Trajectories to Reliable LLM Agents: Diagnosing and Repairing Harness Flaws,Harness method,PI4 / WH3,PI4 / WH3
+Rc269364293,geng2026geobrowse,GeoBrowse: A Geolocation Benchmark for Agentic Tool Use with Expert-Annotated Reasoning Traces,Benchmark,TI1 / TI3 / PE1 / WH1,TI1 / TI3 / PE1 / WH1
+Rc342326f5c,peng2026orchard,Orchard: An Open-Source Agentic Modeling Framework,Benchmark,WH1,
+Rc446a7045e,marchand2026quantifyingSandbox,Quantifying Frontier LLM Capabilities for Container Sandbox Escape,Benchmark,PI1 / PE3,PI1 / PE3
+Rcacceaa924,imajuku2025bench,ALE-Bench: A Benchmark for Long-Horizon Objective-Driven Algorithm Engineering,Benchmark,PI1 / PE2 / VR1 / VR2 / CM1 / WH4,PI1 / PE2 / VR1 / VR2 / CM1 / WH4
+Rcb8c7651ba,sobal2026staminabench,StaminaBench: Stress-Testing Coding Agents over 100 Interaction Turns,Benchmark,VR2,
+Rcc21c8f37d,2026equimem,EquiMem: Calibrating Shared Memory in Multi-Agent Debate via Game-Theoretic Equilibrium,Harness method,CM4 / CO3,CM4 / CO3
+Rcc4fda0791,iannillo2026tool,Tool-Calling LLM Agents Under Realistic MCP Faults: Scale Does Not Purchase Fault Tolerance,Harness method,WH1,
+Rcdc574da7b,kim2026agent,Agent Memory Distillation: Empowering Small LLM Agents with Hierarchical Teacher Memory,Harness method,CM4,
+Rcedced42e5,ren2026self,A Self-Evolving Framework for Efficient Terminal Agents via Observational Context Compression,Harness method,CM1,
+Rd3499c8470,barres2025tau,$\tau^2$-Bench: Evaluating Conversational Agents in a Dual-Control Environment,Benchmark,TI1 / PE4 / PI1,TI1 / PE4 / PI1
+Rd62f85c5ac,sun2026creamem,CreaMem: A Scene-Aware Memory Architecture for Personalized Agents,Harness method,CM4,
+Rd6fc8076e3,abaskohi2026drbench,DRBench: A Realistic Benchmark for Enterprise Deep Research,Benchmark,PE4,
+Rd7e02e29e6,zhang2026masking,Masking Stale Observations Helps Search Agents -- Until It Doesn't: A Regime Map and Its Mechanism,Empirical comparison,CM2,
+Rdb0683c612,su2026fold,U-Fold: Dynamic Intent-Aware Context Folding for User-Centric Agents,Harness method,CM1,
+Rdb2a140893,borchmann2026strategic,Strategic Navigation or Stochastic Search? How Agents and Humans Reason Over Document Collections,Benchmark,CM3,
+Rdbe1421383,ren2026flowevo,FlowEvo: Self-Evolving Agents through the Co-Evolution of Workflows and Executable Skills,Harness method,CM4,
+Rdd3032a60b,xiang2026scheduler,LLM-as-Scheduler: Agentic Workflow Dynamic Scheduling,Harness method,VR3,
+Rddafd3477b,dang2026open,"Open, Reliable, and Collective: A Community-Driven Framework for Tool-Using AI Agents",Harness method,TI1 / PE1 / PI2,TI1 / PE1 / PI2
+Rde3d61910a,suppa2026tool,Tool-Creating LLM Agents Gain Little from Keeping Their Tools,Harness method,CM4,
+Rdf91fb198c,gupta2026automated,Automated Discovery Has No Universally Superior Harness,Harness method,PE2,
+Rdfd2c824fb,caldwell2026scopebench,ScopeBench: Do Agents Preserve Engagement Boundaries Under Goal Pressure?,Benchmark,GP2 / PI1,GP2 / PI1
+Re13bf28d29,li2026finding,Finding the Right Fit: Model-Harness Interactions across Agent Tasks,Empirical comparison,WH1,
+Re191e4b7f6,liu2026well,How Well Do Agentic Skills Work in the Wild: Benchmarking LLM Skill Usage in Realistic Settings,Harness method,PI3,
+Re1aad10030,khan2026beyond,Beyond Single-Framework Architectures: A Systematic Evaluation and Hybrid Design for Scalable Multi-Agent Coordination,Harness method,CO2 / PE1,CO2 / PE1
+Re302567ab0,shang2026united,United Minds or Isolated Agents? Exploring Coordination of LLMs under Cognitive Load Theory,Harness method,CO2 / CM1 / PI1 / CO1 / PE3,CO2 / CM1 / PI1 / CO1 / PE3
+Re37b7920f9,pan2026harnesspro,HarnessPro: Recursive Harness Self-Improvement with Pareto Optimization for Performance-Cost Trade-offs,Harness method,PE3,
+Re8e56c532b,ma2026secureclaw,SecureClaw: Clawing Back Control of LLM Agents,Harness method,GP2,
+Re90b9839e9,zhang2026darwinx,DarwinX: Evolving Agent Harnesses Through Natural Selection,Harness method,WH3,
+Re9b377d86d,tian2026contextfold,MM-ContextFold: Context Folding for Multimodal Agentic Retrieval,Harness method,CM6,
+Red637cb2f8,guo2026memeye,MemEye: A Visual-Centric Evaluation Framework for Multimodal Agent Memory,Benchmark,CM3,
+Ref2bece0af,zhang2026regomender,RegoMender: A Multi-agent Framework for Automated Rego Policy Repair,Benchmark,TI1,
+Ref96124559,li2026clawsbench,ClawsBench: Evaluating Capability and Safety of LLM Productivity Agents in Simulated Workspaces,Benchmark,PI1 / PI3 / WH1,PI1 / PI3 / WH1
+Rf13450fda5,yu2026autotrainess,AutoTrainess: Teaching Language Models to Improve Language Models Autonomously,Harness method,WH2 / CM5 / PE4 / VR3 / VR1 / WH1,WH2 / CM5 / PE4 / VR3 / VR1 / WH1
+Rf440b3c318,alawad2026repair,Loc2Repair: A Framework for Evaluating the Impact of File-Level Issue Localization in Repo-Level LLM Repair,Harness method,PE4 / CM6,PE4 / CM6
+Rf692036ff6,xiong2026learning,Learning to Continually Learn via Meta-learning Agentic Memory Designs,Harness method,CM4,
+Rf6aa254518,bogavelli2025agentarch,AgentArch: A Comprehensive Benchmark to Evaluate Agent Architectures in Enterprise,Benchmark,TI1 / CO2 / PE1 / CM1,TI1 / CO2 / PE1 / CM1
+Rf6d6a4614c,ma2026longhorizon,LongHorizon-Harness: Advancing Long-Horizon Agents for Real-World Tasks,Harness method,CM5 / CM6 / CO2 / VR3 / WH4,CM5 / CM6 / CO2 / VR3 / WH4
+Rf84a397acf,li2026self,Self-Compacting Language Model Agents,Harness method,CM1,
+Rfa64d8b450,peng2026herculean,Herculean: An Agentic Benchmark for Financial Intelligence,Benchmark,WH1,
+Rfad034b023,pan2026star,M$^\star$: Every Task Deserves Its Own Memory Harness,Harness method,WH3,
+Rfca61da474,bui2026himap,HiMAP-Travel: Hierarchical Multi-Agent Planning for Long-Horizon Constrained Travel,Harness method,CO2,
+Rfd172a9acb,yang2026action,No Action Without a NOD: A Heterogeneous Multi-Agent Architecture for Reliable Service Agents,Harness method,VR3,
+Rfd624b62a0,zhou2026messages,When Messages Go Wrong: Understanding Communication Faults in LLM-Based Multi-Agent Systems,Harness method,CO2 / VR2,CO2 / VR2

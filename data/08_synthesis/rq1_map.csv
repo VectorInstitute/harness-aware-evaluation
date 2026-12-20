@@ -1,0 +1,9 @@
+domain,Context & memory,Tool interfaces,Planning & execution,Coordination,Verification & recovery,Guardrails & permissions,Prompts & instructions,Whole harness,studies
+Software engineering,29,11,21,9,21,5,15,29,48
+"Web, GUI & mobile",6,5,7,2,3,0,2,3,11
+"Tools, APIs & MCP",4,5,4,4,5,2,2,6,12
+Security & safety,3,2,2,3,4,9,12,6,17
+"Science, health & finance",7,10,9,10,6,2,16,17,27
+"Embodied, games & 3D",12,4,7,1,10,0,1,8,13
+Dialogue & assistants,8,3,3,4,1,1,4,4,11
+General & multi-domain,55,19,44,32,39,8,43,59,92

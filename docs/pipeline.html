@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Review pipeline · Harness-Aware Evaluation</title>
+    <meta name="description" content="How to rebuild every figure, table and number of the harness-aware evaluation systematic review, and how to run the pipeline on your own topic.">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="canonical" href="https://vectorinstitute.github.io/harness-aware-evaluation/pipeline.html">
+    <meta property="og:title" content="Review pipeline · Harness-Aware Evaluation">
+    <meta property="og:description" content="Rebuild the systematic review's results in under a minute, or run the pipeline on your own topic.">
+    <meta property="og:image" content="https://vectorinstitute.github.io/harness-aware-evaluation/assets/og.png">
+    <script>document.documentElement.classList.add("js");</script>
+    <link rel="preload" href="assets/fonts/Karbon-Medium.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header is-scrolled" data-header>
+      <nav class="nav shell" aria-label="Primary navigation">
+        <a class="brand" href="index.html" aria-label="Harness-Aware Evaluation home">
+          <span class="brand-mark" aria-hidden="true"><img src="assets/logos/vector-black.webp" alt=""></span>
+          <span>Harness-Aware Evaluation</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" data-nav-toggle>
+          <span class="sr-only">Toggle navigation</span>
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-links" id="nav-links" data-nav-links>
+          <a href="index.html#framework">Framework</a>
+          <a href="index.html#method">Review</a>
+          <a href="index.html#evidence">Evidence</a>
+          <a href="index.html#findings">Findings</a>
+          <a href="pipeline.html" aria-current="page">Pipeline</a>
+          <a href="map.html">Paper map</a>
+          <a href="index.html#citation">Citation</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main" class="page-main guide-page">
+  <div class="shell guide">
+    <nav class="guide-toc" aria-label="On this page">
+      <p>On this page</p>
+      <ol><li><a href="#overview">Overview</a></li><li><a href="#before">Before you start</a></li><li><a href="#rebuild">Rebuild the paper's results</a></li><li><a href="#how">Run the review yourself</a></li><li><a href="#own">Run it on your own topic</a></li><li><a href="#layout">Repository layout</a></li><li><a href="#faq">Questions</a></li></ol>
+    </nav>
+
+    <article class="guide-body">
+      <header class="guide-head">
+        <p class="section-kicker">Pipeline guide</p>
+        <h1>Reproduce the review, or run it on your own topic</h1>
+        <p class="lede">The repository holds the code, protocol and data of the systematic review. Every figure, table and number in the paper is produced by a command.</p>
+      </header>
+
+      <section id="overview">
+        <h2>Overview</h2>
+        <p>The repository supports two uses.</p>
+        <div class="guide-paths">
+          <a class="guide-path" href="#rebuild">
+            <span class="path-tag">Under one minute; no API keys</span>
+            <strong>Rebuild the paper's results</strong>
+            <span>Recompute every figure, table and number from the released data.</span>
+          </a>
+          <a class="guide-path" href="#how">
+            <span class="path-tag">Requires API keys and some manual steps</span>
+            <strong>Run the review yourself</strong>
+            <span>Search, screening, extraction and synthesis, on this topic or your own.</span>
+          </a>
+        </div>
+      </section>
+
+      <section id="before">
+        <h2>Before you start</h2>
+        <ul class="guide-checks">
+          <li><b>Python 3.11 or newer.</b></li>
+          <li><b>uv</b> for the environment (<a href="https://docs.astral.sh/uv/">install guide</a>).</li>
+          <li><b>git</b> to clone the repository.</li>
+        </ul>
+        <p>Rebuilding the results reads the 53 MB replication bundle shipped in <code>data/</code>. Running the full pipeline also needs the API keys listed under <a href="#how">Setup</a>.</p>
+      </section>
+
+      <section id="rebuild">
+        <h2>Rebuild the paper's results</h2>
+        <ol class="guide-steps">
+          <li>
+            <h3>Clone the repository</h3>
+            <div class="code"><pre><code id="cmd-1">git clone https://github.com/VectorInstitute/harness-aware-evaluation
+cd harness-aware-evaluation</code></pre><button class="copy-button" type="button" data-copy data-copy-target="cmd-1"><span data-copy-label>Copy</span></button></div>
+          </li>
+          <li>
+            <h3>Install the environment</h3>
+            <div class="code"><pre><code id="cmd-2">uv sync</code></pre><button class="copy-button" type="button" data-copy data-copy-target="cmd-2"><span data-copy-label>Copy</span></button></div>
+          </li>
+          <li>
+            <h3>Rebuild everything</h3>
+            <div class="code"><pre><code id="cmd-3">uv run python -m slr reproduce</code></pre><button class="copy-button" type="button" data-copy data-copy-target="cmd-3"><span data-copy-label>Copy</span></button></div>
+            <p>This writes every figure, table and number to <code>results/</code>. It makes no API calls and finishes in under a minute.</p>
+          </li>
+          <li>
+            <h3>Check it (optional)</h3>
+            <div class="code"><pre><code id="cmd-4">uv run python -m slr status   # where the review stands
+uv run pytest tests             # offline tests</code></pre><button class="copy-button" type="button" data-copy data-copy-target="cmd-4"><span data-copy-label>Copy</span></button></div>
+          </li>
+        </ol>
+        <div class="callout"><b>Output.</b> <code>results/</code> holds the figures (PNG and PDF), the tables (LaTeX, CSV and Markdown), <code>summary.md</code> with the numbers quoted in the paper, and <code>captions.md</code>.</div>
+      </section>
+
+      <section id="how">
+        <h2>Run the review yourself</h2>
+        <p>Four stages, in order. Each has an automatic part and, where a person is needed, a short manual part.</p>
+        <ol class="timeline">
+          <li>
+            <span class="timeline-n">0</span>
+            <div>
+              <h3>Setup</h3>
+              <div class="code"><pre><code id="cmd-s0">uv sync
+cp .env.example .env   # then fill in the keys below (git-ignored)</code></pre><button class="copy-button" type="button" data-copy data-copy-target="cmd-s0"><span data-copy-label>Copy</span></button></div>
+              <table class="guide-table">
+                <thead><tr><th>Variable</th><th>Needed for</th></tr></thead>
+                <tbody>
+                  <tr><td><code>ANTHROPIC_API_KEY</code></td><td>Screening, extraction and coding (②③)</td></tr>
+                  <tr><td><code>OPENALEX_API_KEY</code></td><td>OpenAlex search (①)</td></tr>
+                  <tr><td><code>OPENREVIEW_USERNAME</code>, <code>OPENREVIEW_PASSWORD</code></td><td>OpenReview search (①)</td></tr>
+                  <tr><td><code>SLR_DATA</code></td><td>Folder for the working data (tens of GB), outside the repository</td></tr>
+                  <tr><td><code>SLR_EMAIL</code></td><td>Optional contact sent to arXiv, OpenAlex and Crossref</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </li>
+          <li>
+            <span class="timeline-n">1</span>
+            <div>
+              <h3>Collect papers</h3>
+              <p class="timeline-count">52,303 records → <b>14,632 to screen</b></p>
+              <p>Seven databases. Four have an open API and are searched by the script. Scopus, IEEE Xplore and ACM DL have no open API (and usually need library access), so you search them by hand first.</p>
+              <ol class="run-steps">
+                <li><span class="run-tag is-manual">Manual</span> Write the search guides: <div class="code"><pre><code id="cmd-s1m">uv run python -m slr strings</code></pre><button class="copy-button" type="button" data-copy data-copy-target="cmd-s1m"><span data-copy-label>Copy</span></button></div>This creates <code>exports/scopus/</code>, <code>exports/ieee_xplore/</code> and <code>exports/acm_dl/</code>, each with a <code>SEARCH.md</code>.</li>
+                <li><span class="run-tag is-manual">Manual</span> Open each <code>SEARCH.md</code>, run its search on the website, and export all results (Scopus: RIS · IEEE: CSV · ACM: BibTeX). If a site caps the export at 1,000 results, export in year ranges.</li>
+                <li><span class="run-tag is-manual">Manual</span> Save the exported files next to that <code>SEARCH.md</code>.</li>
+                <li><span class="run-tag">Automatic</span> Run the script once: <div class="code"><pre><code id="cmd-s1">bash run.sh</code></pre><button class="copy-button" type="button" data-copy data-copy-target="cmd-s1"><span data-copy-label>Copy</span></button></div>It searches arXiv, OpenReview, ACL Anthology and OpenAlex, imports your exports, then filters and deduplicates all seven sources. Without steps 1–3 it uses the four open sources only.</li>
+              </ol>
+            </div>
+          </li>
+          <li>
+            <span class="timeline-n">2</span>
+            <div>
+              <h3>Screen</h3>
+              <p class="timeline-count">14,632 → 5,431 full texts → 644 candidates → <b>231 included</b></p>
+              <p class="run-label">Automatic: AI title/abstract screening, open PDFs, full-text screening and quality score</p>
+              <div class="code"><pre><code id="cmd-s2">uv run python -m slr screen prepare all
+uv run python -m slr screen api all
+uv run python -m slr screen finalize
+uv run python -m slr fulltext prepare
+uv run python -m slr fulltext download
+uv run python -m slr fulltext extract
+uv run python -m slr fulltext screen
+uv run python -m slr fulltext validate
+uv run python -m slr fulltext summarize</code></pre><button class="copy-button" type="button" data-copy data-copy-target="cmd-s2"><span data-copy-label>Copy</span></button></div>
+              <p class="run-label is-manual">Manual: PDFs that are not openly available, and the final decision</p>
+              <ol class="run-steps"><li>List the missing PDFs: <div class="code"><pre><code id="cmd-s2m">uv run python -m slr fulltext links</code></pre><button class="copy-button" type="button" data-copy data-copy-target="cmd-s2m"><span data-copy-label>Copy</span></button></div>This writes a page with every missing paper, links to find it, and the file name to save it as.</li><li>Save each PDF under that name, then re-run <code>fulltext download</code>; it picks them up.</li><li>Open the review page with <code>uv run python -m slr fulltext review</code>. Two reviewers decide Include or Exclude on every candidate.</li><li>Put the reviewers' saved CSV files in <code>decisions/fulltext_review/</code>.</li></ol>
+            </div>
+          </li>
+          <li>
+            <span class="timeline-n">3</span>
+            <div>
+              <h3>Extract</h3>
+              <p class="timeline-count">231 studies → checked results tables → <b>35 categories</b></p>
+              <p class="run-label">Automatic</p>
+              <div class="code"><pre><code id="cmd-s3">uv run python -m slr extraction all
+uv run python -m slr verify
+uv run python -m slr categories all</code></pre><button class="copy-button" type="button" data-copy data-copy-target="cmd-s3"><span data-copy-label>Copy</span></button></div>
+              <p class="run-label is-manual">Manual</p>
+              <ol class="run-steps"><li>Hand extractions and category corrections go in <code>decisions/</code> and override the model output.</li></ol>
+            </div>
+          </li>
+          <li>
+            <span class="timeline-n">4</span>
+            <div>
+              <h3>Synthesise</h3>
+              <p class="timeline-count"><b>results/</b>: every figure, table and number</p>
+              <p class="run-label">Automatic</p>
+              <div class="code"><pre><code id="cmd-s4">uv run python -m slr results</code></pre><button class="copy-button" type="button" data-copy data-copy-target="cmd-s4"><span data-copy-label>Copy</span></button></div>
+            </div>
+          </li>
+        </ol>
+        <div class="callout"><b>What is <code>decisions/</code>?</b> Every human input the pipeline reads: the reviewers' decisions, hand corrections and hand extractions. It is kept apart from the code and the generated data, so AI outputs can be regenerated without losing human work, and so a reader can see exactly what people decided.</div>
+      </section>
+
+      <section id="own">
+        <h2>Run it on your own topic</h2>
+        <p>Everything topic-specific lives in <code>protocol/</code>. The code only reads it.</p>
+        <ol class="guide-steps">
+          <li>
+            <h3>Write your protocol</h3>
+            <table class="guide-table">
+              <thead><tr><th>To change</th><th>Edit</th></tr></thead>
+              <tbody>
+                <tr><td>Research questions and the analyses that answer them</td><td><code>protocol/topic.yaml</code></td></tr>
+                <tr><td>Dates, sources and search query</td><td><code>protocol/protocol.yaml</code></td></tr>
+                <tr><td>Eligibility criteria</td><td><code>protocol/prompts/screen.md</code></td></tr>
+                <tr><td>Quality items</td><td><code>protocol/prompts/fulltext.md</code></td></tr>
+                <tr><td>Extraction fields</td><td><code>protocol/prompts/extract.md</code></td></tr>
+                <tr><td>Codebook of categories</td><td><code>protocol/mechanism_categories.csv</code></td></tr>
+              </tbody>
+            </table>
+          </li>
+          <li>
+            <h3>Run the four stages in order</h3>
+            <p>Follow <a href="#how">Run the review yourself</a>, from Setup to Synthesise.</p>
+          </li>
+          <li>
+            <h3>Add your own figures or tables (optional)</h3>
+            <p>Add one file to <code>slr/stage4_synthesis/analyses/</code> with a <code>run(ctx)</code> function and list it under its research question in <code>topic.yaml</code>. The files the extraction must produce are listed in the <a href="https://github.com/VectorInstitute/harness-aware-evaluation/blob/main/slr/stage3_extraction/README.md#output-contract">output contract</a>.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section id="layout">
+        <h2>Repository layout</h2>
+        <div class="code"><pre><code id="cmd-10">harness-aware-evaluation/
+├── protocol/    the review&#x27;s design: RQs, search, criteria, extraction fields, codebook
+├── slr/         the code, one command per step (python -m slr -h)
+│   ├── stage1_search/
+│   ├── stage2_screening/
+│   ├── stage3_extraction/
+│   └── stage4_synthesis/
+├── decisions/   every human input: reviewer decisions, corrections, hand extractions
+├── exports/     manual searches: a SEARCH.md per database; save its export files here
+├── data/        replication bundle read by synthesis (53 MB)
+├── results/     figures, tables and numbers in the paper
+├── tests/       offline tests, no API calls
+└── run.sh       stage 1 in one go (searches, then imports exports/)</code></pre><button class="copy-button" type="button" data-copy data-copy-target="cmd-10"><span data-copy-label>Copy</span></button></div>
+      </section>
+
+      <section id="faq">
+        <h2>Questions</h2>
+        <details><summary>Do I need API keys to reproduce the paper?</summary><p>No. <code>reproduce</code> reads the released data and makes no API calls.</p></details>
+        <details><summary>Which AI models does the pipeline use?</summary><p><code>claude-haiku-5-5</code> for screening and <code>claude-sonnet-5-5</code> for extraction. Both are set in <code>protocol/protocol.yaml</code>.</p></details>
+        <details><summary>Why are some steps manual?</summary><p>Scopus, IEEE Xplore and ACM DL have no open search API, paywalled PDFs need library access, and inclusion is decided by two human reviewers. Each manual step is listed under its stage above.</p></details>
+        <details><summary>What if I have no reference set or recall set?</summary><p>The pipeline still runs. The checks that need them print "skipped".</p></details>
+        <details><summary>Is it safe to run a stage again?</summary><p>Yes. <code>run.sh</code> skips finished steps, and arXiv and OpenAlex continue where they stopped.</p></details>
+      </section>
+
+      <nav class="guide-next">
+        <a href="map.html"><span>Next</span><strong>Browse the 231 studies on the paper map →</strong></a>
+        <a href="https://github.com/VectorInstitute/harness-aware-evaluation"><span>Source</span><strong>Open the repository on GitHub →</strong></a>
+      </nav>
+    </article>
+  </div>
+</main>
+
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <p>Harness-Aware Evaluation of LLM Agents</p>
+        <p>© <span data-year>2026</span> · <a href="https://github.com/VectorInstitute/harness-aware-evaluation">View on GitHub</a></p>
+      </div>
+    </footer>
+  </body>
+</html>

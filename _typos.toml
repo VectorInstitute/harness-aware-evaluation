@@ -1,0 +1,6 @@
+# Words typos would "correct" that are intended here.
+[default.extend-words]
+fo = "fo"                # file-out handle, next to fi
+complet = "complet"      # regex stems in s4_synthesis/topic.py: match complete/completion,
+repositor = "repositor"  # repository/repositories,
+secur = "secur"          # secure/security

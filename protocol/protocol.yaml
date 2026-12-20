@@ -1,0 +1,147 @@
+# Review protocol. Every command reads this file; nothing is hard-coded elsewhere.
+
+period_start: "2023-01-01"
+search_date: "2026-11-30"            # YYYY-MM-DD. Set on the day the final searches run; search commands refuse to run without it.
+seed: 20261126             # hold-out split, batch order, human samples. Never change after first use.
+email: ""                  # your contact, sent as mailto/User-Agent to arXiv, OpenAlex and Crossref (etiquette); or set SLR_EMAIL
+
+# ---------------------------------------------------------------- query
+# Syntax: "quoted phrase" (space and hyphen interchangeable), trailing * = truncation, case-insensitive.
+# Evaluated locally on title + abstract + keywords for EVERY source (slr/stage1_search/boolean_query.py), so the logic is
+# identical across databases. Server-side queries (below) are broader supersets.
+# Three concepts, as in TRiSM-style reviews: an LLM AGENT, a FACTOR of the survey's framework (harness first),
+# and EVALUATION evidence. Precision rule: the factor or evaluation term must be in the TITLE (blocks named
+# *_title are matched on the title only), except harness/scaffold terms, which may appear anywhere.
+# Derived from the survey's framework and term mining of the reference set (slr/stage1_search/term_mining.py; Hausner et al. 2012).
+blocks:
+  agent: ['"LLM agent*"', '"AI agent*"', '"language agent*"', 'agentic', '"coding agent*"',
+          '"web agent*"', '"GUI agent*"', '"computer-use agent*"',
+          '"tool-using agent*"', '"tool-augmented"', '"agent benchmark*"', '"agent evaluation*"',
+          '"AI assistant*"', '"LLM-based system*"', '"compound AI"']
+  llm: ['LLM*', '"large language model*"', '"language model*"', '"LM agent*"', '"foundation model*"', 'GPT*']
+  # Count only together with an llm term: alone they mostly mean non-LLM work (multi-agent RL, robotics, swarms).
+  agent_word: ['agent*', 'assistant*', '"multi-agent"', 'multiagent', '"autonomous agent*"', '"generalist agent*"']
+  harness_title: ['harness', 'harnesses', '"agent harness*"', '"harness engineering"', 'scaffold*']
+  harness: ['harness', 'harnesses', '"agent harness*"', 'scaffold', 'scaffolds', 'scaffolded', '"agent scaffold*"',
+            '"agent-computer interface*"', '"harness engineering"', '"context engineering"', '"model-harness"']
+  evaluation: ['benchmark*', 'evaluat*', 'ablat*', 'compar*', 'leaderboard*', 'reproducib*', 'outperform*',
+               '"success rate*"', '"state-of-the-art"', 'baseline*', 'experiment*']
+  evaluation_title: ['benchmark*', 'evaluat*', 'leaderboard*', 'judge*', 'assess*', 'measur*', 'reproducib*',
+                     'reliab*', 'audit*']
+  factor_title: ['memory', 'context', '"context management"', '"tool use"', '"tool-use"', '"tool learning"', 'API*',
+                 'MCP', '"model context protocol"', 'orchestrat*', 'workflow*', '"multi-agent system*"',
+                 '"multi-agent framework*"', '"multi-agent conversation"', 'delegat*', 'planning', 'guardrail*',
+                 'sandbox*', '"human-in-the-loop"']
+
+query: >-
+  ((agent OR (llm AND agent_word)) AND (
+      (harness AND evaluation)
+      OR evaluation_title
+      OR (factor_title AND evaluation)))
+  OR (harness_title AND (agent OR llm))
+
+# ---------------------------------------------------------------- sources
+sources:
+  # Server-side queries are supersets of `query` above, written in each API's own syntax. Each is split into
+  # the same three branches (harness anywhere / evaluation word in title / factor word in title), so only a
+  # little more than the final set is downloaded.
+  arxiv:
+    # Searched locally with the query above, on arXiv's own metadata (all papers, all categories, with abstracts):
+    # (1) the official dataset (Cornell University, kaggle.com/datasets/Cornell-University/arxiv), downloaded to
+    #     snapshots/kaggle-arxiv/<date>/; (2) arXiv's OAI-PMH feed for the days after it. No server-side query.
+    topup_overlap_days: 7  # OAI-PMH starts this many days before the newest paper in the snapshot
+  openalex:
+    # Stemmed search: singular forms suffice. Needs OPENALEX_API_KEY (free; required since Feb 2026).
+    agent: ["LLM agent", "AI agent", "language agent", agentic, "multi-agent", "coding agent", "web agent",
+            "GUI agent", "computer-use agent", "autonomous agent", "generalist agent", "tool-augmented",
+            "AI assistant", "compound AI"]
+    llm: [LLM, LLMs, "large language model", "language model", "foundation model", GPT]
+    agent_word: [agent, assistant]
+    harness: [harness, scaffold, scaffolding, "agent-computer interface", "harness engineering", "context engineering"]
+    evaluation_title: [benchmark, benchmarking, evaluation, evaluating, leaderboard, judge, assessment, assessing,
+                       measuring, reproducibility, reliability, audit]
+    factor_title: [memory, context, "tool use", "tool learning", API, MCP, "model context protocol", orchestration,
+                   workflow, "multi-agent system", "multi-agent framework", delegation, planning, guardrail,
+                   sandbox, "human-in-the-loop"]
+  openreview:
+    # Accepted papers only (content.venueid), by design. Check ids: python -m slr venues NeurIPS
+    venues: [ICLR.cc/2022/Conference, ICLR.cc/2023/Conference, ICLR.cc/2024/Conference, ICLR.cc/2025/Conference,
+             ICLR.cc/2026/Conference, NeurIPS.cc/2022/Conference, NeurIPS.cc/2023/Conference,
+             NeurIPS.cc/2024/Conference, NeurIPS.cc/2025/Conference, NeurIPS.cc/2026/Conference,
+             NeurIPS.cc/2023/Track/Datasets_and_Benchmarks, NeurIPS.cc/2024/Datasets_and_Benchmarks_Track,
+             NeurIPS.cc/2025/Datasets_and_Benchmarks_Track, NeurIPS.cc/2026/Evaluations_and_Datasets_Track,
+             ICML.cc/2023/Conference, ICML.cc/2024/Conference, ICML.cc/2025/Conference, ICML.cc/2026/Conference,
+             colmweb.org/COLM/2024/Conference, colmweb.org/COLM/2025/Conference, colmweb.org/COLM/2026/Conference,
+             TMLR]
+  acl: {}                  # full anthology+abstracts.bib dump, filtered locally
+  # Manual exports (web UI): the strings come from `python -m slr strings` (generated from the blocks above:
+  # Scopus one query, IEEE Xplore and ACM DL four searches each). Export with abstracts, then
+  # `python -m slr import --source scopus --files ... --query '<exact UI string>'`.
+  acm_dl: {export: bibtex}
+  ieee_xplore: {export: csv}
+  scopus: {export: ris}
+
+# Not database searches: reported in the PRISMA "other methods" arm (citation searching, grey literature).
+# The survey's own bibliography is NOT a source: it is the reference set used to validate search and screening.
+other_streams: [snowball, grey]
+
+# ---------------------------------------------------------------- enrichment
+enrich:
+  min_abstract_chars: 50
+  title_match: 0.93        # normalized-title similarity needed to accept a title-search hit
+  crossref: true
+  semantic_scholar: true   # free; abstracts for records still missing one (added 2026-11-28)
+  openalex: true
+  arxiv: true
+
+# ---------------------------------------------------------------- automatic exclusions (before screening)
+# Rule-based, no judgment; applied after dedupe, reported in PRISMA as "records removed before screening".
+autoexclude:
+  languages: [en, ""]              # A1: keep English or unknown language
+  drop_types: [dataset, paratext, erratum, editorial, letter, dissertation, peer-review, retraction,
+               supplementary-materials, grant, libguides, reference-entry, standard]   # A2: not a paper
+  # No abstract is not an exclusion: such records are screened on their title (decided 2026-11-28).
+  # A3: low-impact preprints. Preprint (peer_reviewed = no) with a known citation count below the
+  # threshold for its age at search_date; peer-reviewed papers and unknown counts are kept. Counts as retrieved 27-28 Nov 2026.
+  preprint_citations:
+    age_months: 12                 # older = first posted at least this many months before search_date
+    min_old: 20                    # >= 12 months old: excluded if fewer than 20 citations
+    min_new: 5                     # < 12 months old: excluded if fewer than 5 citations
+
+# ---------------------------------------------------------------- screening
+screening:
+  model: "claude-haiku-5-5"  # Haiku 5.5 (was Sonnet 5.5; same reference-set misses, 97% keep/drop agreement, ~13x cheaper); the id returned by the API is stored with every decision
+  # no temperature: Sonnet 5.5 / API 2026-10-21 reject sampling params; API defaults kept (adaptive thinking, effort high). Decided 2026-11-28.
+  batch_size: 25
+  check_exclude_fraction: 0.15
+  blind_sample_n: 200
+  library_proxy: ""          # stage 6: your library proxy prefix (e.g. EZproxy ".../login?url="); empty = none
+  fulltext_batch_size: 4      # stage 6: papers per API call (full-text excerpts are ~4k tokens each)
+  quality_cut: 0.80           # stage 6 filter 2: quality score >= 0.80 of the applicable maximum -> candidates (was 0.75; tunable, no API cost)
+  fulltext_text:              # stage 6 PDF -> text, chosen after the 100-PDF pilot (text/pilot/report.md)
+    library: "pymupdf"        # best section finding (97%) and fastest; pypdf close; pdfplumber drops word spaces
+    max_garble: 0.10          # junk share above which a PDF is 'garbled' (E5); no real pilot paper above 0.05
+  sample_n: 100              # pilot sample screened before `all`, reviewed by a human in an HTML page
+  min_ref_includes: 40
+  sensitivity_lower_bound: 0.90
+  # Reference-set papers that do not meet the criteria (decided by the authors): left out of the gate count and added to
+  # the review as author-selected papers (other methods). Key = bib key in decisions/reference_set.csv.
+  gate_not_eligible:
+    chi2026editbench: "E1: single-turn code edits, no agentic execution loop"
+    zhang2026verified: "E8: own framework on 25 self-curated queries"
+    xu2026mem: "E1: memory tested by conversational QA only, no agent acting through tools"
+    guo2026memeye: "E1: memory tested by multimodal QA over sessions, no agent acting"
+    chen2025halumem: "E1: memory-layer QA evaluation, no agent acting"
+
+extraction:
+  model: claude-sonnet-5-5   # drafts each study from its PDF (text + page images); a human checks every item
+  pilot_n: 15                # pilot sample, seeded; about two thirds from studies screened as controlled comparisons
+  workers: 5                 # parallel API calls (pilot only; the full run uses the Batch API)
+  max_tokens: 32000
+
+dedupe:
+  title_match: 0.93
+  review_band: [0.85, 0.93]
+
+recall:
+  holdout_fraction: 0.3333
