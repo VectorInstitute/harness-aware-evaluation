@@ -3,22 +3,23 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Harness-Aware Evaluation of LLM Agents</title>
+    <title>When the Harness Meets the Agent</title>
     <meta name="description" content="A systematic review of 231 studies on how the agent harness changes task success, model rankings, and cost in LLM agent evaluation.">
     <meta name="theme-color" content="#ffffff">
     <link rel="canonical" href="https://vectorinstitute.github.io/harness-aware-evaluation/">
-    <meta property="og:title" content="Harness-Aware Evaluation of LLM Agents">
+    <meta property="og:title" content="When the Harness Meets the Agent">
     <meta property="og:description" content="A benchmark score reflects a complete evaluation setup, not the model alone. A systematic review of 231 studies.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://vectorinstitute.github.io/harness-aware-evaluation/">
     <meta property="og:image" content="https://vectorinstitute.github.io/harness-aware-evaluation/assets/og.png">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Harness-Aware Evaluation of LLM Agents">
+    <meta name="twitter:title" content="When the Harness Meets the Agent">
     <meta name="twitter:description" content="A benchmark score reflects a complete evaluation setup, not the model alone. A systematic review of 231 studies.">
     <meta name="twitter:image" content="https://vectorinstitute.github.io/harness-aware-evaluation/assets/og.png">
-    <meta name="citation_title" content="Harness-Aware Evaluation of LLM Agents: A Systematic Review of Benchmarks and Protocols">
+    <meta name="citation_title" content="When the Harness Meets the Agent: A Systematic Review of LLM Agent Benchmarks and Evaluation Protocols">
     <meta name="citation_author" content="Radwan, Ahmed Y.">
     <meta name="citation_author" content="Vasilakos, Athanasios V.">
+    <meta name="citation_author" content="Emmanouilidis, Christos">
     <meta name="citation_author" content="Raza, Shaina">
     <meta name="citation_publication_date" content="2026/09">
     <meta name="citation_journal_title" content="SSRN">
@@ -30,7 +31,7 @@
     {
       "@context": "https://schema.org",
       "@type": "ScholarlyArticle",
-      "headline": "Harness-Aware Evaluation of LLM Agents: A Systematic Review of Benchmarks and Protocols",
+      "headline": "When the Harness Meets the Agent: A Systematic Review of LLM Agent Benchmarks and Evaluation Protocols",
       "description": "A systematic review of 231 studies on how the agent harness changes LLM agent evaluation results.",
       "datePublished": "2026-09",
       "url": "https://vectorinstitute.github.io/harness-aware-evaluation/",
@@ -41,6 +42,7 @@
       "author": [
         { "@type": "Person", "name": "Ahmed Y. Radwan", "affiliation": "Vector Institute", "url": "https://orcid.org/0009-0003-6559-863X" },
         { "@type": "Person", "name": "Athanasios V. Vasilakos", "affiliation": "University of Agder", "url": "https://orcid.org/0000-0003-1902-9877" },
+        { "@type": "Person", "name": "Christos Emmanouilidis", "affiliation": "University of Groningen", "url": "https://orcid.org/0000-0003-4335-6915" },
         { "@type": "Person", "name": "Shaina Raza", "affiliation": "Vector Institute", "url": "https://orcid.org/0000-0003-1061-5845" }
       ]
     }
@@ -96,8 +98,8 @@
           <div class="hero-panel">
             <div class="hero-copy" data-reveal>
               <p class="eyebrow">Systematic review · 231 studies</p>
-              <h1><span>Harness-Aware</span><span>Evaluation of</span><span><em>LLM Agents</em></span></h1>
-              <p class="subtitle">A Systematic Review of Benchmarks and Protocols</p>
+              <h1><span>When the</span><span>Harness Meets</span><span><em>the Agent</em></span></h1>
+              <p class="subtitle">A Systematic Review of LLM Agent Benchmarks and Evaluation Protocols</p>
             </div>
             <div class="hero-visual" aria-label="Evaluation configuration" data-reveal>
               <div class="orbit orbit-model"><span>M</span><small>Model</small></div>
@@ -114,18 +116,21 @@
           <div class="hero-body" data-reveal>
             <p class="lede">A benchmark score reflects a complete evaluation setup, not the model alone.</p>
             <div class="authors" aria-label="Authors">
-              <a href="https://orcid.org/0009-0003-6559-863X">Ahmed Y. Radwan</a>
-              <a href="https://orcid.org/0000-0003-1902-9877">Athanasios V. Vasilakos</a>
-              <a href="https://orcid.org/0000-0003-1061-5845">Shaina Raza</a>
+              <a href="https://orcid.org/0009-0003-6559-863X">Ahmed Y. Radwan<sup>1</sup></a>
+              <a href="https://orcid.org/0000-0003-1902-9877">Athanasios V. Vasilakos<sup>2</sup></a>
+              <a href="https://orcid.org/0000-0003-4335-6915">Christos Emmanouilidis<sup>3</sup></a>
+              <a href="https://orcid.org/0000-0003-1061-5845">Shaina Raza<sup>1</sup></a>
             </div>
             <p class="affiliations">
-              <span>Vector Institute</span>
-              <span>University of Agder</span>
+              <span><sup>1</sup>Vector Institute</span>
+              <span><sup>2</sup>University of Agder</span>
+              <span><sup>3</sup>University of Groningen</span>
             </p>
             <div class="hero-actions">
               <a class="button button-primary" href="https://ssrn.com/abstract=7761479">Preprint</a>
               <a class="button button-secondary" href="https://github.com/VectorInstitute/harness-aware-evaluation">Code</a>
               <a class="button button-secondary" href="map.html">Paper map</a>
+              <button class="button button-secondary" type="button" data-copy data-copy-target="bibtex"><span data-copy-label>Copy BibTeX</span></button>
             </div>
           </div>
         </div>
@@ -141,8 +146,8 @@
             narrative reviews, and none measures how individual harness components affect task success or cost. In this
             systematic review of 231 studies, we investigate how the harness influences task success, model rankings, and
             execution cost. We introduce an analytical framework for harness-aware evaluation that distinguishes the model,
-            harness, environment, and evaluator. We further divide the harness into seven components and examine which ones
-            existing evaluations vary experimentally and which they hold fixed. Our findings show that studies frequently vary
+            harness, environment, and evaluator. We further divide the harness into seven components and examine which
+            existing evaluations vary and which hold fixed. Our findings show that studies frequently vary
             persistent memory and agent roles, while resource budgets, sandboxing, and permissions largely remain fixed. Studies
             that vary the entire harness while holding the model fixed report a median gain of 3.5 percentage points in task
             success, about 30% of the 12.2-point gain from switching to a stronger model. Although model choice explains more of
@@ -417,10 +422,10 @@
             </div>
             <div class="citation-box" data-reveal>
               <pre><code id="bibtex">@article{radwan2026harness,
-  title     = {Harness-Aware Evaluation of LLM Agents:
-               A Systematic Review of Benchmarks and Protocols},
+  title     = {When the Harness Meets the Agent: A Systematic Review of
+               LLM Agent Benchmarks and Evaluation Protocols},
   author    = {Radwan, Ahmed Y. and Vasilakos, Athanasios V.
-               and Raza, Shaina},
+               and Emmanouilidis, Christos and Raza, Shaina},
   journal   = {SSRN},
   year      = {2026},
   month     = {September},
@@ -450,7 +455,7 @@
 
     <footer class="site-footer">
       <div class="shell footer-inner">
-        <p>Harness-Aware Evaluation of LLM Agents</p>
+        <p>When the Harness Meets the Agent</p>
         <p>© <span data-year>2026</span> · <a href="https://github.com/VectorInstitute/harness-aware-evaluation">View on GitHub</a></p>
       </div>
     </footer>

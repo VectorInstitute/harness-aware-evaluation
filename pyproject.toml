@@ -1,7 +1,7 @@
 [project]
 name = "harness-aware-evaluation"
 version = "1.0.0"
-description = "Systematic review pipeline behind 'Harness-Aware Evaluation of LLM Agents': search, AI-assisted screening and extraction with human checks, and synthesis."
+description = "Systematic review pipeline behind 'When the Harness Meets the Agent: A Systematic Review of LLM Agent Benchmarks and Evaluation Protocols': search, AI-assisted screening and extraction with human checks, and synthesis."
 readme = "README.md"
 license = "Apache-2.0"
 requires-python = ">=3.11"

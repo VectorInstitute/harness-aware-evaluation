@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite the paper below."
-title: "Harness-Aware Evaluation of LLM Agents: A Systematic Review of Benchmarks and Protocols (code and data)"
+title: "When the Harness Meets the Agent: A Systematic Review of LLM Agent Benchmarks and Evaluation Protocols (code and data)"
 type: software
 license: Apache-2.0
 repository-code: "https://github.com/VectorInstitute/harness-aware-evaluation"
@@ -8,20 +8,29 @@ authors:
   - family-names: Radwan
     given-names: Ahmed Y.
     affiliation: Vector Institute
+    orcid: "https://orcid.org/0009-0003-6559-863X"
   - family-names: Vasilakos
     given-names: Athanasios V.
     affiliation: University of Agder
+    orcid: "https://orcid.org/0000-0003-1902-9877"
+  - family-names: Emmanouilidis
+    given-names: Christos
+    affiliation: University of Groningen
+    orcid: "https://orcid.org/0000-0003-4335-6915"
   - family-names: Raza
     given-names: Shaina
     affiliation: Vector Institute
+    orcid: "https://orcid.org/0000-0003-1061-5845"
 preferred-citation:
   type: article
-  title: "Harness-Aware Evaluation of LLM Agents: A Systematic Review of Benchmarks and Protocols"
+  title: "When the Harness Meets the Agent: A Systematic Review of LLM Agent Benchmarks and Evaluation Protocols"
   authors:
     - family-names: Radwan
       given-names: Ahmed Y.
     - family-names: Vasilakos
       given-names: Athanasios V.
+    - family-names: Emmanouilidis
+      given-names: Christos
     - family-names: Raza
       given-names: Shaina
   journal: SSRN

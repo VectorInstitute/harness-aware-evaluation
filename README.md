@@ -1,9 +1,9 @@
-<h1 align="center">Harness-Aware Evaluation of LLM Agents</h1>
-<h3 align="center">A Systematic Review of Benchmarks and Protocols</h3>
+<h1 align="center">When the Harness Meets the Agent</h1>
+<h3 align="center">A Systematic Review of LLM Agent Benchmarks and Evaluation Protocols</h3>
 
 <p align="center">
-  <b>Ahmed Y. Radwan</b><sup>1</sup> · <b>Athanasios V. Vasilakos</b><sup>2</sup> · <b>Shaina Raza</b><sup>1,*</sup><br>
-  <sup>1</sup>Vector Institute &nbsp; <sup>2</sup>University of Agder &nbsp; <sup>*</sup>Corresponding author: shaina.raza@vectorinstitute.ai
+  <b>Ahmed Y. Radwan</b><sup>1</sup> · <b>Athanasios V. Vasilakos</b><sup>2</sup> · <b>Christos Emmanouilidis</b><sup>3</sup> · <b>Shaina Raza</b><sup>1,*</sup><br>
+  <sup>1</sup>Vector Institute &nbsp; <sup>2</sup>University of Agder &nbsp; <sup>3</sup>University of Groningen &nbsp; <sup>*</sup>Corresponding author: shaina.raza@vectorinstitute.ai
 </p>
 
 <p align="center">
@@ -606,10 +606,10 @@ Works cited in the manuscript other than the 231 included studies (those are lis
 
 ```bibtex
 @article{radwan2026harness,
-  title     = {Harness-Aware Evaluation of LLM Agents:
-               A Systematic Review of Benchmarks and Protocols},
+  title     = {When the Harness Meets the Agent: A Systematic Review of
+               LLM Agent Benchmarks and Evaluation Protocols},
   author    = {Radwan, Ahmed Y. and Vasilakos, Athanasios V.
-               and Raza, Shaina},
+               and Emmanouilidis, Christos and Raza, Shaina},
   journal   = {SSRN},
   year      = {2026},
   month     = {September},
